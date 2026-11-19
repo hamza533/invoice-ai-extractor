@@ -6,7 +6,8 @@ COPY --from=uv /uv /usr/local/bin/uv
 ENV UV_COMPILE_BYTECODE=1 UV_LINK_MODE=copy UV_PROJECT_ENVIRONMENT=/opt/venv
 WORKDIR /app
 COPY pyproject.toml uv.lock ./
-RUN uv sync --frozen --no-dev --no-install-project
+RUN --mount=type=cache,target=/root/.cache/uv \
+    UV_HTTP_TIMEOUT=300 uv sync --frozen --no-dev --no-install-project
 
 FROM python:3.12.8-slim-bookworm
 RUN useradd --uid 10001 --create-home app && mkdir -p /data/uploads && chown -R app /data
