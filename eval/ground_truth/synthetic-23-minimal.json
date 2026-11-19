@@ -1,0 +1,56 @@
+{
+  "file": "synthetic-23-minimal.pdf",
+  "source": "synthetic (eval/generate.py)",
+  "license": "MIT, generated for this repo",
+  "kind": "invoice",
+  "scanned": false,
+  "fields": {
+    "vendor_name": "Northwind Office Supplies",
+    "vendor_address": "1200 Harbor Way, Seattle, WA 98101",
+    "vendor_tax_id": "US-91-4410023",
+    "customer_name": "Quantum Analytics LLC",
+    "invoice_number": "A94896",
+    "invoice_date": "2024-02-15",
+    "due_date": "2024-03-16",
+    "purchase_order": null,
+    "currency": "GBP",
+    "subtotal": "2009.50",
+    "tax_amount": null,
+    "total_amount": "2009.50",
+    "amount_due": "2009.50",
+    "payment_terms": "2/10 Net 30"
+  },
+  "line_items": [
+    {
+      "description": "Brand identity workshop (half day)",
+      "quantity": "1",
+      "unit_price": "1250.00",
+      "amount": "1250.00"
+    },
+    {
+      "description": "Copy paper A4, 80gsm (box of 5 reams)",
+      "quantity": "1",
+      "unit_price": "24.50",
+      "amount": "24.50"
+    },
+    {
+      "description": "On-site IT support (per hour)",
+      "quantity": "2",
+      "unit_price": "120.00",
+      "amount": "240.00"
+    },
+    {
+      "description": "Lawn maintenance visit",
+      "quantity": "1",
+      "unit_price": "95.00",
+      "amount": "95.00"
+    },
+    {
+      "description": "Fuel surcharge & handling",
+      "quantity": "1",
+      "unit_price": "400.00",
+      "amount": "400.00"
+    }
+  ],
+  "notes": []
+}

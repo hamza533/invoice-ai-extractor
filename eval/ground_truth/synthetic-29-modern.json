@@ -1,0 +1,50 @@
+{
+  "file": "synthetic-29-modern.pdf",
+  "source": "synthetic (eval/generate.py)",
+  "license": "MIT, generated for this repo",
+  "kind": "invoice",
+  "scanned": false,
+  "fields": {
+    "vendor_name": "Pinecrest Plumbing Co.",
+    "vendor_address": "301 Cedar Ave, Denver, CO 80203",
+    "vendor_tax_id": "US-47-1102938",
+    "customer_name": "Nexus Corp Finance",
+    "invoice_number": "2024-97881",
+    "invoice_date": "2024-08-24",
+    "due_date": "2024-09-08",
+    "purchase_order": "PO-23766",
+    "currency": "GBP",
+    "subtotal": "178.80",
+    "tax_amount": "8.94",
+    "total_amount": "187.74",
+    "amount_due": "187.74",
+    "payment_terms": "Net 15"
+  },
+  "line_items": [
+    {
+      "description": "Lawn maintenance visit",
+      "quantity": "1",
+      "unit_price": "95.00",
+      "amount": "95.00"
+    },
+    {
+      "description": "Object storage 500 GB",
+      "quantity": "1",
+      "unit_price": "42.75",
+      "amount": "42.75"
+    },
+    {
+      "description": "Almond croissant",
+      "quantity": "5",
+      "unit_price": "3.80",
+      "amount": "19.00"
+    },
+    {
+      "description": "Copper pipe 15mm (per metre)",
+      "quantity": "3",
+      "unit_price": "7.35",
+      "amount": "22.05"
+    }
+  ],
+  "notes": []
+}

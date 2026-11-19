@@ -1,0 +1,56 @@
+{
+  "file": "synthetic-26-classic.pdf",
+  "source": "synthetic (eval/generate.py)",
+  "license": "MIT, generated for this repo",
+  "kind": "invoice",
+  "scanned": false,
+  "fields": {
+    "vendor_name": "Pinecrest Plumbing Co.",
+    "vendor_address": "301 Cedar Ave, Denver, CO 80203",
+    "vendor_tax_id": "US-47-1102938",
+    "customer_name": "Maple & Oak Interiors",
+    "invoice_number": "2024-74892",
+    "invoice_date": "2024-04-09",
+    "due_date": "2024-05-09",
+    "purchase_order": "PO-20996",
+    "currency": "USD",
+    "subtotal": "1992.00",
+    "tax_amount": "159.36",
+    "total_amount": "2151.36",
+    "amount_due": "2151.36",
+    "payment_terms": "Net 30"
+  },
+  "line_items": [
+    {
+      "description": "Standard freight shipping - Zone 4",
+      "quantity": "1",
+      "unit_price": "840.00",
+      "amount": "840.00"
+    },
+    {
+      "description": "Object storage 500 GB",
+      "quantity": "1E+1",
+      "unit_price": "42.75",
+      "amount": "427.50"
+    },
+    {
+      "description": "Hedge trimming (per hour)",
+      "quantity": "1E+1",
+      "unit_price": "55.00",
+      "amount": "550.00"
+    },
+    {
+      "description": "Copy paper A4, 80gsm (box of 5 reams)",
+      "quantity": "1",
+      "unit_price": "24.50",
+      "amount": "24.50"
+    },
+    {
+      "description": "Emergency call-out fee",
+      "quantity": "1",
+      "unit_price": "150.00",
+      "amount": "150.00"
+    }
+  ],
+  "notes": []
+}

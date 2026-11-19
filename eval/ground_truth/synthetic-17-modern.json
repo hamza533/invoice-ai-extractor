@@ -1,0 +1,38 @@
+{
+  "file": "synthetic-17-modern.pdf",
+  "source": "synthetic (eval/generate.py)",
+  "license": "MIT, generated for this repo",
+  "kind": "invoice",
+  "scanned": false,
+  "fields": {
+    "vendor_name": "Northwind Office Supplies",
+    "vendor_address": "1200 Harbor Way, Seattle, WA 98101",
+    "vendor_tax_id": "US-91-4410023",
+    "customer_name": "Summit Outdoor Gear",
+    "invoice_number": "INV-66091",
+    "invoice_date": "2024-11-14",
+    "due_date": "2024-11-29",
+    "purchase_order": null,
+    "currency": "AUD",
+    "subtotal": "398.00",
+    "tax_amount": "19.90",
+    "total_amount": "417.90",
+    "amount_due": "417.90",
+    "payment_terms": "Net 15"
+  },
+  "line_items": [
+    {
+      "description": "On-site IT support (per hour)",
+      "quantity": "3",
+      "unit_price": "120.00",
+      "amount": "360.00"
+    },
+    {
+      "description": "Single-origin beans 1kg",
+      "quantity": "1",
+      "unit_price": "38.00",
+      "amount": "38.00"
+    }
+  ],
+  "notes": []
+}

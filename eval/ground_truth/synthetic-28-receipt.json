@@ -1,0 +1,38 @@
+{
+  "file": "synthetic-28-receipt.pdf",
+  "source": "synthetic (eval/generate.py)",
+  "license": "MIT, generated for this repo",
+  "kind": "receipt",
+  "scanned": false,
+  "fields": {
+    "vendor_name": "Kestrel Print Studio",
+    "vendor_address": "9 Market Square, Manchester M1 1AA",
+    "vendor_tax_id": "GB998877665",
+    "customer_name": null,
+    "invoice_number": "R-81918",
+    "invoice_date": "2024-07-11",
+    "due_date": null,
+    "purchase_order": null,
+    "currency": "GBP",
+    "subtotal": "292.35",
+    "tax_amount": "14.62",
+    "total_amount": "306.97",
+    "amount_due": null,
+    "payment_terms": null
+  },
+  "line_items": [
+    {
+      "description": "Lawn maintenance visit",
+      "quantity": "3",
+      "unit_price": "95.00",
+      "amount": "285.00"
+    },
+    {
+      "description": "Copper pipe 15mm (per metre)",
+      "quantity": "1",
+      "unit_price": "7.35",
+      "amount": "7.35"
+    }
+  ],
+  "notes": []
+}

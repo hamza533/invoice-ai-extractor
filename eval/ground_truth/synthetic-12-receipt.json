@@ -1,0 +1,38 @@
+{
+  "file": "synthetic-12-receipt.pdf",
+  "source": "synthetic (eval/generate.py)",
+  "license": "MIT, generated for this repo",
+  "kind": "receipt",
+  "scanned": false,
+  "fields": {
+    "vendor_name": "Orion IT Services GmbH",
+    "vendor_address": "Friedrichstraße 120, 10117 Berlin",
+    "vendor_tax_id": "DE298765432",
+    "customer_name": null,
+    "invoice_number": "R-3923",
+    "invoice_date": "2024-06-28",
+    "due_date": null,
+    "purchase_order": null,
+    "currency": "USD",
+    "subtotal": "873.50",
+    "tax_amount": null,
+    "total_amount": "873.50",
+    "amount_due": null,
+    "payment_terms": null
+  },
+  "line_items": [
+    {
+      "description": "Copy paper A4, 80gsm (box of 5 reams)",
+      "quantity": "3",
+      "unit_price": "24.50",
+      "amount": "73.50"
+    },
+    {
+      "description": "Fuel surcharge & handling",
+      "quantity": "2",
+      "unit_price": "400.00",
+      "amount": "800.00"
+    }
+  ],
+  "notes": []
+}

@@ -1,0 +1,50 @@
+{
+  "file": "synthetic-07-minimal.pdf",
+  "source": "synthetic (eval/generate.py)",
+  "license": "MIT, generated for this repo",
+  "kind": "invoice",
+  "scanned": false,
+  "fields": {
+    "vendor_name": "Sakura Design Agency",
+    "vendor_address": "2-11-3 Shibuya, Tokyo 150-0002",
+    "vendor_tax_id": "JP1234567890123",
+    "customer_name": "Maple & Oak Interiors",
+    "invoice_number": "2024-8497",
+    "invoice_date": "2024-05-21",
+    "due_date": "2024-06-20",
+    "purchase_order": null,
+    "currency": "AUD",
+    "subtotal": "6123.50",
+    "tax_amount": "1224.70",
+    "total_amount": "7348.20",
+    "amount_due": "7348.20",
+    "payment_terms": "Net 45"
+  },
+  "line_items": [
+    {
+      "description": "Copper pipe 15mm (per metre)",
+      "quantity": "1E+1",
+      "unit_price": "7.35",
+      "amount": "73.50"
+    },
+    {
+      "description": "Emergency call-out fee",
+      "quantity": "2",
+      "unit_price": "150.00",
+      "amount": "300.00"
+    },
+    {
+      "description": "Brand identity workshop (half day)",
+      "quantity": "3",
+      "unit_price": "1250.00",
+      "amount": "3750.00"
+    },
+    {
+      "description": "Fuel surcharge & handling",
+      "quantity": "5",
+      "unit_price": "400.00",
+      "amount": "2000.00"
+    }
+  ],
+  "notes": []
+}

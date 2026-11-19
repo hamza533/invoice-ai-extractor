@@ -1,0 +1,40 @@
+{
+  "file": "acme-logistics-freight.pdf",
+  "source": "synthetic (eval/generate.py)",
+  "license": "MIT, generated for this repo",
+  "kind": "invoice",
+  "scanned": false,
+  "fields": {
+    "vendor_name": "Acme Logistics & Freight",
+    "vendor_address": "742 Evergreen Terrace, Springfield, OR 97477",
+    "vendor_tax_id": "US-84-9201948",
+    "customer_name": "Nexus Corp Finance",
+    "invoice_number": "INV-2024-8841",
+    "invoice_date": "2024-09-22",
+    "due_date": "2024-10-22",
+    "purchase_order": "PO-99120",
+    "currency": "USD",
+    "subtotal": "1250.00",
+    "tax_amount": null,
+    "total_amount": "1250.00",
+    "amount_due": "1250.00",
+    "payment_terms": "Net 30"
+  },
+  "line_items": [
+    {
+      "description": "Standard freight shipping - Zone 4",
+      "quantity": "1",
+      "unit_price": "840.00",
+      "amount": "840.00"
+    },
+    {
+      "description": "Fuel surcharge & handling",
+      "quantity": "1",
+      "unit_price": "400.00",
+      "amount": "400.00"
+    }
+  ],
+  "notes": [
+    "Printed subtotal 1250.00 does not match the line items (1240.00)."
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "file": "synthetic-19-minimal.pdf",
+  "source": "synthetic (eval/generate.py)",
+  "license": "MIT, generated for this repo",
+  "kind": "invoice",
+  "scanned": false,
+  "fields": {
+    "vendor_name": "Kestrel Print Studio",
+    "vendor_address": "9 Market Square, Manchester M1 1AA",
+    "vendor_tax_id": "GB998877665",
+    "customer_name": "Nexus Corp Finance",
+    "invoice_number": "A33841",
+    "invoice_date": "2024-08-04",
+    "due_date": "2024-09-18",
+    "purchase_order": "PO-68519",
+    "currency": "USD",
+    "subtotal": "2577.34",
+    "tax_amount": "206.19",
+    "total_amount": "2783.53",
+    "amount_due": "2783.53",
+    "payment_terms": "Net 30"
+  },
+  "line_items": [
+    {
+      "description": "Managed VPS hosting - monthly",
+      "quantity": "1",
+      "unit_price": "189.00",
+      "amount": "189.00"
+    },
+    {
+      "description": "Single-origin beans 1kg",
+      "quantity": "1",
+      "unit_price": "38.00",
+      "amount": "38.00"
+    },
+    {
+      "description": "Hedge trimming (per hour)",
+      "quantity": "1",
+      "unit_price": "55.00",
+      "amount": "55.00"
+    },
+    {
+      "description": "Business cards, 500 pcs",
+      "quantity": "1",
+      "unit_price": "68.00",
+      "amount": "68.00"
+    },
+    {
+      "description": "Fuel surcharge & handling",
+      "quantity": "5",
+      "unit_price": "400.00",
+      "amount": "2000.00"
+    },
+    {
+      "description": "Laptop docking station",
+      "quantity": "1",
+      "unit_price": "219.99",
+      "amount": "219.99"
+    },
+    {
+      "description": "Copper pipe 15mm (per metre)",
+      "quantity": "1",
+      "unit_price": "7.35",
+      "amount": "7.35"
+    }
+  ],
+  "notes": []
+}

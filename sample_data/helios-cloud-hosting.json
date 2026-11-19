@@ -1,0 +1,38 @@
+{
+  "file": "helios-cloud-hosting.png",
+  "source": "synthetic (eval/generate.py)",
+  "license": "MIT, generated for this repo",
+  "kind": "invoice",
+  "scanned": true,
+  "fields": {
+    "vendor_name": "Helios Cloud Hosting Ltd",
+    "vendor_address": "14 King Street, London EC2V 8EA",
+    "vendor_tax_id": "GB219488390",
+    "customer_name": "Brightside Dental Group",
+    "invoice_number": "HCH-77310",
+    "invoice_date": "2024-08-01",
+    "due_date": "2024-08-31",
+    "purchase_order": null,
+    "currency": "GBP",
+    "subtotal": "609.75",
+    "tax_amount": "121.95",
+    "total_amount": "731.70",
+    "amount_due": "731.70",
+    "payment_terms": "Net 30"
+  },
+  "line_items": [
+    {
+      "description": "Managed VPS hosting - monthly",
+      "quantity": "3",
+      "unit_price": "189.00",
+      "amount": "567.00"
+    },
+    {
+      "description": "Object storage 500 GB",
+      "quantity": "1",
+      "unit_price": "42.75",
+      "amount": "42.75"
+    }
+  ],
+  "notes": []
+}

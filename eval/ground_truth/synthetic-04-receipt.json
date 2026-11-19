@@ -1,0 +1,32 @@
+{
+  "file": "synthetic-04-receipt.pdf",
+  "source": "synthetic (eval/generate.py)",
+  "license": "MIT, generated for this repo",
+  "kind": "receipt",
+  "scanned": false,
+  "fields": {
+    "vendor_name": "Orion IT Services GmbH",
+    "vendor_address": "Friedrichstraße 120, 10117 Berlin",
+    "vendor_tax_id": "DE298765432",
+    "customer_name": null,
+    "invoice_number": "R-63954",
+    "invoice_date": "2024-07-18",
+    "due_date": null,
+    "purchase_order": null,
+    "currency": "GBP",
+    "subtotal": "4.20",
+    "tax_amount": "0.84",
+    "total_amount": "5.04",
+    "amount_due": null,
+    "payment_terms": null
+  },
+  "line_items": [
+    {
+      "description": "Flat white",
+      "quantity": "1",
+      "unit_price": "4.20",
+      "amount": "4.20"
+    }
+  ],
+  "notes": []
+}

@@ -1,0 +1,44 @@
+{
+  "file": "synthetic-01-modern.pdf",
+  "source": "synthetic (eval/generate.py)",
+  "license": "MIT, generated for this repo",
+  "kind": "invoice",
+  "scanned": false,
+  "fields": {
+    "vendor_name": "Harbour Coffee Roasters",
+    "vendor_address": "12 Pier Road, Sydney NSW 2000",
+    "vendor_tax_id": "AU51824753556",
+    "customer_name": "Brightside Dental Group",
+    "invoice_number": "A89369",
+    "invoice_date": "2024-04-04",
+    "due_date": "2024-05-19",
+    "purchase_order": "PO-91223",
+    "currency": "EUR",
+    "subtotal": "482.90",
+    "tax_amount": "96.58",
+    "total_amount": "579.48",
+    "amount_due": "579.48",
+    "payment_terms": "Net 45"
+  },
+  "line_items": [
+    {
+      "description": "Copy paper A4, 80gsm (box of 5 reams)",
+      "quantity": "1",
+      "unit_price": "24.50",
+      "amount": "24.50"
+    },
+    {
+      "description": "Emergency call-out fee",
+      "quantity": "3",
+      "unit_price": "150.00",
+      "amount": "450.00"
+    },
+    {
+      "description": "Flat white",
+      "quantity": "2",
+      "unit_price": "4.20",
+      "amount": "8.40"
+    }
+  ],
+  "notes": []
+}

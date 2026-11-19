@@ -1,0 +1,38 @@
+{
+  "file": "synthetic-03-minimal.jpg",
+  "source": "synthetic (eval/generate.py)",
+  "license": "MIT, generated for this repo",
+  "kind": "invoice",
+  "scanned": true,
+  "fields": {
+    "vendor_name": "Harbour Coffee Roasters",
+    "vendor_address": "12 Pier Road, Sydney NSW 2000",
+    "vendor_tax_id": "AU51824753556",
+    "customer_name": "Nexus Corp Finance",
+    "invoice_number": "A44387",
+    "invoice_date": "2024-09-21",
+    "due_date": "2024-11-05",
+    "purchase_order": null,
+    "currency": "AUD",
+    "subtotal": "599.99",
+    "tax_amount": "48.00",
+    "total_amount": "647.99",
+    "amount_due": "647.99",
+    "payment_terms": "Net 45"
+  },
+  "line_items": [
+    {
+      "description": "Laptop docking station",
+      "quantity": "1",
+      "unit_price": "219.99",
+      "amount": "219.99"
+    },
+    {
+      "description": "Single-origin beans 1kg",
+      "quantity": "1E+1",
+      "unit_price": "38.00",
+      "amount": "380.00"
+    }
+  ],
+  "notes": []
+}

@@ -1,0 +1,62 @@
+{
+  "file": "synthetic-13-modern.pdf",
+  "source": "synthetic (eval/generate.py)",
+  "license": "MIT, generated for this repo",
+  "kind": "invoice",
+  "scanned": false,
+  "fields": {
+    "vendor_name": "Harbour Coffee Roasters",
+    "vendor_address": "12 Pier Road, Sydney NSW 2000",
+    "vendor_tax_id": "AU51824753556",
+    "customer_name": "Quantum Analytics LLC",
+    "invoice_number": "2024-69650",
+    "invoice_date": "2024-07-11",
+    "due_date": "2024-08-10",
+    "purchase_order": "PO-43201",
+    "currency": "GBP",
+    "subtotal": "5174.55",
+    "tax_amount": "413.96",
+    "total_amount": "5588.51",
+    "amount_due": "5588.51",
+    "payment_terms": "Net 45"
+  },
+  "line_items": [
+    {
+      "description": "Copper pipe 15mm (per metre)",
+      "quantity": "1",
+      "unit_price": "7.35",
+      "amount": "7.35"
+    },
+    {
+      "description": "Standard freight shipping - Zone 4",
+      "quantity": "5",
+      "unit_price": "840.00",
+      "amount": "4200.00"
+    },
+    {
+      "description": "Emergency call-out fee",
+      "quantity": "3",
+      "unit_price": "150.00",
+      "amount": "450.00"
+    },
+    {
+      "description": "Single-origin beans 1kg",
+      "quantity": "1",
+      "unit_price": "38.00",
+      "amount": "38.00"
+    },
+    {
+      "description": "Lawn maintenance visit",
+      "quantity": "5",
+      "unit_price": "95.00",
+      "amount": "475.00"
+    },
+    {
+      "description": "Flat white",
+      "quantity": "1",
+      "unit_price": "4.20",
+      "amount": "4.20"
+    }
+  ],
+  "notes": []
+}

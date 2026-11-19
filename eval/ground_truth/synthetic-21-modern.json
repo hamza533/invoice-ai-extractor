@@ -1,0 +1,56 @@
+{
+  "file": "synthetic-21-modern.pdf",
+  "source": "synthetic (eval/generate.py)",
+  "license": "MIT, generated for this repo",
+  "kind": "invoice",
+  "scanned": false,
+  "fields": {
+    "vendor_name": "Northwind Office Supplies",
+    "vendor_address": "1200 Harbor Way, Seattle, WA 98101",
+    "vendor_tax_id": "US-91-4410023",
+    "customer_name": "Summit Outdoor Gear",
+    "invoice_number": "4882",
+    "invoice_date": "2024-05-08",
+    "due_date": "2024-06-22",
+    "purchase_order": null,
+    "currency": "GBP",
+    "subtotal": "1852.50",
+    "tax_amount": "148.20",
+    "total_amount": "2000.70",
+    "amount_due": "2000.70",
+    "payment_terms": "Net 30"
+  },
+  "line_items": [
+    {
+      "description": "Copy paper A4, 80gsm (box of 5 reams)",
+      "quantity": "1",
+      "unit_price": "24.50",
+      "amount": "24.50"
+    },
+    {
+      "description": "Emergency call-out fee",
+      "quantity": "5",
+      "unit_price": "150.00",
+      "amount": "750.00"
+    },
+    {
+      "description": "Managed VPS hosting - monthly",
+      "quantity": "2",
+      "unit_price": "189.00",
+      "amount": "378.00"
+    },
+    {
+      "description": "On-site IT support (per hour)",
+      "quantity": "3",
+      "unit_price": "120.00",
+      "amount": "360.00"
+    },
+    {
+      "description": "Business cards, 500 pcs",
+      "quantity": "5",
+      "unit_price": "68.00",
+      "amount": "340.00"
+    }
+  ],
+  "notes": []
+}

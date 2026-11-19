@@ -1,0 +1,44 @@
+{
+  "file": "synthetic-22-classic.pdf",
+  "source": "synthetic (eval/generate.py)",
+  "license": "MIT, generated for this repo",
+  "kind": "invoice",
+  "scanned": false,
+  "fields": {
+    "vendor_name": "Harbour Coffee Roasters",
+    "vendor_address": "12 Pier Road, Sydney NSW 2000",
+    "vendor_tax_id": "AU51824753556",
+    "customer_name": "Maple & Oak Interiors",
+    "invoice_number": "3587",
+    "invoice_date": "2024-05-07",
+    "due_date": "2024-06-06",
+    "purchase_order": "PO-45684",
+    "currency": "CAD",
+    "subtotal": "641.73",
+    "tax_amount": "128.35",
+    "total_amount": "770.08",
+    "amount_due": "770.08",
+    "payment_terms": "Net 15"
+  },
+  "line_items": [
+    {
+      "description": "Laptop docking station",
+      "quantity": "2",
+      "unit_price": "219.99",
+      "amount": "439.98"
+    },
+    {
+      "description": "Object storage 500 GB",
+      "quantity": "3",
+      "unit_price": "42.75",
+      "amount": "128.25"
+    },
+    {
+      "description": "Copy paper A4, 80gsm (box of 5 reams)",
+      "quantity": "3",
+      "unit_price": "24.50",
+      "amount": "73.50"
+    }
+  ],
+  "notes": []
+}

@@ -1,0 +1,50 @@
+{
+  "file": "synthetic-10-classic.pdf",
+  "source": "synthetic (eval/generate.py)",
+  "license": "MIT, generated for this repo",
+  "kind": "invoice",
+  "scanned": false,
+  "fields": {
+    "vendor_name": "Northwind Office Supplies",
+    "vendor_address": "1200 Harbor Way, Seattle, WA 98101",
+    "vendor_tax_id": "US-91-4410023",
+    "customer_name": "Riverbend Veterinary Clinic",
+    "invoice_number": "2024-72061",
+    "invoice_date": "2024-11-12",
+    "due_date": "2024-12-27",
+    "purchase_order": null,
+    "currency": "USD",
+    "subtotal": "219.25",
+    "tax_amount": null,
+    "total_amount": "219.25",
+    "amount_due": "219.25",
+    "payment_terms": "2/10 Net 30"
+  },
+  "line_items": [
+    {
+      "description": "Almond croissant",
+      "quantity": "1E+1",
+      "unit_price": "3.80",
+      "amount": "38.00"
+    },
+    {
+      "description": "On-site IT support (per hour)",
+      "quantity": "1",
+      "unit_price": "120.00",
+      "amount": "120.00"
+    },
+    {
+      "description": "Copper pipe 15mm (per metre)",
+      "quantity": "5",
+      "unit_price": "7.35",
+      "amount": "36.75"
+    },
+    {
+      "description": "Copy paper A4, 80gsm (box of 5 reams)",
+      "quantity": "1",
+      "unit_price": "24.50",
+      "amount": "24.50"
+    }
+  ],
+  "notes": []
+}
