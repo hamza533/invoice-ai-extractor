@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={"darkMode":"class","theme":{"extend":{"colors":{"primary-container":"#2563eb","surface-container-lowest":"#ffffff","on-secondary-container":"#fffbff","inverse-on-surface":"#eef0ff","inverse-primary":"#b4c5ff","surface-container-highest":"#dae2fd","tertiary-container":"#606e83","on-error-container":"#93000a","on-secondary":"#ffffff","surface-container-low":"#f2f3ff","secondary-fixed-dim":"#b7c4ff","on-tertiary-fixed-variant":"#3a485b","on-primary-container":"#eeefff","surface-variant":"#dae2fd","tertiary":"#48566a","surface-tint":"#0053db","background":"#faf8ff","on-surface":"#131b2e","surface":"#faf8ff","surface-dim":"#d2d9f4","tertiary-fixed-dim":"#b9c7df","secondary-container":"#4069f2","on-tertiary":"#ffffff","on-tertiary-fixed":"#0d1c2e","primary-fixed-dim":"#b4c5ff","secondary":"#1d4ed8","outline-variant":"#c3c6d7","on-background":"#131b2e","on-primary-fixed-variant":"#003ea8","primary":"#004ac6","on-surface-variant":"#434655","primary-fixed":"#dbe1ff","outline":"#737686","on-secondary-fixed":"#001551","on-primary":"#ffffff","error-container":"#ffdad6","error":"#ba1a1a","on-tertiary-container":"#e9f0ff","inverse-surface":"#283044","surface-container":"#eaedff","secondary-fixed":"#dce1ff","on-secondary-fixed-variant":"#0039b5","on-primary-fixed":"#00174b","surface-bright":"#faf8ff","tertiary-fixed":"#d5e3fc","on-error":"#ffffff","surface-container-high":"#e2e7ff"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-2xs":"0.125rem","space-sm":"0.5rem","gutter":"1rem","space-xs":"0.25rem","space-xl":"1.5rem","margin-desktop":"2rem","space-lg":"1rem","margin":"1rem","gutter-desktop":"1.5rem","space-md":"0.75rem","space-2xl":"2rem"},"fontFamily":{"body-lg":["Inter"],"headline-md":["Inter"],"headline-xl":["Inter"],"headline-lg":["Inter"],"data-mono-lg":["JetBrains Mono"],"label-caps":["Inter"],"body-sm":["Inter"],"headline-xl-mobile":["Inter"],"data-mono-base":["JetBrains Mono"],"data-mono-sm":["JetBrains Mono"],"body-base":["Inter"]},"fontSize":{"body-lg":["15px",{"lineHeight":"22px","fontWeight":"400"}],"headline-md":["18px",{"lineHeight":"24px","letterSpacing":"-0.01em","fontWeight":"600"}],"headline-xl":["30px",{"lineHeight":"38px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-lg":["22px",{"lineHeight":"28px","letterSpacing":"-0.015em","fontWeight":"600"}],"data-mono-lg":["18px",{"lineHeight":"24px","letterSpacing":"-0.02em","fontWeight":"600"}],"label-caps":["11px",{"lineHeight":"16px","letterSpacing":"0.05em","fontWeight":"600"}],"body-sm":["13px",{"lineHeight":"18px","fontWeight":"400"}],"headline-xl-mobile":["24px",{"lineHeight":"32px","letterSpacing":"-0.015em","fontWeight":"700"}],"data-mono-base":["13px",{"lineHeight":"18px","fontWeight":"500"}],"data-mono-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"body-base":["14px",{"lineHeight":"20px","fontWeight":"400"}]}}}}</script></head><body class="bg-surface font-body-base text-body-base text-on-surface antialiased"><aside class="fixed left-0 top-0 h-screen w-64 bg-surface-container-lowest border-r border-outline-variant z-50 flex flex-col justify-between"><div class="flex flex-col"><div class="h-16 px-space-xl flex items-center gap-space-sm border-b border-outline-variant"><img alt="InvoiceAI Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCS39PLwj_owQ5MQuV4aJSy88hmsft15LEMEyZMp_yd2s3d8Bi6zJI4FCOOSiO08Qt_GhyyYEnBvv5TduZzGkMNrW5H_YQlhVAHcHan5liKMcPzTb6RnTTbWharZeUc8xm8PV8t9HnUk64TBjonUzBOzd31zCV5_-rQoLSDWaAju02KBMYaaRMl0_03oOEB3DAhYE5jfxBMuyBBnnd2OX_63OH9tgpivHSTgVKmlmE"/><span class="font-headline-md text-headline-md text-on-surface tracking-tight">InvoiceAI</span></div><div class="px-space-md pt-space-lg"><span class="px-space-sm text-label-caps font-label-caps uppercase text-on-surface-variant tracking-wider">Workspace</span></div><nav class="flex flex-col gap-space-2xs px-space-md pt-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-semibold"><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-base text-body-base" data-path="documents" href="#"><span class="material-symbols-outlined text-xl">description</span><span>Documents</span></a><a aria-current="page" class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg transition-colors bg-primary-container text-on-primary-container font-semibold" data-path="upload" href="#"><span class="material-symbols-outlined text-xl">cloud_upload</span><span>Upload</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-base text-body-base" data-path="exports" href="#"><span class="material-symbols-outlined text-xl">file_download</span><span>Exports</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-base text-body-base" data-path="settings" href="#"><span class="material-symbols-outlined text-xl">tune</span><span>Settings</span></a></nav></div><div class="p-space-lg border-t border-outline-variant bg-surface-container-low"><div class="flex items-center justify-between mb-space-xs"><span class="text-body-sm font-body-sm text-on-surface-variant">Storage Quota</span><span class="text-data-mono-sm font-data-mono-sm text-on-surface font-semibold">78%</span></div><div class="w-full h-1.5 bg-surface-container-highest rounded-full overflow-hidden mb-space-xs"><div class="h-full bg-primary-container rounded-full" style="width: 78%;"></div></div><p class="text-data-mono-sm font-data-mono-sm text-on-surface-variant">1,560 / 2,000 Invoices</p></div></aside><div class="pl-64 flex flex-col min-h-screen"><header class="fixed top-0 left-64 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl border-b border-outline-variant z-40 px-space-xl flex items-center justify-between"><div class="flex items-center gap-space-lg"><span class="inline-flex items-center gap-space-2xs px-space-sm py-0.5 rounded-full text-label-caps font-label-caps bg-secondary-fixed text-on-secondary-fixed border border-secondary-fixed-dim"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>DEMO MODE</span><div class="hidden md:flex items-center gap-space-sm px-space-md py-space-xs bg-surface-container-low border border-outline-variant rounded-lg text-on-surface-variant text-body-sm font-body-sm"><span class="material-symbols-outlined text-base">search</span><span>Search invoices, GL codes, vendors...</span><kbd class="ml-space-md px-space-2xs py-0.5 text-data-mono-sm font-data-mono-sm bg-surface-container-lowest border border-outline-variant rounded shadow-xs text-on-surface">⌘K</kbd></div></div><div class="flex items-center gap-space-lg"><button class="relative p-space-xs rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors" type="button"><span class="material-symbols-outlined text-xl">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-error"></span></button><div class="h-6 w-px bg-outline-variant"></div><div class="flex items-center gap-space-md"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtCJO_yTUoIYGaDw2s2s06gaS_8Sg50KY9B29z5CLt9mZChNHoPdk29RkeE2PPsAgLoZhdQZUuNQ84_xt5DuL2s14CeaCQr3n93lSZoiKJS9sV6xxru2RkAHXcybHn91pRYHe75nBTvhR-MldR0DuFlBReS3rJ3Sb3JSSjZsBIzN9FZYuZpTAEJzFujDr_hBwAg86zVnGkIqR-UeyrhXKRkUvM8a-YRFIRyK7sNcI"/><div class="hidden sm:flex flex-col text-left"><span class="text-body-sm font-body-sm font-semibold text-on-surface leading-tight">Sarah Jenkins</span><span class="text-label-caps font-label-caps text-on-surface-variant uppercase tracking-wider">Bookkeeper</span></div></div></div></header><main class="w-full pt-16 bg-surface min-h-[calc(100vh-4rem)]"><div class="flex flex-col w-full">
+<div class="p-space-xl md:p-margin-desktop flex flex-col gap-space-2xl max-w-[1680px] mx-auto w-full">
+<!-- Header Section -->
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-lg">
+<div class="flex flex-col gap-space-2xs">
+<div class="flex items-center gap-space-sm">
+<span class="font-data-mono-sm text-data-mono-sm uppercase tracking-wider text-secondary font-semibold bg-secondary-fixed/50 px-space-sm py-0.5 rounded">BATCH OCR ENGINE</span>
+<span class="text-data-mono-sm text-data-mono-sm text-on-surface-variant">• Pipeline v4.2 Active</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-on-surface tracking-tight">Upload Documents</h1>
+<p class="font-body-base text-body-base text-on-surface-variant max-w-2xl">Upload PDF or scanned receipts for instant OCR extraction, automated line-item reconciliation, and GL coding validation.</p>
+</div>
+<div class="flex items-center gap-space-md self-start md:self-auto">
+<button class="group flex items-center gap-space-sm px-space-lg py-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container-high text-on-surface font-body-base text-body-base font-semibold shadow-sm transition-all duration-150 active:scale-[0.98]" id="sampleBtn" type="button">
+<span class="material-symbols-outlined text-secondary text-lg group-hover:rotate-12 transition-transform duration-200">auto_fix_high</span>
+<span>Try with sample invoices</span>
+</button>
+</div>
+</div>
+<!-- Main Workspace Grid -->
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-gutter-desktop items-start">
+<!-- Left Column: Upload Dropzone & Queue (8 Cols) -->
+<div class="xl:col-span-8 flex flex-col gap-space-xl">
+<!-- Drag & Drop Zone -->
+<div class="relative group bg-surface-container-low/60 hover:bg-surface-container transition-all duration-200 rounded-xl p-space-2xl text-center shadow-sm cursor-pointer overflow-hidden" id="dropzone">
+<input accept=".pdf,.png,.jpg,.jpeg" class="absolute inset-0 opacity-0 cursor-pointer w-full h-full z-10" id="fileInput" multiple="" type="file"/>
+<!-- Subtle corner accent cues -->
+<div class="absolute top-3 left-3 w-3 h-3 bg-secondary-fixed rounded-sm pointer-events-none group-hover:scale-125 transition-transform"></div>
+<div class="absolute top-3 right-3 w-3 h-3 bg-secondary-fixed rounded-sm pointer-events-none group-hover:scale-125 transition-transform"></div>
+<div class="absolute bottom-3 left-3 w-3 h-3 bg-secondary-fixed rounded-sm pointer-events-none group-hover:scale-125 transition-transform"></div>
+<div class="absolute bottom-3 right-3 w-3 h-3 bg-secondary-fixed rounded-sm pointer-events-none group-hover:scale-125 transition-transform"></div>
+<div class="flex flex-col items-center justify-center max-w-xl mx-auto pointer-events-none">
+<div class="w-16 h-16 rounded-2xl bg-secondary-fixed flex items-center justify-center mb-space-lg group-hover:scale-110 group-hover:bg-primary-container transition-all duration-200 shadow-sm">
+<span class="material-symbols-outlined text-3xl text-secondary group-hover:text-on-primary-container transition-colors">cloud_upload</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs font-semibold">
+              Drop invoices or receipts here
+            </h3>
+<p class="font-body-base text-body-base text-on-surface-variant mb-space-md">
+              PDF, JPG, PNG — up to 20 files, 10 MB each
+            </p>
+<div class="flex items-center gap-space-md text-data-mono-sm font-data-mono-sm text-tertiary mb-space-xl bg-surface-container-lowest/80 px-space-md py-1.5 rounded-lg shadow-sm">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">content_paste</span> Paste screenshots (⌘V)</span>
+<span>•</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">folder_zip</span> Multi-page batch</span>
+</div>
+<button class="pointer-events-auto px-space-xl py-2.5 rounded-lg bg-primary-container hover:bg-secondary text-on-primary font-body-base text-body-base font-semibold shadow-sm hover:shadow transition-all active:scale-[0.98] flex items-center gap-space-sm" type="button">
+<span class="material-symbols-outlined text-base">attach_file</span>
+<span>Browse files</span>
+</button>
+</div>
+</div>
+<!-- Upload Queue Section -->
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between px-space-xs">
+<div class="flex items-center gap-space-sm">
+<h2 class="font-headline-md text-headline-md text-on-surface tracking-tight">Upload Queue</h2>
+<span class="bg-surface-container-high text-on-surface font-data-mono-sm text-data-mono-sm px-space-sm py-0.5 rounded-full font-semibold">5 files</span>
+</div>
+<div class="flex items-center gap-space-md text-body-sm font-body-sm">
+<span class="text-on-surface-variant">Overall sync:</span>
+<span class="font-data-mono-base text-data-mono-base text-on-surface font-semibold">3 / 5 Ready</span>
+</div>
+</div>
+<!-- Queue List Container -->
+<div class="flex flex-col gap-space-sm">
+<!-- Item 1: Ready -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm hover:bg-surface-container-low transition-all duration-150 flex flex-col gap-space-md group">
+<div class="flex items-start md:items-center justify-between gap-space-md flex-col md:flex-row">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center shrink-0 text-primary">
+<span class="material-symbols-outlined text-2xl">picture_as_pdf</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-body-base text-body-base font-semibold text-on-surface truncate">Apex_Supplies_INV-8821.pdf</span>
+<div class="flex items-center gap-space-sm text-data-mono-sm font-data-mono-sm text-on-surface-variant">
+<span>2.4 MB</span>
+<span>•</span>
+<span>Extracted 18 line items</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-space-lg w-full md:w-auto justify-between md:justify-end">
+<span class="inline-flex items-center gap-1.5 px-space-md py-1 rounded-full text-label-caps font-label-caps bg-surface-container-high text-secondary uppercase tracking-wider font-semibold">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+                    Ready
+                  </span>
+<a class="px-space-md py-1.5 rounded-lg bg-surface-container text-on-surface hover:bg-primary-container hover:text-on-primary-container transition-colors text-body-sm font-body-sm font-semibold flex items-center gap-1" href="#">
+<span>View</span>
+<span class="material-symbols-outlined text-sm">chevron_right</span>
+</a>
+</div>
+</div>
+<div class="w-full h-1.5 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 100%;"></div>
+</div>
+</div>
+<!-- Item 2: Processing -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm hover:bg-surface-container-low transition-all duration-150 flex flex-col gap-space-md">
+<div class="flex items-start md:items-center justify-between gap-space-md flex-col md:flex-row">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-10 h-10 rounded-lg bg-secondary-fixed flex items-center justify-center shrink-0 text-secondary">
+<span class="material-symbols-outlined text-2xl">picture_as_pdf</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-body-base text-body-base font-semibold text-on-surface truncate">CloudScale_Platform_Sept2024.pdf</span>
+<div class="flex items-center gap-space-sm text-data-mono-sm font-data-mono-sm text-on-surface-variant">
+<span>1.1 MB</span>
+<span>•</span>
+<span class="text-secondary font-semibold">Running Neural OCR...</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-space-lg w-full md:w-auto justify-between md:justify-end">
+<span class="inline-flex items-center gap-1.5 px-space-md py-1 rounded-full text-label-caps font-label-caps bg-secondary-fixed text-on-secondary-fixed uppercase tracking-wider font-semibold">
+<span class="w-3.5 h-3.5 border-2 border-secondary border-t-transparent rounded-full animate-spin"></span>
+                    Processing 68%
+                  </span>
+<button class="p-1 rounded-lg text-on-surface-variant hover:text-error hover:bg-surface-container transition-colors" title="Cancel OCR" type="button">
+<span class="material-symbols-outlined text-lg">close</span>
+</button>
+</div>
+</div>
+<div class="w-full h-1.5 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-secondary rounded-full transition-all duration-300" style="width: 68%;"></div>
+</div>
+</div>
+<!-- Item 3: Needs Review -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm hover:bg-surface-container-low transition-all duration-150 flex flex-col gap-space-md">
+<div class="flex items-start md:items-center justify-between gap-space-md flex-col md:flex-row">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center shrink-0 text-primary">
+<span class="material-symbols-outlined text-2xl">image</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-body-base text-body-base font-semibold text-on-surface truncate">Staples_Office_Equip_9942.png</span>
+<div class="flex items-center gap-space-sm text-data-mono-sm font-data-mono-sm text-on-surface-variant">
+<span>4.8 MB</span>
+<span>•</span>
+<span class="text-tertiary">3 fields uncertain (Vendor VAT, Subtotal)</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-space-lg w-full md:w-auto justify-between md:justify-end">
+<span class="inline-flex items-center gap-1.5 px-space-md py-1 rounded-full text-label-caps font-label-caps bg-surface-container-high text-on-surface-variant uppercase tracking-wider font-semibold">
+<span class="w-2 h-2 rounded-full bg-outline"></span>
+                    Needs Review
+                  </span>
+<a class="px-space-md py-1.5 rounded-lg bg-secondary-fixed text-on-secondary-fixed hover:bg-secondary-fixed-dim transition-colors text-body-sm font-body-sm font-semibold flex items-center gap-1" href="#">
+<span>Resolve</span>
+<span class="material-symbols-outlined text-sm">edit_note</span>
+</a>
+</div>
+</div>
+<div class="w-full h-1.5 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-secondary-fixed-dim rounded-full" style="width: 100%;"></div>
+</div>
+</div>
+<!-- Item 4: Uploading -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm hover:bg-surface-container-low transition-all duration-150 flex flex-col gap-space-md">
+<div class="flex items-start md:items-center justify-between gap-space-md flex-col md:flex-row">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center shrink-0 text-tertiary">
+<span class="material-symbols-outlined text-2xl">receipt_long</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-body-base text-body-base font-semibold text-on-surface truncate">Uber_Receipt_Trip_0918.pdf</span>
+<div class="flex items-center gap-space-sm text-data-mono-sm font-data-mono-sm text-on-surface-variant">
+<span>420 KB</span>
+<span>•</span>
+<span>Streaming to bucket (35%)</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-space-lg w-full md:w-auto justify-between md:justify-end">
+<span class="inline-flex items-center gap-1.5 px-space-md py-1 rounded-full text-label-caps font-label-caps bg-surface-container-high text-on-surface uppercase tracking-wider font-semibold">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+                    Uploading
+                  </span>
+<button class="p-1 rounded-lg text-on-surface-variant hover:text-error hover:bg-surface-container transition-colors" title="Abort upload" type="button">
+<span class="material-symbols-outlined text-lg">cancel</span>
+</button>
+</div>
+</div>
+<div class="w-full h-1.5 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-primary-container rounded-full animate-pulse" style="width: 35%;"></div>
+</div>
+</div>
+<!-- Item 5: Failed -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm hover:bg-error-container/20 transition-all duration-150 flex flex-col gap-space-md">
+<div class="flex items-start md:items-center justify-between gap-space-md flex-col md:flex-row">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-10 h-10 rounded-lg bg-error-container flex items-center justify-center shrink-0 text-error">
+<span class="material-symbols-outlined text-2xl">report_problem</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-body-base text-body-base font-semibold text-on-surface truncate">Damaged_Scan_Receipt_002.jpg</span>
+<div class="flex items-center gap-space-sm text-data-mono-sm font-data-mono-sm text-error">
+<span>3.2 MB</span>
+<span>•</span>
+<span class="font-semibold">Reason: Corrupt PDF stream</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-space-lg w-full md:w-auto justify-between md:justify-end">
+<span class="inline-flex items-center gap-1.5 px-space-md py-1 rounded-full text-label-caps font-label-caps bg-error-container text-on-error-container uppercase tracking-wider font-semibold">
+<span class="material-symbols-outlined text-xs">error</span>
+                    Failed
+                  </span>
+<button class="px-space-md py-1.5 rounded-lg bg-surface-container text-error hover:bg-error hover:text-on-error transition-colors text-body-sm font-body-sm font-semibold flex items-center gap-1 shadow-sm" type="button">
+<span class="material-symbols-outlined text-sm">refresh</span>
+<span>Retry</span>
+</button>
+</div>
+</div>
+<div class="w-full h-1.5 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-error rounded-full" style="width: 100%;"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Explainer, Demo & Tips (4 Cols) -->
+<div class="xl:col-span-4 flex flex-col gap-space-xl">
+<!-- How InvoiceAI works Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-xl shadow-sm flex flex-col gap-space-lg">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-xl">psychology</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">How InvoiceAI Works</h3>
+</div>
+<div class="flex flex-col gap-space-lg">
+<!-- Step 1 -->
+<div class="flex items-start gap-space-md">
+<div class="w-7 h-7 rounded-full bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center font-data-mono-sm text-data-mono-sm font-bold shrink-0 mt-0.5">
+                1
+              </div>
+<div class="flex flex-col gap-space-2xs">
+<span class="font-body-base text-body-base font-semibold text-on-surface">Extract</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                  AI vision engine extracts 14 standard invoice fields and itemized line tables in under 3 seconds with precision bounding boxes.
+                </p>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="flex items-start gap-space-md">
+<div class="w-7 h-7 rounded-full bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center font-data-mono-sm text-data-mono-sm font-bold shrink-0 mt-0.5">
+                2
+              </div>
+<div class="flex flex-col gap-space-2xs">
+<span class="font-body-base text-body-base font-semibold text-on-surface">Review</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                  Interactive side-by-side verification with smart OCR coordinates, confidence scores, duplicate checks, and GL account assignments.
+                </p>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="flex items-start gap-space-md">
+<div class="w-7 h-7 rounded-full bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center font-data-mono-sm text-data-mono-sm font-bold shrink-0 mt-0.5">
+                3
+              </div>
+<div class="flex flex-col gap-space-2xs">
+<span class="font-body-base text-body-base font-semibold text-on-surface">Export</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                  One-click batch push to Google Sheets, CSV accounting packages, QuickBooks, Xero, or custom webhook endpoints.
+                </p>
+</div>
+</div>
+</div>
+<!-- Accuracy Metric Callout -->
+<div class="mt-space-xs p-space-md bg-surface-container rounded-lg flex items-center justify-between">
+<div class="flex flex-col">
+<span class="text-label-caps font-label-caps uppercase text-on-surface-variant tracking-wider">Median Extraction Time</span>
+<span class="text-data-mono-base font-data-mono-base text-on-surface font-bold">1.84 seconds</span>
+</div>
+<span class="inline-flex items-center gap-1 text-data-mono-sm font-data-mono-sm text-secondary font-semibold">
+<span class="material-symbols-outlined text-sm">bolt</span> 99.4% F1
+            </span>
+</div>
+</div>
+<!-- Demo Mode Notice Card -->
+<div class="bg-surface-container-low rounded-xl p-space-xl shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center gap-space-sm text-secondary">
+<span class="material-symbols-outlined text-xl">shield</span>
+<h4 class="font-headline-md text-headline-md text-on-surface">Demo Sandbox</h4>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Uploaded files are processed locally in demo sandbox memory and automatically expunged after 24 hours. No external model training occurs with uploaded client records.
+          </p>
+<div class="flex items-center gap-space-sm font-data-mono-sm text-data-mono-sm text-tertiary">
+<span class="material-symbols-outlined text-base">lock</span>
+<span>AES-256 in-flight ephemeral buffer</span>
+</div>
+</div>
+<!-- Quick Tips Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-xl shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center gap-space-sm text-on-surface">
+<span class="material-symbols-outlined text-lg text-primary">lightbulb</span>
+<h4 class="font-headline-md text-headline-md">Ingestion Guidelines</h4>
+</div>
+<ul class="flex flex-col gap-space-sm text-body-sm font-body-sm text-on-surface-variant">
+<li class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-sm text-secondary mt-1">check_circle</span>
+<span><strong>Supported formats:</strong> Scanned PDF, digital PDF invoices, thermal receipts, mobile photos.</span>
+</li>
+<li class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-sm text-secondary mt-1">check_circle</span>
+<span><strong>Resolution:</strong> 300 DPI yields optimal line item parsing for multi-page statements.</span>
+</li>
+<li class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-sm text-secondary mt-1">check_circle</span>
+<span><strong>Clipboard:</strong> Press ⌘V anywhere on this canvas to instantly append screenshot receipts.</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Quick micro-interaction handler for Sample Invoices button
+  const sampleBtn = document.getElementById('sampleBtn');
+  if (sampleBtn) {
+    sampleBtn.addEventListener('click', () => {
+      const originalText = sampleBtn.innerHTML;
+      sampleBtn.innerHTML = '<span class="material-symbols-outlined text-secondary text-lg animate-spin">refresh</span><span>Injecting 3 test files...</span>';
+      sampleBtn.classList.add('opacity-75');
+      setTimeout(() => {
+        sampleBtn.innerHTML = '<span class="material-symbols-outlined text-secondary text-lg">check</span><span>Samples queued!</span>';
+        setTimeout(() => {
+          sampleBtn.innerHTML = originalText;
+          sampleBtn.classList.remove('opacity-75');
+        }, 1500);
+      }, 700);
+    });
+  }
+
+  // Drag and drop feedback
+  const dropzone = document.getElementById('dropzone');
+  if (dropzone) {
+    ['dragenter', 'dragover'].forEach(name => {
+      dropzone.addEventListener(name, (e) => {
+        e.preventDefault();
+        dropzone.classList.add('bg-surface-container-high', 'scale-[1.005]');
+      });
+    });
+    ['dragleave', 'drop'].forEach(name => {
+      dropzone.addEventListener(name, (e) => {
+        e.preventDefault();
+        dropzone.classList.remove('bg-surface-container-high', 'scale-[1.005]');
+      });
+    });
+  }
+</script></main></div></body></html>

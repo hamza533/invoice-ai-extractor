@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={"darkMode":"class","theme":{"extend":{"colors":{"primary-container":"#2563eb","surface-container-lowest":"#ffffff","on-secondary-container":"#fffbff","inverse-on-surface":"#eef0ff","inverse-primary":"#b4c5ff","surface-container-highest":"#dae2fd","tertiary-container":"#606e83","on-error-container":"#93000a","on-secondary":"#ffffff","surface-container-low":"#f2f3ff","secondary-fixed-dim":"#b7c4ff","on-tertiary-fixed-variant":"#3a485b","on-primary-container":"#eeefff","surface-variant":"#dae2fd","tertiary":"#48566a","surface-tint":"#0053db","background":"#faf8ff","on-surface":"#131b2e","surface":"#faf8ff","surface-dim":"#d2d9f4","tertiary-fixed-dim":"#b9c7df","secondary-container":"#4069f2","on-tertiary":"#ffffff","on-tertiary-fixed":"#0d1c2e","primary-fixed-dim":"#b4c5ff","secondary":"#1d4ed8","outline-variant":"#c3c6d7","on-background":"#131b2e","on-primary-fixed-variant":"#003ea8","primary":"#004ac6","on-surface-variant":"#434655","primary-fixed":"#dbe1ff","outline":"#737686","on-secondary-fixed":"#001551","on-primary":"#ffffff","error-container":"#ffdad6","error":"#ba1a1a","on-tertiary-container":"#e9f0ff","inverse-surface":"#283044","surface-container":"#eaedff","secondary-fixed":"#dce1ff","on-secondary-fixed-variant":"#0039b5","on-primary-fixed":"#00174b","surface-bright":"#faf8ff","tertiary-fixed":"#d5e3fc","on-error":"#ffffff","surface-container-high":"#e2e7ff"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-2xs":"0.125rem","space-sm":"0.5rem","gutter":"1rem","space-xs":"0.25rem","space-xl":"1.5rem","margin-desktop":"2rem","space-lg":"1rem","margin":"1rem","gutter-desktop":"1.5rem","space-md":"0.75rem","space-2xl":"2rem"},"fontFamily":{"body-lg":["Inter"],"headline-md":["Inter"],"headline-xl":["Inter"],"headline-lg":["Inter"],"data-mono-lg":["JetBrains Mono"],"label-caps":["Inter"],"body-sm":["Inter"],"headline-xl-mobile":["Inter"],"data-mono-base":["JetBrains Mono"],"data-mono-sm":["JetBrains Mono"],"body-base":["Inter"]},"fontSize":{"body-lg":["15px",{"lineHeight":"22px","fontWeight":"400"}],"headline-md":["18px",{"lineHeight":"24px","letterSpacing":"-0.01em","fontWeight":"600"}],"headline-xl":["30px",{"lineHeight":"38px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-lg":["22px",{"lineHeight":"28px","letterSpacing":"-0.015em","fontWeight":"600"}],"data-mono-lg":["18px",{"lineHeight":"24px","letterSpacing":"-0.02em","fontWeight":"600"}],"label-caps":["11px",{"lineHeight":"16px","letterSpacing":"0.05em","fontWeight":"600"}],"body-sm":["13px",{"lineHeight":"18px","fontWeight":"400"}],"headline-xl-mobile":["24px",{"lineHeight":"32px","letterSpacing":"-0.015em","fontWeight":"700"}],"data-mono-base":["13px",{"lineHeight":"18px","fontWeight":"500"}],"data-mono-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"body-base":["14px",{"lineHeight":"20px","fontWeight":"400"}]}}}}</script></head><body class="bg-surface font-body-base text-body-base text-on-surface antialiased"><aside class="fixed left-0 top-0 h-screen w-64 bg-surface-container-lowest border-r border-outline-variant z-50 flex flex-col justify-between"><div class="flex flex-col"><div class="h-16 px-space-xl flex items-center gap-space-sm border-b border-outline-variant"><img alt="InvoiceAI Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCS39PLwj_owQ5MQuV4aJSy88hmsft15LEMEyZMp_yd2s3d8Bi6zJI4FCOOSiO08Qt_GhyyYEnBvv5TduZzGkMNrW5H_YQlhVAHcHan5liKMcPzTb6RnTTbWharZeUc8xm8PV8t9HnUk64TBjonUzBOzd31zCV5_-rQoLSDWaAju02KBMYaaRMl0_03oOEB3DAhYE5jfxBMuyBBnnd2OX_63OH9tgpivHSTgVKmlmE"/><span class="font-headline-md text-headline-md text-on-surface tracking-tight">InvoiceAI</span></div><div class="px-space-md pt-space-lg"><span class="px-space-sm text-label-caps font-label-caps uppercase text-on-surface-variant tracking-wider">Workspace</span></div><nav class="flex flex-col gap-space-2xs px-space-md pt-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-semibold"><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-base text-body-base" data-path="documents" href="#"><span class="material-symbols-outlined text-xl">description</span><span>Documents</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-base text-body-base" data-path="upload" href="#"><span class="material-symbols-outlined text-xl">cloud_upload</span><span>Upload</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-base text-body-base" data-path="exports" href="#"><span class="material-symbols-outlined text-xl">file_download</span><span>Exports</span></a><a aria-current="page" class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg transition-colors bg-primary-container text-on-primary-container font-semibold" data-path="settings" href="#"><span class="material-symbols-outlined text-xl">tune</span><span>Settings</span></a></nav></div><div class="p-space-lg border-t border-outline-variant bg-surface-container-low"><div class="flex items-center justify-between mb-space-xs"><span class="text-body-sm font-body-sm text-on-surface-variant">Storage Quota</span><span class="text-data-mono-sm font-data-mono-sm text-on-surface font-semibold">78%</span></div><div class="w-full h-1.5 bg-surface-container-highest rounded-full overflow-hidden mb-space-xs"><div class="h-full bg-primary-container rounded-full" style="width: 78%;"></div></div><p class="text-data-mono-sm font-data-mono-sm text-on-surface-variant">1,560 / 2,000 Invoices</p></div></aside><div class="pl-64 flex flex-col min-h-screen"><header class="fixed top-0 left-64 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl border-b border-outline-variant z-40 px-space-xl flex items-center justify-between"><div class="flex items-center gap-space-lg"><span class="inline-flex items-center gap-space-2xs px-space-sm py-0.5 rounded-full text-label-caps font-label-caps bg-secondary-fixed text-on-secondary-fixed border border-secondary-fixed-dim"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>DEMO MODE</span><div class="hidden md:flex items-center gap-space-sm px-space-md py-space-xs bg-surface-container-low border border-outline-variant rounded-lg text-on-surface-variant text-body-sm font-body-sm"><span class="material-symbols-outlined text-base">search</span><span>Search invoices, GL codes, vendors...</span><kbd class="ml-space-md px-space-2xs py-0.5 text-data-mono-sm font-data-mono-sm bg-surface-container-lowest border border-outline-variant rounded shadow-xs text-on-surface">⌘K</kbd></div></div><div class="flex items-center gap-space-lg"><button class="relative p-space-xs rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors" type="button"><span class="material-symbols-outlined text-xl">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-error"></span></button><div class="h-6 w-px bg-outline-variant"></div><div class="flex items-center gap-space-md"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtCJO_yTUoIYGaDw2s2s06gaS_8Sg50KY9B29z5CLt9mZChNHoPdk29RkeE2PPsAgLoZhdQZUuNQ84_xt5DuL2s14CeaCQr3n93lSZoiKJS9sV6xxru2RkAHXcybHn91pRYHe75nBTvhR-MldR0DuFlBReS3rJ3Sb3JSSjZsBIzN9FZYuZpTAEJzFujDr_hBwAg86zVnGkIqR-UeyrhXKRkUvM8a-YRFIRyK7sNcI"/><div class="hidden sm:flex flex-col text-left"><span class="text-body-sm font-body-sm font-semibold text-on-surface leading-tight">Sarah Jenkins</span><span class="text-label-caps font-label-caps text-on-surface-variant uppercase tracking-wider">Bookkeeper</span></div></div></div></header><main class="w-full pt-16 bg-surface min-h-[calc(100vh-4rem)]"><div class="flex flex-col w-full">
+<div class="px-gutter-desktop py-space-xl max-w-[1600px] w-full mx-auto flex flex-col gap-space-2xl">
+<!-- Top Configuration Header & Status Summary -->
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-lg bg-surface-container-lowest p-space-xl rounded-xl shadow-sm">
+<div class="flex flex-col gap-space-xs max-w-2xl">
+<div class="flex items-center gap-space-sm mb-space-2xs">
+<span class="inline-flex items-center justify-center p-space-xs rounded-lg bg-primary-container text-on-primary-container">
+<span class="material-symbols-outlined text-lg">tune</span>
+</span>
+<span class="text-label-caps font-label-caps uppercase text-primary tracking-widest">Configuration Console</span>
+<span class="inline-block w-1.5 h-1.5 rounded-full bg-outline-variant"></span>
+<span class="text-label-caps font-label-caps text-on-surface-variant uppercase">Runtime v4.1.2</span>
+</div>
+<h1 class="text-headline-xl font-headline-xl text-on-surface tracking-tight">Settings & Rules</h1>
+<p class="text-body-base font-body-base text-on-surface-variant">
+          Configure AI extraction confidence thresholds, automated validation guards, and data integrations.
+        </p>
+</div>
+<!-- Quick Metrics Strip -->
+<div class="flex items-center gap-space-md flex-wrap">
+<div class="flex items-center gap-space-md bg-surface-container-low px-space-lg py-space-sm rounded-lg">
+<div class="w-8 h-8 rounded-full bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed">
+<span class="material-symbols-outlined text-base">verified_user</span>
+</div>
+<div class="flex flex-col">
+<span class="text-label-caps font-label-caps text-on-surface-variant uppercase">Active Guards</span>
+<span class="text-data-mono-base font-data-mono-base text-on-surface font-semibold">4 Enforced</span>
+</div>
+</div>
+<div class="flex items-center gap-space-md bg-surface-container-low px-space-lg py-space-sm rounded-lg">
+<div class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-base">hub</span>
+</div>
+<div class="flex flex-col">
+<span class="text-label-caps font-label-caps text-on-surface-variant uppercase">Sync Pipeline</span>
+<span class="text-data-mono-base font-data-mono-base text-on-surface font-semibold">Live / 2 Linked</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Main Settings Bento-Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-start">
+<!-- CARD 1: Extraction Settings -->
+<section class="lg:col-span-6 bg-surface-container-lowest rounded-xl p-space-xl shadow-sm flex flex-col gap-space-xl">
+<div class="flex items-start justify-between pb-space-md">
+<div class="flex items-center gap-space-md">
+<div class="p-space-xs rounded-lg bg-surface-container text-primary">
+<span class="material-symbols-outlined text-xl">psychology</span>
+</div>
+<div>
+<h2 class="text-headline-md font-headline-md text-on-surface">Extraction Settings</h2>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Model sensitivity and secondary fallback triggers</p>
+</div>
+</div>
+<span class="px-space-sm py-0.5 rounded-full text-label-caps font-label-caps bg-surface-container-high text-on-surface-variant">Core Engine</span>
+</div>
+<!-- Slider Block -->
+<div class="bg-surface-container-low p-space-lg rounded-lg flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<label class="text-body-base font-body-base font-semibold text-on-surface flex items-center gap-space-xs" for="conf-slider">
+              Confidence Threshold
+              <span class="material-symbols-outlined text-sm text-on-surface-variant cursor-help" title="Invoices below this mark are automatically flagged">info</span>
+</label>
+<span class="text-data-mono-lg font-data-mono-lg text-primary font-bold px-space-sm py-0.5 bg-surface-container-lowest rounded shadow-sm" id="slider-val">80%</span>
+</div>
+<div class="relative w-full pt-space-xs">
+<input class="w-full h-2 bg-surface-container-highest rounded-lg appearance-none cursor-pointer accent-primary-container" id="conf-slider" max="100" min="50" oninput="document.getElementById('slider-val').innerText = this.value + '%'" type="range" value="80"/>
+<div class="flex justify-between items-center text-data-mono-sm font-data-mono-sm text-on-surface-variant mt-space-xs px-0.5">
+<span>60% (Relaxed)</span>
+<span class="text-primary font-semibold">80% (Recommended)</span>
+<span>95% (Strict)</span>
+</div>
+</div>
+<div class="flex items-start gap-space-sm bg-surface-container-lowest p-space-md rounded-lg text-on-surface-variant">
+<span class="material-symbols-outlined text-lg text-primary mt-0.5">warning_amber</span>
+<p class="text-body-sm font-body-sm">
+              Fields with confidence below <span class="font-semibold text-on-surface">80%</span> will be flagged in amber for manual bookkeeper review before ledger sync.
+            </p>
+</div>
+</div>
+<!-- Toggles Section -->
+<div class="flex flex-col gap-space-lg">
+<!-- Toggle 1: Fallback -->
+<div class="flex items-start justify-between gap-space-md">
+<div class="flex flex-col pr-space-md">
+<span class="text-body-base font-body-base font-semibold text-on-surface">AI fallback for missing fields</span>
+<span class="text-body-sm font-body-sm text-on-surface-variant">
+                Uses secondary generative vision model if standard OCR fails on handwritten notes or low-contrast thermal receipts.
+              </span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer shrink-0 mt-1">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-surface-container-lowest after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-surface-container-lowest after:border-surface-container-highest after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</div>
+<!-- Toggle 2: Auto-Approve -->
+<div class="flex items-start justify-between gap-space-md">
+<div class="flex flex-col pr-space-md">
+<span class="text-body-base font-body-base font-semibold text-on-surface">Auto-approve documents with no issues</span>
+<span class="text-body-sm font-body-sm text-on-surface-variant">
+                Automatically transition documents with >95% confidence and zero validation flags directly into Approved state.
+              </span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer shrink-0 mt-1">
+<input class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-surface-container-lowest after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-surface-container-lowest after:border-surface-container-highest after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</div>
+<!-- Model Selector -->
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<label class="text-body-sm font-body-sm font-semibold text-on-surface">OCR Engine Baseline</label>
+<div class="relative">
+<select class="w-full h-10 px-space-md pr-space-xl bg-surface-container-low text-on-surface font-body-base text-body-base rounded-lg appearance-none cursor-pointer outline-none focus:bg-surface-container-lowest shadow-sm">
+<option selected="">Azure AI Document Intelligence v4.0 (Default)</option>
+<option>AWS Textract Invoicing Specialized v3.1</option>
+<option>Google Cloud Document AI (Procurement Expense 2.0)</option>
+<option>InvoiceAI Hybrid DeepParse Ensemble</option>
+</select>
+<div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-space-md text-on-surface-variant">
+<span class="material-symbols-outlined text-lg">expand_more</span>
+</div>
+</div>
+<span class="text-data-mono-sm font-data-mono-sm text-on-surface-variant">Latency: ~410ms per page • Field extraction precision: 99.4%</span>
+</div>
+</div>
+</section>
+<!-- CARD 2: Validation Rules -->
+<section class="lg:col-span-6 bg-surface-container-lowest rounded-xl p-space-xl shadow-sm flex flex-col gap-space-xl">
+<div class="flex items-start justify-between pb-space-md">
+<div class="flex items-center gap-space-md">
+<div class="p-space-xs rounded-lg bg-surface-container text-primary">
+<span class="material-symbols-outlined text-xl">fact_check</span>
+</div>
+<div>
+<h2 class="text-headline-md font-headline-md text-on-surface">Validation Rules</h2>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Algorithmic double-entry consistency safeguards</p>
+</div>
+</div>
+<span class="px-space-sm py-0.5 rounded-full text-label-caps font-label-caps bg-secondary-fixed text-on-secondary-fixed font-semibold">Strict Audit</span>
+</div>
+<div class="flex flex-col gap-space-lg divide-surface-container-low">
+<!-- Rule 1 -->
+<div class="flex items-start justify-between gap-space-md pb-space-xs">
+<div class="flex flex-col pr-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="text-body-base font-body-base font-semibold text-on-surface">Totals must add up</span>
+<span class="text-label-caps font-label-caps text-secondary font-bold uppercase">Mathematical Guard</span>
+</div>
+<span class="text-body-sm font-body-sm text-on-surface-variant">
+                Enforces that itemized line items sum strictly equals subtotal, and subtotal + tax equals total amount.
+              </span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer shrink-0 mt-1">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-surface-container-lowest after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-surface-container-lowest after:border-surface-container-highest after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</div>
+<!-- Rule 2 -->
+<div class="flex items-start justify-between gap-space-md pb-space-xs">
+<div class="flex flex-col pr-space-md">
+<span class="text-body-base font-body-base font-semibold text-on-surface">Due date after invoice date</span>
+<span class="text-body-sm font-body-sm text-on-surface-variant">
+                Flags any invoice where the payment due date chronologically precedes the original issue date.
+              </span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer shrink-0 mt-1">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-surface-container-lowest after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-surface-container-lowest after:border-surface-container-highest after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</div>
+<!-- Rule 3 -->
+<div class="flex items-start justify-between gap-space-md pb-space-xs">
+<div class="flex flex-col pr-space-md">
+<span class="text-body-base font-body-base font-semibold text-on-surface">Duplicate detection</span>
+<span class="text-body-sm font-body-sm text-on-surface-variant">
+                Cross-references vendor name, invoice number, and currency total against all uploads within the past 180 days.
+              </span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer shrink-0 mt-1">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-surface-container-lowest after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-surface-container-lowest after:border-surface-container-highest after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</div>
+<!-- Rule 4 -->
+<div class="flex items-start justify-between gap-space-md pb-space-xs">
+<div class="flex flex-col pr-space-md">
+<span class="text-body-base font-body-base font-semibold text-on-surface">Valid currency code</span>
+<span class="text-body-sm font-body-sm text-on-surface-variant">
+                Requires standard ISO-4217 international currency formatting (e.g. USD, EUR, GBP, CAD, AUD).
+              </span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer shrink-0 mt-1">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-surface-container-lowest after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-surface-container-lowest after:border-surface-container-highest after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</div>
+<!-- Tolerance Parameter -->
+<div class="bg-surface-container-low p-space-md rounded-lg flex flex-col sm:flex-row sm:items-center justify-between gap-space-md">
+<div>
+<label class="text-body-base font-body-base font-semibold text-on-surface block" for="tolerance-input">Rounding tolerance</label>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Allow small rounding discrepancies on line-item tax allocations</p>
+</div>
+<div class="relative w-36 shrink-0">
+<span class="absolute inset-y-0 left-0 pl-space-md flex items-center text-on-surface-variant font-data-mono-base text-data-mono-base">$</span>
+<input class="w-full h-10 pl-space-xl pr-space-md bg-surface-container-lowest text-on-surface font-data-mono-base text-data-mono-base rounded-lg outline-none focus:bg-surface-container-lowest shadow-sm text-right" id="tolerance-input" type="text" value="0.05"/>
+</div>
+</div>
+</div>
+</section>
+<!-- CARD 3: Integrations & API -->
+<section class="lg:col-span-7 bg-surface-container-lowest rounded-xl p-space-xl shadow-sm flex flex-col gap-space-xl">
+<div class="flex items-start justify-between pb-space-md">
+<div class="flex items-center gap-space-md">
+<div class="p-space-xs rounded-lg bg-surface-container text-primary">
+<span class="material-symbols-outlined text-xl">lan</span>
+</div>
+<div>
+<h2 class="text-headline-md font-headline-md text-on-surface">Integrations & API</h2>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Real-time sync destinations and headless endpoints</p>
+</div>
+</div>
+<span class="px-space-sm py-0.5 rounded-full text-label-caps font-label-caps bg-surface-container text-on-surface-variant">External Pipeline</span>
+</div>
+<div class="flex flex-col gap-space-xl">
+<!-- Google Sheets -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<label class="text-body-base font-body-base font-semibold text-on-surface flex items-center gap-space-xs" for="sheet-id">
+<span class="material-symbols-outlined text-base text-primary">table_chart</span>
+                Google Spreadsheet ID
+              </label>
+<span class="inline-flex items-center gap-1 text-data-mono-sm font-data-mono-sm text-primary font-semibold">
+<span class="material-symbols-outlined text-sm">check_circle</span> Connected
+              </span>
+</div>
+<div class="flex flex-col sm:flex-row gap-space-sm">
+<input class="flex-1 h-10 px-space-md bg-surface-container-low text-on-surface font-data-mono-base text-data-mono-base rounded-lg outline-none focus:bg-surface-container-lowest shadow-sm" id="sheet-id" type="text" value="1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms"/>
+<button class="h-10 px-space-lg rounded-lg bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-body-base text-body-base font-semibold transition-colors flex items-center justify-center gap-space-xs whitespace-nowrap shadow-xs" type="button">
+<span class="material-symbols-outlined text-base">sync</span>
+<span>Test Connection</span>
+</button>
+</div>
+<span class="text-data-mono-sm font-data-mono-sm text-on-surface-variant">Auto-appends new invoices to sheet tab: 'GL_Staging_2025'</span>
+</div>
+<!-- Webhook URL -->
+<div class="flex flex-col gap-space-xs">
+<label class="text-body-base font-body-base font-semibold text-on-surface flex items-center gap-space-xs" for="webhook-url">
+<span class="material-symbols-outlined text-base text-primary">webhook</span>
+              Webhook Destination URL
+            </label>
+<div class="flex flex-col sm:flex-row gap-space-sm">
+<input class="flex-1 h-10 px-space-md bg-surface-container-low text-on-surface font-data-mono-base text-data-mono-base rounded-lg outline-none focus:bg-surface-container-lowest shadow-sm" id="webhook-url" type="url" value="https://api.nexusfinance.io/v1/invoices/webhook"/>
+<button class="h-10 px-space-lg rounded-lg bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-body-base text-body-base font-semibold transition-colors flex items-center justify-center gap-space-xs whitespace-nowrap shadow-xs" type="button">
+<span class="material-symbols-outlined text-base">send</span>
+<span>Send Test Ping</span>
+</button>
+</div>
+<span class="text-data-mono-sm font-data-mono-sm text-on-surface-variant">Dispatches POST payload on events: invoice.processed, invoice.flagged</span>
+</div>
+<!-- API Token -->
+<div class="flex flex-col gap-space-xs">
+<label class="text-body-base font-body-base font-semibold text-on-surface flex items-center gap-space-xs" for="api-token">
+<span class="material-symbols-outlined text-base text-primary">key</span>
+              Production API Secret Token
+            </label>
+<div class="flex flex-col sm:flex-row gap-space-sm">
+<div class="relative flex-1">
+<input class="w-full h-10 px-space-md pr-space-2xl bg-surface-container-low text-on-surface font-data-mono-base text-data-mono-base rounded-lg outline-none shadow-sm cursor-text selection:bg-primary-fixed" id="api-token" readonly="" type="text" value="inv_live_994a8f9c1e029471b6d43e5792x8192"/>
+<span class="absolute inset-y-0 right-0 pr-space-md flex items-center text-on-surface-variant">
+<span class="material-symbols-outlined text-base">lock</span>
+</span>
+</div>
+<div class="flex gap-space-xs">
+<button class="h-10 px-space-md rounded-lg bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-body-base text-body-base font-semibold transition-colors flex items-center justify-center gap-space-xs shadow-xs" onclick="navigator.clipboard.writeText('inv_live_994a8f9c1e029471b6d43e5792x8192')" title="Copy to clipboard" type="button">
+<span class="material-symbols-outlined text-base">content_copy</span>
+<span>Copy</span>
+</button>
+<button class="h-10 px-space-md rounded-lg bg-surface-container-low hover:bg-surface-container-high text-on-surface font-body-base text-body-base font-medium transition-colors flex items-center justify-center gap-space-xs shadow-xs" type="button">
+<span class="material-symbols-outlined text-base">refresh</span>
+<span>Regenerate</span>
+</button>
+</div>
+</div>
+<span class="text-data-mono-sm font-data-mono-sm text-on-surface-variant">Created on Jan 14, 2025 • Last used 12 minutes ago</span>
+</div>
+</div>
+</section>
+<!-- CARD 4: Demo Mode & Data Retention -->
+<section class="lg:col-span-5 bg-surface-container-lowest rounded-xl p-space-xl shadow-sm flex flex-col gap-space-xl relative overflow-hidden">
+<!-- Subtle tone strip -->
+<div class="absolute -right-8 -top-8 w-32 h-32 bg-secondary-fixed/30 rounded-full blur-2xl pointer-events-none"></div>
+<div class="flex items-start justify-between pb-space-md">
+<div class="flex items-center gap-space-md">
+<div class="p-space-xs rounded-lg bg-secondary-fixed text-on-secondary-fixed">
+<span class="material-symbols-outlined text-xl">hourglass_empty</span>
+</div>
+<div>
+<h2 class="text-headline-md font-headline-md text-on-surface">Demo Environment</h2>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Ephemeral sandbox constraints & quotas</p>
+</div>
+</div>
+<span class="px-space-sm py-0.5 rounded-full text-label-caps font-label-caps bg-secondary text-on-secondary font-semibold uppercase tracking-wider">Active Demo</span>
+</div>
+<!-- Explanatory Banner -->
+<div class="bg-surface-container-low p-space-lg rounded-xl flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs text-secondary">
+<span class="material-symbols-outlined text-lg">schedule</span>
+<span class="text-label-caps font-label-caps font-bold uppercase tracking-wider">Automated Sandbox Purge</span>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface leading-relaxed">
+            You are currently running in InvoiceAI Demo Sandbox. All uploaded PDF and image documents are automatically deleted after <span class="font-semibold text-on-surface">24 hours of inactivity</span>. Export your parsed results to prevent data loss.
+          </p>
+</div>
+<!-- Gauges & Metrics -->
+<div class="flex flex-col gap-space-lg">
+<!-- Daily Processed Usage -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between text-body-sm font-body-sm">
+<span class="text-on-surface font-semibold">Daily Processing Quota</span>
+<span class="text-data-mono-sm font-data-mono-sm text-on-surface-variant font-medium">14 / 50 files (28%)</span>
+</div>
+<div class="w-full h-2.5 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-primary-container rounded-full transition-all duration-300" style="width: 28%;"></div>
+</div>
+<div class="flex justify-between items-center text-data-mono-sm font-data-mono-sm text-on-surface-variant">
+<span>Resets at 00:00 UTC</span>
+<span>36 docs remaining</span>
+</div>
+</div>
+<!-- Storage Meter -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between text-body-sm font-body-sm">
+<span class="text-on-surface font-semibold">Temporary Sandbox Storage</span>
+<span class="text-data-mono-sm font-data-mono-sm text-on-surface-variant font-medium">38.4 MB / 500 MB</span>
+</div>
+<div class="w-full h-2.5 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-secondary rounded-full transition-all duration-300" style="width: 7.68%;"></div>
+</div>
+<div class="flex justify-between items-center text-data-mono-sm font-data-mono-sm text-on-surface-variant">
+<span>Allocated for current session</span>
+<span>461.6 MB free</span>
+</div>
+</div>
+<!-- Visual Telemetry Mini-Stat -->
+<div class="grid grid-cols-2 gap-space-sm pt-space-xs">
+<div class="p-space-md rounded-lg bg-surface-container-low flex flex-col">
+<span class="text-label-caps font-label-caps text-on-surface-variant uppercase">Session TTL</span>
+<span class="text-data-mono-base font-data-mono-base text-on-surface font-semibold">23h 48m left</span>
+</div>
+<div class="p-space-md rounded-lg bg-surface-container-low flex flex-col">
+<span class="text-label-caps font-label-caps text-on-surface-variant uppercase">Isolated Bucket</span>
+<span class="text-data-mono-base font-data-mono-base text-on-surface font-semibold">us-east-demo-09</span>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Bottom Action Bar / Execution Bar -->
+<div class="sticky bottom-6 w-full mt-space-md z-30">
+<div class="bg-surface-container-lowest/95 backdrop-blur-md p-space-lg rounded-xl shadow-xl flex flex-col sm:flex-row items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-sm text-on-surface-variant">
+<span class="inline-block w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span class="text-body-sm font-body-sm">All changes are saved automatically to your browser session.</span>
+</div>
+<div class="flex items-center gap-space-md w-full sm:w-auto justify-end">
+<button class="px-space-lg py-space-sm rounded-lg bg-surface-container-low hover:bg-surface-container-high text-on-surface font-body-base text-body-base font-semibold transition-colors shadow-xs" type="button">
+            Reset to Defaults
+          </button>
+<button class="px-space-xl py-space-sm rounded-lg bg-primary-container hover:bg-primary text-on-primary font-body-base text-body-base font-semibold shadow-md transition-all flex items-center gap-space-xs" type="button">
+<span class="material-symbols-outlined text-lg">check</span>
+<span>Save Changes</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div></main></div></body></html>

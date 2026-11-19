@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={"darkMode":"class","theme":{"extend":{"colors":{"primary-container":"#2563eb","surface-container-lowest":"#ffffff","on-secondary-container":"#fffbff","inverse-on-surface":"#eef0ff","inverse-primary":"#b4c5ff","surface-container-highest":"#dae2fd","tertiary-container":"#606e83","on-error-container":"#93000a","on-secondary":"#ffffff","surface-container-low":"#f2f3ff","secondary-fixed-dim":"#b7c4ff","on-tertiary-fixed-variant":"#3a485b","on-primary-container":"#eeefff","surface-variant":"#dae2fd","tertiary":"#48566a","surface-tint":"#0053db","background":"#faf8ff","on-surface":"#131b2e","surface":"#faf8ff","surface-dim":"#d2d9f4","tertiary-fixed-dim":"#b9c7df","secondary-container":"#4069f2","on-tertiary":"#ffffff","on-tertiary-fixed":"#0d1c2e","primary-fixed-dim":"#b4c5ff","secondary":"#1d4ed8","outline-variant":"#c3c6d7","on-background":"#131b2e","on-primary-fixed-variant":"#003ea8","primary":"#004ac6","on-surface-variant":"#434655","primary-fixed":"#dbe1ff","outline":"#737686","on-secondary-fixed":"#001551","on-primary":"#ffffff","error-container":"#ffdad6","error":"#ba1a1a","on-tertiary-container":"#e9f0ff","inverse-surface":"#283044","surface-container":"#eaedff","secondary-fixed":"#dce1ff","on-secondary-fixed-variant":"#0039b5","on-primary-fixed":"#00174b","surface-bright":"#faf8ff","tertiary-fixed":"#d5e3fc","on-error":"#ffffff","surface-container-high":"#e2e7ff"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-2xs":"0.125rem","space-sm":"0.5rem","gutter":"1rem","space-xs":"0.25rem","space-xl":"1.5rem","margin-desktop":"2rem","space-lg":"1rem","margin":"1rem","gutter-desktop":"1.5rem","space-md":"0.75rem","space-2xl":"2rem"},"fontFamily":{"body-lg":["Inter"],"headline-md":["Inter"],"headline-xl":["Inter"],"headline-lg":["Inter"],"data-mono-lg":["JetBrains Mono"],"label-caps":["Inter"],"body-sm":["Inter"],"headline-xl-mobile":["Inter"],"data-mono-base":["JetBrains Mono"],"data-mono-sm":["JetBrains Mono"],"body-base":["Inter"]},"fontSize":{"body-lg":["15px",{"lineHeight":"22px","fontWeight":"400"}],"headline-md":["18px",{"lineHeight":"24px","letterSpacing":"-0.01em","fontWeight":"600"}],"headline-xl":["30px",{"lineHeight":"38px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-lg":["22px",{"lineHeight":"28px","letterSpacing":"-0.015em","fontWeight":"600"}],"data-mono-lg":["18px",{"lineHeight":"24px","letterSpacing":"-0.02em","fontWeight":"600"}],"label-caps":["11px",{"lineHeight":"16px","letterSpacing":"0.05em","fontWeight":"600"}],"body-sm":["13px",{"lineHeight":"18px","fontWeight":"400"}],"headline-xl-mobile":["24px",{"lineHeight":"32px","letterSpacing":"-0.015em","fontWeight":"700"}],"data-mono-base":["13px",{"lineHeight":"18px","fontWeight":"500"}],"data-mono-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"body-base":["14px",{"lineHeight":"20px","fontWeight":"400"}]}}}}</script></head><body class="bg-surface font-body-base text-body-base text-on-surface antialiased"><aside class="fixed left-0 top-0 h-screen w-64 bg-surface-container-lowest border-r border-outline-variant z-50 flex flex-col justify-between"><div class="flex flex-col"><div class="h-16 px-space-xl flex items-center gap-space-sm border-b border-outline-variant"><img alt="InvoiceAI Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCS39PLwj_owQ5MQuV4aJSy88hmsft15LEMEyZMp_yd2s3d8Bi6zJI4FCOOSiO08Qt_GhyyYEnBvv5TduZzGkMNrW5H_YQlhVAHcHan5liKMcPzTb6RnTTbWharZeUc8xm8PV8t9HnUk64TBjonUzBOzd31zCV5_-rQoLSDWaAju02KBMYaaRMl0_03oOEB3DAhYE5jfxBMuyBBnnd2OX_63OH9tgpivHSTgVKmlmE"/><span class="font-headline-md text-headline-md text-on-surface tracking-tight">InvoiceAI</span></div><div class="px-space-md pt-space-lg"><span class="px-space-sm text-label-caps font-label-caps uppercase text-on-surface-variant tracking-wider">Workspace</span></div><nav class="flex flex-col gap-space-2xs px-space-md pt-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-semibold"><a aria-current="page" class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg transition-colors bg-primary-container text-on-primary-container font-semibold" data-path="documents" href="#"><span class="material-symbols-outlined text-xl">description</span><span>Documents</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-base text-body-base" data-path="upload" href="#"><span class="material-symbols-outlined text-xl">cloud_upload</span><span>Upload</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-base text-body-base" data-path="exports" href="#"><span class="material-symbols-outlined text-xl">file_download</span><span>Exports</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-base text-body-base" data-path="settings" href="#"><span class="material-symbols-outlined text-xl">tune</span><span>Settings</span></a></nav></div><div class="p-space-lg border-t border-outline-variant bg-surface-container-low"><div class="flex items-center justify-between mb-space-xs"><span class="text-body-sm font-body-sm text-on-surface-variant">Storage Quota</span><span class="text-data-mono-sm font-data-mono-sm text-on-surface font-semibold">78%</span></div><div class="w-full h-1.5 bg-surface-container-highest rounded-full overflow-hidden mb-space-xs"><div class="h-full bg-primary-container rounded-full" style="width: 78%;"></div></div><p class="text-data-mono-sm font-data-mono-sm text-on-surface-variant">1,560 / 2,000 Invoices</p></div></aside><div class="pl-64 flex flex-col min-h-screen"><header class="fixed top-0 left-64 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl border-b border-outline-variant z-40 px-space-xl flex items-center justify-between"><div class="flex items-center gap-space-lg"><span class="inline-flex items-center gap-space-2xs px-space-sm py-0.5 rounded-full text-label-caps font-label-caps bg-secondary-fixed text-on-secondary-fixed border border-secondary-fixed-dim"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>DEMO MODE</span><div class="hidden md:flex items-center gap-space-sm px-space-md py-space-xs bg-surface-container-low border border-outline-variant rounded-lg text-on-surface-variant text-body-sm font-body-sm"><span class="material-symbols-outlined text-base">search</span><span>Search invoices, GL codes, vendors...</span><kbd class="ml-space-md px-space-2xs py-0.5 text-data-mono-sm font-data-mono-sm bg-surface-container-lowest border border-outline-variant rounded shadow-xs text-on-surface">⌘K</kbd></div></div><div class="flex items-center gap-space-lg"><button class="relative p-space-xs rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors" type="button"><span class="material-symbols-outlined text-xl">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-error"></span></button><div class="h-6 w-px bg-outline-variant"></div><div class="flex items-center gap-space-md"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtCJO_yTUoIYGaDw2s2s06gaS_8Sg50KY9B29z5CLt9mZChNHoPdk29RkeE2PPsAgLoZhdQZUuNQ84_xt5DuL2s14CeaCQr3n93lSZoiKJS9sV6xxru2RkAHXcybHn91pRYHe75nBTvhR-MldR0DuFlBReS3rJ3Sb3JSSjZsBIzN9FZYuZpTAEJzFujDr_hBwAg86zVnGkIqR-UeyrhXKRkUvM8a-YRFIRyK7sNcI"/><div class="hidden sm:flex flex-col text-left"><span class="text-body-sm font-body-sm font-semibold text-on-surface leading-tight">Sarah Jenkins</span><span class="text-label-caps font-label-caps text-on-surface-variant uppercase tracking-wider">Bookkeeper</span></div></div></div></header><main class="w-full pt-16 bg-surface min-h-[calc(100vh-4rem)]"><div class="flex flex-col w-full h-[calc(100vh-4rem)] overflow-hidden">
+<!-- Top Subheader Workspace Bar -->
+<header class="h-14 px-space-xl bg-surface-container-lowest flex items-center justify-between shadow-sm z-30 shrink-0">
+<div class="flex items-center gap-space-lg">
+<a class="inline-flex items-center gap-space-xs text-on-surface-variant hover:text-primary transition-colors text-body-sm font-body-sm group" href="#">
+<span class="material-symbols-outlined text-base group-hover:-translate-x-0.5 transition-transform">arrow_back</span>
+<span>Back to Documents</span>
+</a>
+<span class="w-1 h-3.5 bg-surface-container-highest rounded-full"></span>
+<div class="flex items-center gap-space-md">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-sm">
+<h1 class="text-headline-md font-headline-md text-on-surface tracking-tight leading-none">INV-2024-8841</h1>
+<span class="text-body-sm font-body-sm text-on-surface-variant font-medium">Acme Logistics & Freight</span>
+<span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-label-caps font-label-caps bg-amber-50 text-amber-900 shadow-xs">
+<span class="w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse"></span>
+              NEEDS REVIEW
+            </span>
+</div>
+</div>
+</div>
+<div class="hidden xl:flex items-center gap-space-xs px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant text-label-caps font-label-caps">
+<span class="material-symbols-outlined text-sm text-amber-600">error</span>
+<span>2 of 14 fields need review</span>
+</div>
+</div>
+<!-- Quick action tools -->
+<div class="flex items-center gap-space-sm">
+<button class="inline-flex items-center gap-space-xs px-space-md py-1.5 rounded-lg bg-surface-container-low hover:bg-surface-container-high text-on-surface text-body-sm font-body-sm transition-colors" title="View Audit Trail" type="button">
+<span class="material-symbols-outlined text-base text-tertiary">history_edu</span>
+<span class="hidden sm:inline">Audit Log</span>
+</button>
+<button class="inline-flex items-center gap-space-xs px-space-md py-1.5 rounded-lg bg-surface-container-low hover:bg-surface-container-high text-on-surface text-body-sm font-body-sm transition-colors" title="Download Source" type="button">
+<span class="material-symbols-outlined text-base text-tertiary">picture_as_pdf</span>
+<span class="hidden sm:inline">Original PDF</span>
+</button>
+</div>
+</header>
+<!-- 50/50 Split Inspection Layout -->
+<div class="flex-1 flex flex-col lg:flex-row overflow-hidden relative">
+<!-- LEFT PANE: Document OCR Visual Inspection Canvas (50%) -->
+<section aria-label="Original Invoice Preview" class="lg:w-1/2 flex flex-col h-full bg-surface-container-low/60 overflow-hidden relative">
+<!-- Viewer Toolbar -->
+<div class="h-11 px-space-lg bg-surface-container-lowest/80 backdrop-blur flex items-center justify-between shadow-xs shrink-0 select-none z-20">
+<div class="flex items-center gap-space-sm">
+<div class="flex items-center bg-surface-container-low rounded-lg p-0.5">
+<button class="p-1 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container-lowest transition-colors" id="zoomOutBtn" title="Zoom Out" type="button">
+<span class="material-symbols-outlined text-base">remove</span>
+</button>
+<span class="px-2 text-data-mono-sm font-data-mono-sm text-on-surface select-none" id="zoomLevel">100%</span>
+<button class="p-1 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container-lowest transition-colors" id="zoomInBtn" title="Zoom In" type="button">
+<span class="material-symbols-outlined text-base">add</span>
+</button>
+</div>
+<button class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-body-sm font-body-sm text-on-surface-variant hover:bg-surface-container transition-colors" type="button">
+<span class="material-symbols-outlined text-sm">fit_screen</span>
+<span class="hidden sm:inline">Fit Width</span>
+</button>
+<button class="p-1 text-on-surface-variant hover:text-on-surface hover:bg-surface-container rounded-lg transition-colors" title="Rotate Document" type="button">
+<span class="material-symbols-outlined text-base">rotate_right</span>
+</button>
+</div>
+<div class="flex items-center gap-space-md">
+<div class="flex items-center gap-1 text-body-sm font-body-sm text-on-surface-variant">
+<button class="p-1 text-on-surface-variant hover:text-on-surface rounded-lg disabled:opacity-40" disabled="" type="button">
+<span class="material-symbols-outlined text-base">chevron_left</span>
+</button>
+<span class="text-data-mono-sm font-data-mono-sm text-on-surface font-semibold">Page 1 of 2</span>
+<button class="p-1 text-on-surface-variant hover:text-on-surface rounded-lg hover:bg-surface-container transition-colors" type="button">
+<span class="material-symbols-outlined text-base">chevron_right</span>
+</button>
+</div>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded text-label-caps font-label-caps bg-primary-fixed text-on-primary-fixed">
+<span class="material-symbols-outlined text-xs">document_scanner</span>
+            OCR READY
+          </span>
+</div>
+</div>
+<!-- Scannable Document Interactive Viewport -->
+<div class="flex-1 overflow-auto p-space-xl flex justify-center items-start bg-slate-200/50" id="invoiceCanvasContainer">
+<!-- Scaled Invoice Sheet Model -->
+<article class="w-[640px] min-h-[880px] bg-white rounded-sm shadow-xl p-10 flex flex-col justify-between text-slate-800 relative transition-transform duration-150 origin-top">
+<div>
+<!-- Invoice Header -->
+<div class="flex justify-between items-start pb-8 border-b border-slate-200">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-lg bg-primary-container text-white flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-2xl font-bold">local_shipping</span>
+</div>
+<div>
+<h2 class="text-headline-md font-headline-md text-slate-900 tracking-tight leading-none">Acme Logistics Ltd</h2>
+<p class="text-data-mono-sm font-data-mono-sm text-slate-500 mt-1">Freight Forwarding & Distribution</p>
+<p class="text-data-mono-sm font-data-mono-sm text-slate-400">742 Evergreen Terrace, Springfield, OR</p>
+</div>
+</div>
+<div class="text-right">
+<div class="text-headline-xl font-headline-xl tracking-tight text-slate-900 font-extrabold">INVOICE</div>
+<div class="relative inline-block mt-1">
+<!-- Bounding Box: Invoice Number (Green / 98%) -->
+<div class="absolute -inset-1 bg-emerald-500/15 ring-1 ring-emerald-500 rounded pointer-events-none">
+<span class="absolute -top-4 right-0 px-1 py-0.2 bg-emerald-600 text-white rounded text-[9px] font-data-mono-sm tracking-wider font-semibold">98% CONF</span>
+</div>
+<p class="text-data-mono-base font-data-mono-base font-bold text-slate-900 relative">INV-2024-8841</p>
+</div>
+</div>
+</div>
+<!-- Meta Details Grid -->
+<div class="grid grid-cols-2 gap-8 py-6 text-body-sm font-body-sm">
+<div>
+<p class="text-label-caps font-label-caps text-slate-400 uppercase tracking-wider mb-1">Billed To</p>
+<p class="font-semibold text-slate-900">Nexus Corp Finance</p>
+<p class="text-slate-600">Enterprise Accounting Desk</p>
+<p class="text-slate-500 text-data-mono-sm font-data-mono-sm">VAT: US-849201948</p>
+</div>
+<div class="text-right space-y-1.5">
+<div class="flex justify-end items-center gap-2">
+<span class="text-slate-400 text-data-mono-sm font-data-mono-sm">Invoice Date:</span>
+<!-- Bounding Box: Date (Green / 95%) -->
+<span class="relative inline-block px-1">
+<span class="absolute inset-0 bg-emerald-500/15 ring-1 ring-emerald-500 rounded pointer-events-none"></span>
+<strong class="font-data-mono-sm font-semibold text-slate-800 relative">Sep 22, 2024</strong>
+</span>
+</div>
+<div class="flex justify-end items-center gap-2">
+<span class="text-slate-400 text-data-mono-sm font-data-mono-sm">Due Date:</span>
+<span class="font-data-mono-sm font-medium text-slate-700">Oct 22, 2024</span>
+</div>
+<div class="flex justify-end items-center gap-2">
+<span class="text-slate-400 text-data-mono-sm font-data-mono-sm">PO Reference:</span>
+<span class="font-data-mono-sm font-medium text-slate-700">PO-99120</span>
+</div>
+</div>
+</div>
+<!-- Invoice Line Table on Document -->
+<div class="mt-4">
+<table class="w-full text-left border-collapse text-body-sm font-body-sm">
+<thead>
+<tr class="border-b-2 border-slate-300 text-label-caps font-label-caps text-slate-500 uppercase tracking-wider">
+<th class="py-2.5">Item Description</th>
+<th class="py-2.5 text-center">Qty</th>
+<th class="py-2.5 text-right">Rate</th>
+<th class="py-2.5 text-right">Amount</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-slate-100 font-data-mono-base text-data-mono-base">
+<tr>
+<td class="py-3 font-body-base text-body-base text-slate-800">
+                      Standard Freight Shipping - Zone 4
+                      <span class="block text-data-mono-sm font-data-mono-sm text-slate-400">Carrier Track: #FX-88192-A</span>
+</td>
+<td class="py-3 text-center text-slate-700">1</td>
+<td class="py-3 text-right text-slate-700">$840.00</td>
+<td class="py-3 text-right font-semibold text-slate-900">$840.00</td>
+</tr>
+<tr>
+<td class="py-3 font-body-base text-body-base text-slate-800">
+                      Fuel Surcharge & Handling
+                      <span class="block text-data-mono-sm font-data-mono-sm text-slate-400">Fixed rate zone indexing</span>
+</td>
+<td class="py-3 text-center text-slate-700">1</td>
+<td class="py-3 text-right text-slate-700">$400.00</td>
+<td class="py-3 text-right font-semibold text-slate-900">$400.00</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Document Totals with ACTIVE Bounding Boxes & Discrepancy Alerts -->
+<div class="mt-12 pt-4 border-t border-slate-200">
+<div class="w-64 ml-auto space-y-2 text-body-sm font-body-sm">
+<!-- Subtotal with Active Amber Box -->
+<div class="flex justify-between items-center relative py-1 px-1.5 rounded">
+<!-- ACTIVE AMBER BOUNDING BOX -->
+<div class="absolute inset-0 bg-amber-500/20 ring-2 ring-amber-500 rounded z-10 pointer-events-none shadow-sm"></div>
+<!-- Floating Micro Tooltip -->
+<div class="absolute -top-8 right-0 bg-slate-900 text-white px-2 py-0.5 rounded text-[10px] font-data-mono-sm font-medium tracking-tight whitespace-nowrap shadow-md z-20 flex items-center gap-1.5 animate-bounce">
+<span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>
+<span>Selected: Subtotal ($1,250.00 — AI Fallback, 74%)</span>
+</div>
+<span class="text-slate-600 font-medium">Subtotal</span>
+<span class="font-data-mono-base font-bold text-slate-900">$1,250.00</span>
+</div>
+<div class="flex justify-between items-center py-0.5 px-1.5">
+<span class="text-slate-500">Tax (0%)</span>
+<span class="font-data-mono-base text-slate-700">$0.00</span>
+</div>
+<!-- Total Amount with Red Dashed Error Box -->
+<div class="flex justify-between items-center py-2 px-1.5 border-t border-slate-200 relative">
+<!-- RED DASHED BOUNDING BOX -->
+<div class="absolute inset-0 bg-rose-500/15 ring-2 ring-dashed ring-rose-500 rounded z-10 pointer-events-none"></div>
+<div class="absolute -top-4 -left-2 bg-rose-600 text-white px-1.5 py-0.2 rounded text-[9px] font-data-mono-sm font-bold tracking-wider z-20 uppercase">
+                  CALC MISMATCH
+                </div>
+<span class="text-slate-900 font-bold text-body-base font-body-base">Total Amount</span>
+<span class="font-data-mono-lg font-data-mono-lg font-bold text-rose-700">$1,240.00</span>
+</div>
+</div>
+<!-- Footer notes on Invoice Document -->
+<div class="mt-8 text-center text-data-mono-sm font-data-mono-sm text-slate-400 pt-4 border-t border-dashed border-slate-200">
+              Payment Terms: Net 30 Days. Wire Transfer routing details: Chase ABA #021000021 Acc #88491024
+            </div>
+</div>
+</article>
+</div>
+</section>
+<!-- RIGHT PANE: Extracted Structured Ledger Panel (50%) -->
+<section aria-label="Extracted Ledger Fields" class="lg:w-1/2 flex flex-col h-full bg-surface-container-lowest overflow-hidden shadow-sm">
+<!-- Panel Header Bar -->
+<div class="h-11 px-space-xl bg-surface-container-lowest flex items-center justify-between shadow-xs shrink-0">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-lg">schema</span>
+<h2 class="text-body-base font-body-base font-semibold text-on-surface">Extracted Structured Ledger</h2>
+</div>
+<span class="text-data-mono-sm font-data-mono-sm text-on-surface-variant font-medium">Model: Azure Invoice v3.2 + Llama-3-70B</span>
+</div>
+<!-- Scrollable Form Canvas -->
+<div class="flex-1 overflow-y-auto p-space-xl space-y-space-xl bg-surface-container-low/30">
+<!-- 1. Validation Issues Alert Box -->
+<div class="space-y-space-sm">
+<div class="flex items-center justify-between">
+<span class="text-label-caps font-label-caps text-on-surface-variant uppercase tracking-wider">Validation Diagnostics</span>
+<span class="text-data-mono-sm font-data-mono-sm text-error font-semibold">2 Flags Raised</span>
+</div>
+<!-- Red Alert: Calculation mismatch -->
+<div class="p-space-md rounded-lg bg-rose-50 border-l-4 border-error shadow-xs flex items-start justify-between gap-space-md">
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-error text-xl shrink-0 mt-0.5">report</span>
+<div>
+<p class="text-body-sm font-body-sm font-semibold text-on-error-container leading-tight">
+                  Calculation Mismatch: Sum of items does not match subtotal
+                </p>
+<p class="text-data-mono-sm font-data-mono-sm text-error/90 mt-0.5">
+                  Line items total $1,240.00 ≠ subtotal $1,250.00 (Difference: -$10.00)
+                </p>
+</div>
+</div>
+<button class="shrink-0 px-2.5 py-1 rounded bg-error text-on-error hover:bg-error/90 text-body-sm font-body-sm font-semibold transition-colors shadow-xs" type="button">
+              Fix calculation
+            </button>
+</div>
+<!-- Amber Alert: Potential Duplicate -->
+<div class="p-space-md rounded-lg bg-amber-50 border-l-4 border-amber-500 shadow-xs flex items-start justify-between gap-space-md">
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-amber-600 text-xl shrink-0 mt-0.5">warning</span>
+<div>
+<p class="text-body-sm font-body-sm font-semibold text-amber-900 leading-tight">
+                  Potential Duplicate Transaction
+                </p>
+<p class="text-body-sm font-body-sm text-amber-800 mt-0.5">
+                  Matches INV-1043 from Acme Logistics on Sep 15 for similar carrier route.
+                </p>
+</div>
+</div>
+<a class="shrink-0 text-amber-900 hover:text-amber-950 font-semibold text-body-sm font-body-sm underline decoration-amber-400" href="#">
+              Compare
+            </a>
+</div>
+</div>
+<!-- 2. Invoice Details: 14 Editable Structured Fields (2 Column Grid) -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-xs space-y-space-md">
+<div class="flex items-center justify-between pb-2 border-b border-surface-container">
+<h3 class="text-body-base font-body-base font-semibold text-on-surface">Invoice Metadata</h3>
+<span class="text-data-mono-sm font-data-mono-sm text-on-surface-variant">14 Fields Synced</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-x-space-lg gap-y-space-md">
+<!-- Vendor Name -->
+<div class="space-y-1">
+<div class="flex items-center justify-between">
+<label class="text-label-caps font-label-caps text-on-surface-variant uppercase">Vendor Name</label>
+<span class="inline-flex items-center gap-1 text-[11px] font-data-mono-sm text-emerald-700 bg-emerald-50 px-1.5 py-0.2 rounded font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>99% Azure
+                </span>
+</div>
+<input class="w-full h-9 px-space-md bg-surface-container-lowest rounded-lg text-body-base font-body-base text-on-surface shadow-xs focus:ring-2 focus:ring-primary-container outline-hidden transition-all" type="text" value="Acme Logistics Ltd"/>
+</div>
+<!-- Vendor Address -->
+<div class="space-y-1">
+<div class="flex items-center justify-between">
+<label class="text-label-caps font-label-caps text-on-surface-variant uppercase">Vendor Address</label>
+<span class="inline-flex items-center gap-1 text-[11px] font-data-mono-sm text-emerald-700 bg-emerald-50 px-1.5 py-0.2 rounded font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>92% Azure
+                </span>
+</div>
+<input class="w-full h-9 px-space-md bg-surface-container-lowest rounded-lg text-body-base font-body-base text-on-surface shadow-xs focus:ring-2 focus:ring-primary-container outline-hidden transition-all" type="text" value="742 Evergreen Terrace, Springfield, OR"/>
+</div>
+<!-- Vendor Tax ID -->
+<div class="space-y-1">
+<div class="flex items-center justify-between">
+<label class="text-label-caps font-label-caps text-on-surface-variant uppercase">Vendor Tax ID</label>
+<span class="inline-flex items-center gap-1 text-[11px] font-data-mono-sm text-emerald-700 bg-emerald-50 px-1.5 py-0.2 rounded font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>88% Azure
+                </span>
+</div>
+<input class="w-full h-9 px-space-md bg-surface-container-lowest rounded-lg text-data-mono-base font-data-mono-base text-on-surface shadow-xs focus:ring-2 focus:ring-primary-container outline-hidden transition-all" type="text" value="US-849201948"/>
+</div>
+<!-- Customer Name -->
+<div class="space-y-1">
+<div class="flex items-center justify-between">
+<label class="text-label-caps font-label-caps text-on-surface-variant uppercase">Customer Name</label>
+<span class="inline-flex items-center gap-1 text-[11px] font-data-mono-sm text-emerald-700 bg-emerald-50 px-1.5 py-0.2 rounded font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>96% Azure
+                </span>
+</div>
+<input class="w-full h-9 px-space-md bg-surface-container-lowest rounded-lg text-body-base font-body-base text-on-surface shadow-xs focus:ring-2 focus:ring-primary-container outline-hidden transition-all" type="text" value="Nexus Corp Finance"/>
+</div>
+<!-- Invoice Number -->
+<div class="space-y-1">
+<div class="flex items-center justify-between">
+<label class="text-label-caps font-label-caps text-on-surface-variant uppercase">Invoice #</label>
+<span class="inline-flex items-center gap-1 text-[11px] font-data-mono-sm text-emerald-700 bg-emerald-50 px-1.5 py-0.2 rounded font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>98% Azure
+                </span>
+</div>
+<input class="w-full h-9 px-space-md bg-surface-container-lowest rounded-lg text-data-mono-base font-data-mono-base font-semibold text-on-surface shadow-xs focus:ring-2 focus:ring-primary-container outline-hidden transition-all" type="text" value="INV-2024-8841"/>
+</div>
+<!-- Invoice Date -->
+<div class="space-y-1">
+<div class="flex items-center justify-between">
+<label class="text-label-caps font-label-caps text-on-surface-variant uppercase">Invoice Date</label>
+<span class="inline-flex items-center gap-1 text-[11px] font-data-mono-sm text-emerald-700 bg-emerald-50 px-1.5 py-0.2 rounded font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>95% Azure
+                </span>
+</div>
+<input class="w-full h-9 px-space-md bg-surface-container-lowest rounded-lg text-body-base font-body-base text-on-surface shadow-xs focus:ring-2 focus:ring-primary-container outline-hidden transition-all" type="date" value="2024-09-22"/>
+</div>
+<!-- Due Date -->
+<div class="space-y-1">
+<div class="flex items-center justify-between">
+<label class="text-label-caps font-label-caps text-on-surface-variant uppercase">Due Date</label>
+<span class="inline-flex items-center gap-1 text-[11px] font-data-mono-sm text-emerald-700 bg-emerald-50 px-1.5 py-0.2 rounded font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>91% Azure
+                </span>
+</div>
+<input class="w-full h-9 px-space-md bg-surface-container-lowest rounded-lg text-body-base font-body-base text-on-surface shadow-xs focus:ring-2 focus:ring-primary-container outline-hidden transition-all" type="date" value="2024-10-22"/>
+</div>
+<!-- PO Number -->
+<div class="space-y-1">
+<div class="flex items-center justify-between">
+<label class="text-label-caps font-label-caps text-on-surface-variant uppercase">PO Number</label>
+<span class="inline-flex items-center gap-1 text-[11px] font-data-mono-sm text-emerald-700 bg-emerald-50 px-1.5 py-0.2 rounded font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>84% Azure
+                </span>
+</div>
+<input class="w-full h-9 px-space-md bg-surface-container-lowest rounded-lg text-data-mono-base font-data-mono-base text-on-surface shadow-xs focus:ring-2 focus:ring-primary-container outline-hidden transition-all" type="text" value="PO-99120"/>
+</div>
+<!-- Currency -->
+<div class="space-y-1">
+<div class="flex items-center justify-between">
+<label class="text-label-caps font-label-caps text-on-surface-variant uppercase">Currency</label>
+<span class="inline-flex items-center gap-1 text-[11px] font-data-mono-sm text-emerald-700 bg-emerald-50 px-1.5 py-0.2 rounded font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>99% Azure
+                </span>
+</div>
+<input class="w-full h-9 px-space-md bg-surface-container-lowest rounded-lg text-body-base font-body-base text-on-surface shadow-xs focus:ring-2 focus:ring-primary-container outline-hidden transition-all" type="text" value="USD ($)"/>
+</div>
+<!-- Subtotal: ACTIVE AMBER TARGET -->
+<div class="space-y-1">
+<div class="flex items-center justify-between">
+<label class="text-label-caps font-label-caps text-amber-900 font-semibold uppercase flex items-center gap-1">
+<span>Subtotal</span>
+<span class="w-2 h-2 rounded-full bg-amber-500"></span>
+</label>
+<span class="inline-flex items-center gap-1 text-[11px] font-data-mono-sm text-amber-800 bg-amber-100 px-1.5 py-0.2 rounded font-semibold">
+                  74% AI fallback
+                </span>
+</div>
+<div class="relative">
+<input class="w-full h-9 px-space-md bg-amber-50/60 rounded-lg text-data-mono-base font-data-mono-base font-bold text-amber-950 ring-2 ring-amber-500 shadow-sm outline-hidden" type="text" value="$1,250.00"/>
+<span class="material-symbols-outlined text-base text-amber-600 absolute right-2.5 top-2.5 pointer-events-none">flag</span>
+</div>
+</div>
+<!-- Tax -->
+<div class="space-y-1">
+<div class="flex items-center justify-between">
+<label class="text-label-caps font-label-caps text-on-surface-variant uppercase">Tax Amount</label>
+<span class="inline-flex items-center gap-1 text-[11px] font-data-mono-sm text-emerald-700 bg-emerald-50 px-1.5 py-0.2 rounded font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>82% AI fallback
+                </span>
+</div>
+<input class="w-full h-9 px-space-md bg-surface-container-lowest rounded-lg text-data-mono-base font-data-mono-base text-on-surface shadow-xs focus:ring-2 focus:ring-primary-container outline-hidden transition-all" type="text" value="$0.00"/>
+</div>
+<!-- Total Amount: RED / AMBER BORDER CONFLICT -->
+<div class="space-y-1">
+<div class="flex items-center justify-between">
+<label class="text-label-caps font-label-caps text-rose-800 font-semibold uppercase">Total Extracted</label>
+<span class="inline-flex items-center gap-1 text-[11px] font-data-mono-sm text-rose-800 bg-rose-100 px-1.5 py-0.2 rounded font-semibold">
+                  71% AI fallback
+                </span>
+</div>
+<div class="relative">
+<input class="w-full h-9 px-space-md bg-rose-50/60 rounded-lg text-data-mono-base font-data-mono-base font-bold text-rose-900 ring-2 ring-rose-400 shadow-sm outline-hidden" type="text" value="$1,240.00"/>
+<span class="material-symbols-outlined text-base text-rose-600 absolute right-2.5 top-2.5 pointer-events-none">warning</span>
+</div>
+</div>
+<!-- Amount Due -->
+<div class="space-y-1">
+<div class="flex items-center justify-between">
+<label class="text-label-caps font-label-caps text-on-surface-variant uppercase">Amount Due</label>
+<span class="inline-flex items-center gap-1 text-[11px] font-data-mono-sm text-emerald-700 bg-emerald-50 px-1.5 py-0.2 rounded font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>89% Azure
+                </span>
+</div>
+<input class="w-full h-9 px-space-md bg-surface-container-lowest rounded-lg text-data-mono-base font-data-mono-base text-on-surface shadow-xs focus:ring-2 focus:ring-primary-container outline-hidden transition-all" type="text" value="$1,240.00"/>
+</div>
+<!-- Payment Terms -->
+<div class="space-y-1">
+<div class="flex items-center justify-between">
+<label class="text-label-caps font-label-caps text-on-surface-variant uppercase">Payment Terms</label>
+<span class="inline-flex items-center gap-1 text-[11px] font-data-mono-sm text-emerald-700 bg-emerald-50 px-1.5 py-0.2 rounded font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>94% Azure
+                </span>
+</div>
+<input class="w-full h-9 px-space-md bg-surface-container-lowest rounded-lg text-body-base font-body-base text-on-surface shadow-xs focus:ring-2 focus:ring-primary-container outline-hidden transition-all" type="text" value="Net 30"/>
+</div>
+</div>
+</div>
+<!-- 3. Line Items Editable Table -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-xs space-y-space-md">
+<div class="flex items-center justify-between pb-2 border-b border-surface-container">
+<div>
+<h3 class="text-body-base font-body-base font-semibold text-on-surface">Extracted Line Items</h3>
+<p class="text-data-mono-sm font-data-mono-sm text-on-surface-variant">2 recognized charges</p>
+</div>
+<button class="text-primary hover:text-secondary text-body-sm font-body-sm font-semibold flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-base">auto_fix_high</span> Auto-Balance
+            </button>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left text-body-sm font-body-sm">
+<thead>
+<tr class="text-label-caps font-label-caps uppercase text-on-surface-variant bg-surface-container-low/50">
+<th class="py-2 px-3 rounded-l-md">Description</th>
+<th class="py-2 px-2 text-center w-16">Qty</th>
+<th class="py-2 px-2 text-right w-24">Price</th>
+<th class="py-2 px-2 text-right w-28">Amount</th>
+<th class="py-2 px-2 text-center w-20">Conf.</th>
+<th class="py-2 px-2 text-right w-12 rounded-r-md"></th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container font-data-mono-base">
+<tr class="hover:bg-surface-container-low/40 group transition-colors">
+<td class="py-2.5 px-3">
+<input class="w-full bg-transparent border-0 font-body-base text-body-base text-on-surface focus:ring-0 p-0" type="text" value="Standard Freight Shipping - Zone 4"/>
+</td>
+<td class="py-2.5 px-2 text-center">
+<input class="w-12 text-center bg-transparent border-0 text-on-surface p-0" type="number" value="1"/>
+</td>
+<td class="py-2.5 px-2 text-right">
+<input class="w-20 text-right bg-transparent border-0 text-on-surface p-0" type="text" value="$840.00"/>
+</td>
+<td class="py-2.5 px-2 text-right font-bold text-on-surface">$840.00</td>
+<td class="py-2.5 px-2 text-center">
+<span class="inline-flex px-1.5 py-0.5 rounded text-[11px] bg-emerald-50 text-emerald-700 font-semibold">96%</span>
+</td>
+<td class="py-2.5 px-2 text-right">
+<button class="text-on-surface-variant hover:text-error opacity-60 hover:opacity-100 p-1 transition-opacity" title="Remove line item" type="button">
+<span class="material-symbols-outlined text-base">delete</span>
+</button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low/40 group transition-colors">
+<td class="py-2.5 px-3">
+<input class="w-full bg-transparent border-0 font-body-base text-body-base text-on-surface focus:ring-0 p-0" type="text" value="Fuel Surcharge & Handling"/>
+</td>
+<td class="py-2.5 px-2 text-center">
+<input class="w-12 text-center bg-transparent border-0 text-on-surface p-0" type="number" value="1"/>
+</td>
+<td class="py-2.5 px-2 text-right">
+<input class="w-20 text-right bg-transparent border-0 text-on-surface p-0" type="text" value="$400.00"/>
+</td>
+<td class="py-2.5 px-2 text-right font-bold text-on-surface">$400.00</td>
+<td class="py-2.5 px-2 text-center">
+<span class="inline-flex px-1.5 py-0.5 rounded text-[11px] bg-amber-50 text-amber-700 font-semibold">72%</span>
+</td>
+<td class="py-2.5 px-2 text-right">
+<button class="text-on-surface-variant hover:text-error opacity-60 hover:opacity-100 p-1 transition-opacity" title="Remove line item" type="button">
+<span class="material-symbols-outlined text-base">delete</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Add Item Button -->
+<button class="w-full py-2 border-2 border-dashed border-surface-container-highest rounded-lg text-body-sm font-body-sm text-primary hover:bg-surface-container transition-colors flex items-center justify-center gap-1 font-semibold" type="button">
+<span class="material-symbols-outlined text-base">add</span>
+<span>Add line item</span>
+</button>
+</div>
+<!-- 4. Collapsible Edit History -->
+<details class="bg-surface-container-lowest rounded-xl shadow-xs group" open="">
+<summary class="flex items-center justify-between p-space-md cursor-pointer select-none">
+<div class="flex items-center gap-space-sm text-body-sm font-body-sm font-semibold text-on-surface">
+<span class="material-symbols-outlined text-tertiary group-open:rotate-90 transition-transform text-lg">chevron_right</span>
+<span>Edit History & Parsing Audit</span>
+</div>
+<span class="text-data-mono-sm font-data-mono-sm text-on-surface-variant">2 revisions</span>
+</summary>
+<div class="px-space-md pb-space-md pt-1 space-y-space-xs text-data-mono-sm font-data-mono-sm text-on-surface-variant border-t border-surface-container/60">
+<div class="flex items-start gap-2 py-1">
+<span class="w-1.5 h-1.5 rounded-full bg-primary mt-1.5"></span>
+<div>
+<p class="text-on-surface">Subtotal updated from <s class="text-slate-400">$1,200.00</s> to <strong class="text-primary">$1,250.00</strong></p>
+<p class="text-[11px] text-tertiary">Triggered by Auto-Parser • 14:22:04</p>
+</div>
+</div>
+<div class="flex items-start gap-2 py-1">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-500 mt-1.5"></span>
+<div>
+<p class="text-on-surface">PO Number confirmed to <strong>PO-99120</strong></p>
+<p class="text-[11px] text-tertiary">Verified by Sarah Jenkins (Bookkeeper) • 14:25:10</p>
+</div>
+</div>
+</div>
+</details>
+</div>
+</section>
+</div>
+<!-- STICKY FOOTER ACTION BAR -->
+<footer class="h-16 px-space-xl bg-surface-container-lowest border-t border-surface-container flex items-center justify-between shadow-lg z-30 shrink-0">
+<div class="flex items-center gap-space-sm">
+<div class="flex items-center gap-2 px-3 py-1.5 rounded-lg bg-surface-container-low text-body-sm font-body-sm text-on-surface-variant">
+<span class="text-amber-500">💡</span>
+<span>Tip: Press <kbd class="px-1.5 py-0.5 rounded bg-surface-container-highest font-data-mono-sm text-on-surface text-[11px]">Tab</kbd> to jump to next field needing review</span>
+</div>
+</div>
+<!-- Action Buttons Cluster -->
+<div class="flex items-center gap-space-sm">
+<!-- Reject Button -->
+<button class="h-10 px-space-lg rounded-lg bg-rose-50 text-error hover:bg-rose-100 font-semibold text-body-sm font-body-sm flex items-center gap-1.5 transition-colors" type="button">
+<span class="material-symbols-outlined text-base">close</span>
+<span>Reject Document</span>
+</button>
+<!-- Save Draft Button -->
+<button class="h-10 px-space-lg rounded-lg bg-surface-container-low text-on-surface hover:bg-surface-container-high font-semibold text-body-sm font-body-sm transition-colors" type="button">
+        Save Draft
+      </button>
+<!-- Approve & Next Primary -->
+<button class="h-10 px-space-xl rounded-lg bg-primary-container text-white hover:bg-primary font-semibold text-body-sm font-body-sm shadow-md flex items-center gap-2 transition-colors" type="button">
+<span class="material-symbols-outlined text-base font-bold">check</span>
+<span>Approve & Next</span>
+</button>
+</div>
+</footer>
+<!-- Micro-interaction JS for zoom controls -->
+<script>
+    (function () {
+      const zoomIn = document.getElementById('zoomInBtn');
+      const zoomOut = document.getElementById('zoomOutBtn');
+      const zoomLabel = document.getElementById('zoomLevel');
+      const docCanvas = document.querySelector('#invoiceCanvasContainer article');
+      let currentZoom = 100;
+
+      if (zoomIn && zoomOut && zoomLabel && docCanvas) {
+        zoomIn.addEventListener('click', () => {
+          if (currentZoom < 180) {
+            currentZoom += 10;
+            applyZoom();
+          }
+        });
+
+        zoomOut.addEventListener('click', () => {
+          if (currentZoom > 60) {
+            currentZoom -= 10;
+            applyZoom();
+          }
+        });
+
+        function applyZoom() {
+          zoomLabel.textContent = currentZoom + '%';
+          docCanvas.style.transform = `scale(${currentZoom / 100})`;
+        }
+      }
+    })();
+  </script>
+</div></main></div></body></html>
