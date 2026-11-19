@@ -1,0 +1,13 @@
+# Overrides for the Playwright end-to-end test (make e2e / CI): no external services.
+# EXTRACTION_MODE=mock returns the bundled sample files' known values, so no Azure key is needed.
+services:
+  api:
+    environment:
+      EXTRACTION_MODE: mock
+      DEMO_MODE: "false"
+      LLM_FALLBACK: "false"
+  worker:
+    environment:
+      EXTRACTION_MODE: mock
+      DEMO_MODE: "false"
+      LLM_FALLBACK: "false"
