@@ -1,15 +1,13 @@
-"""Generate synthetic invoices (HTML templates → PDF with WeasyPrint) and their ground truth.
+"""Generate synthetic invoices (drawn straight to PDF with the standard PDF fonts) and their ground truth.
 
     uv run python -m eval.generate            # 30 eval documents → eval/docs + eval/ground_truth
     uv run python -m eval.generate --samples  # the 5 files in sample_data/ (+ .json ground truth)
 
 Some documents are "printed and re-scanned": the PDF page is rasterised, rotated slightly, blurred
 and noised, and saved as PNG/JPG. Everything is seeded, so the output is reproducible.
-WeasyPrint needs Pango; see eval/README.md for a one-line Docker command.
 """
 
 import argparse
-import html
 import io
 import json
 import random
@@ -148,132 +146,282 @@ class Invoice:
         }
 
 
+# --- PDF writer ----------------------------------------------------------------------------
+# A tiny PDF writer that uses the 14 standard PDF fonts (no embedding, WinAnsi encoding), so the
+# generator runs anywhere Python runs: no Pango, no browser, no network. Text is real text, so
+# PDFs have a text layer like most invoices sent by accounting software.
+
+FONTS = {
+    "H": "Helvetica",
+    "HB": "Helvetica-Bold",
+    "T": "Times-Roman",
+    "TB": "Times-Bold",
+    "C": "Courier",
+    "CB": "Courier-Bold",
+}
+A4 = (595.28, 841.89)
+INK = (0.12, 0.16, 0.22)
+MUTED = (0.42, 0.45, 0.50)
+WHITE = (1.0, 1.0, 1.0)
+_NARROW = set(" ,.:;'!|()[]/-ilIjtf")
+_WIDE = set("MWmw@%")
+
+
+def text_width(text: str, font: str, size: float) -> float:
+    """Advance width in points. Exact for Courier; close approximation for Helvetica/Times
+    (digits and currency symbols are exact, which is what right-aligned columns contain)."""
+    if font.startswith("C"):
+        return 0.6 * size * len(text)
+    digit = 0.556 if font.startswith("H") else 0.5
+    total = 0.0
+    for ch in text:
+        if ch.isdigit() or ch in "$£€¥":
+            total += digit
+        elif ch in _NARROW:
+            total += digit / 2
+        elif ch in _WIDE:
+            total += 0.85
+        elif ch.isupper():
+            total += 0.68
+        else:
+            total += 0.5 if font.startswith("H") else 0.45
+    return total * size
+
+
+def _pdf_string(text: str) -> bytes:
+    raw = text.encode("cp1252", errors="replace")
+    return b"(" + raw.replace(b"\\", b"\\\\").replace(b"(", b"\\(").replace(b")", b"\\)") + b")"
+
+
+class Page:
+    """One page. Coordinates are measured from the top-left corner, in points."""
+
+    def __init__(self, size: tuple[float, float] = A4) -> None:
+        self.width, self.height = size
+        self.ops: list[bytes] = []
+
+    def text(
+        self,
+        x: float,
+        y: float,
+        value: str,
+        font: str = "H",
+        size: float = 10,
+        align: str = "left",
+        color: tuple[float, float, float] = INK,
+    ) -> None:
+        if align == "right":
+            x -= text_width(value, font, size)
+        elif align == "center":
+            x -= text_width(value, font, size) / 2
+        r, g, b = color
+        self.ops.append(
+            f"BT /{font} {size:g} Tf {r:.3f} {g:.3f} {b:.3f} rg {x:.2f} {self.height - y:.2f} Td ".encode()
+            + _pdf_string(value)
+            + b" Tj ET"
+        )
+
+    def rect(
+        self, x: float, y: float, w: float, h: float, fill: tuple[float, float, float]
+    ) -> None:
+        r, g, b = fill
+        self.ops.append(
+            f"{r:.3f} {g:.3f} {b:.3f} rg {x:.2f} {self.height - y - h:.2f} {w:.2f} {h:.2f} re f".encode()
+        )
+
+    def line(self, x1: float, y: float, x2: float, width: float = 0.6, gray: float = 0.2) -> None:
+        self.ops.append(
+            f"{gray:.2f} G {width:.2f} w {x1:.2f} {self.height - y:.2f} m "
+            f"{x2:.2f} {self.height - y:.2f} l S".encode()
+        )
+
+    def to_pdf(self) -> bytes:
+        content = b"\n".join(self.ops)
+        font_ids = {key: 5 + i for i, key in enumerate(FONTS)}
+        fonts = " ".join(f"/{key} {obj} 0 R" for key, obj in font_ids.items())
+        objects = [
+            b"<< /Type /Catalog /Pages 2 0 R >>",
+            b"<< /Type /Pages /Kids [3 0 R] /Count 1 >>",
+            f"<< /Type /Page /Parent 2 0 R /MediaBox [0 0 {self.width:.2f} {self.height:.2f}] "
+            f"/Resources << /Font << {fonts} >> >> /Contents 4 0 R >>".encode(),
+            f"<< /Length {len(content)} >>\nstream\n".encode() + content + b"\nendstream",
+            *(
+                f"<< /Type /Font /Subtype /Type1 /BaseFont /{name} "
+                "/Encoding /WinAnsiEncoding >>".encode()
+                for name in FONTS.values()
+            ),
+        ]
+        out = bytearray(b"%PDF-1.4\n%\xe2\xe3\xcf\xd3\n")
+        offsets = []
+        for number, body in enumerate(objects, start=1):
+            offsets.append(len(out))
+            out += f"{number} 0 obj\n".encode() + body + b"\nendobj\n"
+        xref = len(out)
+        out += f"xref\n0 {len(objects) + 1}\n0000000000 65535 f \n".encode()
+        out += b"".join(f"{offset:010d} 00000 n \n".encode() for offset in offsets)
+        out += (
+            f"trailer\n<< /Size {len(objects) + 1} /Root 1 0 R >>\nstartxref\n{xref}\n%%EOF\n"
+        ).encode()
+        return bytes(out)
+
+
 # --- Templates -----------------------------------------------------------------------------
 
-BASE_CSS = """
-@page { size: A4; margin: 18mm; }
-body { font-family: 'DejaVu Sans', sans-serif; font-size: 10pt; color: #1f2937; }
-table { width: 100%; border-collapse: collapse; }
-td, th { padding: 6px 4px; }
-.right { text-align: right; }
-.muted { color: #6b7280; }
-"""
+LEFT, RIGHT = 51.0, 544.0
+COLS = {"qty": 330.0, "price": 430.0, "amount": RIGHT}
 
 
-def _rows(inv: Invoice, cols: str = "full") -> str:
-    out = []
-    for description, qty, price in inv.items:
-        amount = inv.fmt_money(q(qty * price))
-        if cols == "receipt":
-            out.append(
-                f"<tr><td>{qty.normalize()} × {html.escape(description)}</td>"
-                f"<td class='right'>{amount}</td></tr>"
-            )
-        else:
-            out.append(
-                f"<tr><td>{html.escape(description)}</td><td class='right'>{qty.normalize()}</td>"
-                f"<td class='right'>{inv.fmt_money(price)}</td><td class='right'>{amount}</td></tr>"
-            )
-    return "\n".join(out)
-
-
-def _totals(inv: Invoice, label_tax: str = "Tax") -> str:
-    rate = f" ({inv.tax_rate * 100:.0f}%)" if inv.tax_rate else ""
-    tax_row = (
-        f"<tr><td>{label_tax}{rate}</td><td class='right'>{inv.fmt_money(inv.tax)}</td></tr>"
-        if inv.tax_rate
-        else ""
-    )
-    return (
-        "<table style='width:45%;margin-left:auto;margin-top:16px'>"
-        f"<tr><td>Subtotal</td><td class='right'>{inv.fmt_money(inv.subtotal)}</td></tr>"
-        f"{tax_row}"
-        f"<tr style='font-weight:bold;border-top:2px solid #111'><td>Total</td>"
-        f"<td class='right'>{inv.fmt_money(inv.total)}</td></tr>"
-        + (
-            f"<tr><td>Amount due</td><td class='right'>{inv.fmt_money(inv.total)}</td></tr>"
-            if inv.kind == "invoice"
-            else ""
-        )
-        + "</table>"
-    )
-
-
-def _meta(inv: Invoice) -> str:
-    rows = [f"<div>Invoice date: <b>{inv.fmt_date(inv.issued)}</b></div>"]
+def _meta_lines(inv: Invoice) -> list[str]:
+    lines = [f"Invoice date: {inv.fmt_date(inv.issued)}"]
     if inv.due:
-        rows.append(f"<div>Due date: <b>{inv.fmt_date(inv.due)}</b></div>")
+        lines.append(f"Due date: {inv.fmt_date(inv.due)}")
     if inv.po:
-        rows.append(f"<div>PO number: <b>{html.escape(inv.po)}</b></div>")
-    return "".join(rows)
+        lines.append(f"PO number: {inv.po}")
+    return lines
 
 
-def tpl_modern(inv: Invoice) -> str:
-    v = inv.vendor
-    return f"""<html><head><style>{BASE_CSS}
-    .band {{ background:#1d4ed8; color:white; padding:16px; border-radius:6px; }}
-    th {{ background:#eff6ff; text-align:left; }}</style></head><body>
-    <div class='band'><div style='font-size:18pt;font-weight:bold'>{html.escape(v[0])}</div>
-    <div>{html.escape(v[1])}</div><div>Tax ID: {html.escape(v[2])}</div></div>
-    <table style='margin-top:18px'><tr><td style='width:55%'>
-    <div class='muted'>BILL TO</div><b>{html.escape(inv.customer or '')}</b></td>
-    <td class='right'><div style='font-size:16pt;font-weight:bold'>INVOICE</div>
-    <div>Invoice # <b>{html.escape(inv.number)}</b></div>{_meta(inv)}</td></tr></table>
-    <table style='margin-top:18px'><tr><th>Description</th><th class='right'>Qty</th>
-    <th class='right'>Unit price</th><th class='right'>Amount</th></tr>{_rows(inv)}</table>
-    {_totals(inv)}
-    <p class='muted' style='margin-top:30px'>Payment terms: {html.escape(inv.terms or '')}</p>
-    </body></html>"""
+def _items(
+    page: Page, inv: Invoice, y: float, labels: tuple[str, str, str, str], font: str, bold: str
+) -> float:
+    page.text(LEFT + 4, y, labels[0], bold, 9.5)
+    for label, key in zip(labels[1:], ("qty", "price", "amount"), strict=True):
+        page.text(COLS[key] - 4, y, label, bold, 9.5, "right")
+    page.line(LEFT, y + 6, RIGHT, 0.8)
+    y += 22
+    for description, qty, price in inv.items:
+        page.text(LEFT + 4, y, description, font, 10)
+        page.text(COLS["qty"] - 4, y, str(qty.normalize()), font, 10, "right")
+        page.text(COLS["price"] - 4, y, inv.fmt_money(price), font, 10, "right")
+        page.text(COLS["amount"] - 4, y, inv.fmt_money(q(qty * price)), font, 10, "right")
+        page.line(LEFT, y + 7, RIGHT, 0.3, 0.8)
+        y += 20
+    return y
 
 
-def tpl_classic(inv: Invoice) -> str:
-    v = inv.vendor
-    return f"""<html><head><style>{BASE_CSS}
-    body {{ font-family: 'DejaVu Serif', serif; }}
-    th {{ border-bottom:1px solid #111; text-align:left; }}
-    td {{ border-bottom:1px dotted #ccc; }}</style></head><body>
-    <h1 style='text-align:center;letter-spacing:4px'>INVOICE</h1>
-    <table><tr><td style='width:50%;border:none'><b>{html.escape(v[0])}</b><br>
-    {html.escape(v[1])}<br>VAT/Tax No. {html.escape(v[2])}</td>
-    <td style='border:none' class='right'>No. {html.escape(inv.number)}<br>{_meta(inv)}</td></tr></table>
-    <p>Customer: {html.escape(inv.customer or '')}</p>
-    <table><tr><th>Item</th><th class='right'>Quantity</th><th class='right'>Rate</th>
-    <th class='right'>Line total</th></tr>{_rows(inv)}</table>
-    {_totals(inv, 'VAT')}
-    <p style='margin-top:24px'>Terms: {html.escape(inv.terms or '')}. Thank you for your business.</p>
-    </body></html>"""
+def _totals_block(
+    page: Page, inv: Invoice, y: float, font: str, bold: str, tax_label: str
+) -> float:
+    x_label, x_value = 340.0, RIGHT - 4
+    y += 14
+    page.text(x_label, y, "Subtotal", font, 10)
+    page.text(x_value, y, inv.fmt_money(inv.subtotal), font, 10, "right")
+    if inv.tax_rate:
+        y += 18
+        page.text(x_label, y, f"{tax_label} ({inv.tax_rate * 100:.0f}%)", font, 10)
+        page.text(x_value, y, inv.fmt_money(inv.tax), font, 10, "right")
+    y += 10
+    page.line(x_label - 4, y, RIGHT, 1.6, 0.05)
+    y += 16
+    page.text(x_label, y, "Total", bold, 11)
+    page.text(x_value, y, inv.fmt_money(inv.total), bold, 11, "right")
+    if inv.kind == "invoice":
+        y += 18
+        page.text(x_label, y, "Amount due", font, 10)
+        page.text(x_value, y, inv.fmt_money(inv.total), font, 10, "right")
+    return y
 
 
-def tpl_minimal(inv: Invoice) -> str:
-    v = inv.vendor
-    return f"""<html><head><style>{BASE_CSS}
-    body {{ font-size: 9.5pt; }} th {{ text-align:left; color:#6b7280; font-weight:normal; }}
-    </style></head><body>
-    <table><tr><td><div style='font-size:22pt'>{html.escape(v[0])}</div>
-    <div class='muted'>{html.escape(v[1])} · {html.escape(v[2])}</div></td></tr></table>
-    <hr><table><tr><td>Invoice {html.escape(inv.number)}</td><td class='right'>{_meta(inv)}</td></tr>
-    <tr><td>For: {html.escape(inv.customer or '')}</td><td></td></tr></table><hr>
-    <table><tr><th>Description</th><th class='right'>Qty</th><th class='right'>Price</th>
-    <th class='right'>Amount</th></tr>{_rows(inv)}</table>
-    {_totals(inv)}
-    <p class='muted'>{html.escape(inv.terms or '')}</p></body></html>"""
+def tpl_modern(inv: Invoice) -> Page:
+    page, v = Page(), inv.vendor
+    page.rect(LEFT, 51, RIGHT - LEFT, 86, (0.114, 0.306, 0.847))
+    page.text(LEFT + 16, 82, v[0], "HB", 18, color=WHITE)
+    page.text(LEFT + 16, 102, v[1], "H", 10, color=WHITE)
+    page.text(LEFT + 16, 118, f"Tax ID: {v[2]}", "H", 10, color=WHITE)
+    page.text(LEFT, 172, "BILL TO", "H", 8.5, color=MUTED)
+    page.text(LEFT, 187, inv.customer or "", "HB", 10.5)
+    page.text(RIGHT, 172, "INVOICE", "HB", 16, "right")
+    page.text(RIGHT, 192, f"Invoice # {inv.number}", "H", 10, "right")
+    for i, line in enumerate(_meta_lines(inv)):
+        page.text(RIGHT, 208 + 15 * i, line, "H", 10, "right")
+    page.rect(LEFT, 262, RIGHT - LEFT, 20, (0.937, 0.965, 1.0))
+    y = _items(page, inv, 276, ("Description", "Qty", "Unit price", "Amount"), "H", "HB")
+    y = _totals_block(page, inv, y, "H", "HB", "Tax")
+    page.text(LEFT, y + 50, f"Payment terms: {inv.terms or ''}", "H", 9.5, color=MUTED)
+    return page
 
 
-def tpl_receipt(inv: Invoice) -> str:
-    v = inv.vendor
-    return f"""<html><head><style>
-    @page {{ size: 80mm 200mm; margin: 5mm; }}
-    body {{ font-family: 'DejaVu Sans Mono', monospace; font-size: 8.5pt; }}
-    table {{ width:100%; border-collapse:collapse; }} .right {{ text-align:right; }}
-    </style></head><body>
-    <div style='text-align:center'><b>{html.escape(v[0])}</b><br>{html.escape(v[1])}<br>
-    Tax ID {html.escape(v[2])}</div><hr>
-    <div>Receipt: {html.escape(inv.number)}</div><div>Date: {inv.fmt_date(inv.issued)}</div><hr>
-    <table>{_rows(inv, 'receipt')}</table><hr>
-    <table><tr><td>Subtotal</td><td class='right'>{inv.fmt_money(inv.subtotal)}</td></tr>
-    {f"<tr><td>Tax</td><td class='right'>{inv.fmt_money(inv.tax)}</td></tr>" if inv.tax_rate else ''}
-    <tr><td><b>TOTAL {inv.currency}</b></td><td class='right'><b>{inv.fmt_money(inv.total)}</b></td></tr>
-    </table><hr><div style='text-align:center'>Thank you!</div></body></html>"""
+def tpl_classic(inv: Invoice) -> Page:
+    page, v = Page(), inv.vendor
+    page.text(A4[0] / 2, 84, "I N V O I C E", "TB", 22, "center")
+    page.text(LEFT, 130, v[0], "TB", 12)
+    page.text(LEFT, 146, v[1], "T", 10.5)
+    page.text(LEFT, 162, f"VAT/Tax No. {v[2]}", "T", 10.5)
+    page.text(RIGHT, 130, f"No. {inv.number}", "T", 10.5, "right")
+    for i, line in enumerate(_meta_lines(inv)):
+        page.text(RIGHT, 146 + 16 * i, line, "T", 10.5, "right")
+    page.text(LEFT, 212, f"Customer: {inv.customer or ''}", "T", 11)
+    y = _items(page, inv, 250, ("Item", "Quantity", "Rate", "Line total"), "T", "TB")
+    y = _totals_block(page, inv, y, "T", "TB", "VAT")
+    page.text(LEFT, y + 44, f"Terms: {inv.terms or ''}. Thank you for your business.", "T", 10.5)
+    return page
+
+
+def tpl_minimal(inv: Invoice) -> Page:
+    page, v = Page(), inv.vendor
+    page.text(LEFT, 84, v[0], "H", 22)
+    page.text(LEFT, 104, f"{v[1]} · {v[2]}", "H", 9.5, color=MUTED)
+    page.line(LEFT, 120, RIGHT, 0.5, 0.6)
+    page.text(LEFT, 142, f"Invoice {inv.number}", "H", 10)
+    page.text(LEFT, 158, f"For: {inv.customer or ''}", "H", 10)
+    for i, line in enumerate(_meta_lines(inv)):
+        page.text(RIGHT, 142 + 15 * i, line, "H", 10, "right")
+    page.line(LEFT, 196, RIGHT, 0.5, 0.6)
+    y = _items(page, inv, 222, ("Description", "Qty", "Price", "Amount"), "H", "H")
+    y = _totals_block(page, inv, y, "H", "HB", "Tax")
+    page.text(LEFT, y + 40, inv.terms or "", "H", 9.5, color=MUTED)
+    return page
+
+
+def _wrap(text: str, width: int) -> list[str]:
+    lines, current = [], ""
+    for word in text.split(" "):
+        if current and len(current) + 1 + len(word) > width:
+            lines.append(current)
+            current = word
+        else:
+            current = f"{current} {word}".strip()
+    return [*lines, current]
+
+
+def tpl_receipt(inv: Invoice) -> Page:
+    page, v = Page((226.77, 566.93)), inv.vendor
+    left, right, mid, size = 14.0, 212.77, 113.4, 7.5
+    y = 30.0
+
+    def row(label: str, value: str = "", font: str = "C") -> None:
+        nonlocal y
+        page.text(left, y, label, font, size)
+        if value:
+            page.text(right, y, value, font, size, "right")
+        y += 11
+
+    def rule() -> None:
+        nonlocal y
+        page.text(mid, y, "-" * 44, "C", size, "center")
+        y += 11
+
+    page.text(mid, y, v[0], "CB", 9, "center")
+    y += 13
+    for line in [*_wrap(v[1], 44), f"Tax ID {v[2]}"]:
+        page.text(mid, y, line, "C", size, "center")
+        y += 11
+    rule()
+    row(f"Receipt: {inv.number}")
+    row(f"Date: {inv.fmt_date(inv.issued)}")
+    rule()
+    for description, qty, price in inv.items:
+        lines = _wrap(f"{qty.normalize()} × {description}", 30)
+        row(lines[0], inv.fmt_money(q(qty * price)))
+        for extra in lines[1:]:
+            row("  " + extra)
+    rule()
+    row("Subtotal", inv.fmt_money(inv.subtotal))
+    if inv.tax_rate:
+        row("Tax", inv.fmt_money(inv.tax))
+    row(f"TOTAL {inv.currency}", inv.fmt_money(inv.total), "CB")
+    rule()
+    page.text(mid, y + 4, "Thank you!", "C", size, "center")
+    return page
 
 
 TEMPLATES = {
@@ -288,9 +436,7 @@ TEMPLATES = {
 
 
 def render_pdf(inv: Invoice) -> bytes:
-    from weasyprint import HTML
-
-    return bytes(HTML(string=TEMPLATES[inv.template](inv)).write_pdf())
+    return TEMPLATES[inv.template](inv).to_pdf()
 
 
 def rescan(pdf: bytes, fmt: str, rng: random.Random) -> bytes:

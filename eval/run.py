@@ -250,7 +250,7 @@ def to_markdown(results: dict[str, Any]) -> str:
 
 def main() -> None:
     n_docs = len(list(TRUTH.glob("*.json")))
-    results = {
+    results: dict[str, Any] = {
         "test_set": f"{n_docs} documents (eval/DATASETS.md)",
         "llm_model": get_settings().llm_model,
         "runs": {"azure_only": evaluate(use_llm=False), "azure_llm": evaluate(use_llm=True)},

@@ -41,7 +41,7 @@ check: lint test  ## must pass before every commit
 eval:             ## reproduce eval/results.md (uses eval/cache; needs keys only for uncached docs)
 	uv run python -m eval.run
 
-eval-generate:    ## regenerate the synthetic invoices + ground truth (needs WeasyPrint system libs)
+eval-generate:    ## regenerate the synthetic invoices + ground truth (pure Python, no system libraries)
 	uv run python -m eval.generate
 
 seed:             ## load sample_data/ (and the demo reviewer in demo mode)

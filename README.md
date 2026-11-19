@@ -70,7 +70,7 @@ Every variable is in [.env.example](.env.example) with a comment and a link to w
 
 ## Evaluation
 ```bash
-uv run python -m eval.generate --samples   # optional: regenerate sample_data/ (or: docker build -t invoice-eval eval && docker run --rm -v "$PWD:/src" invoice-eval)
+uv run python -m eval.generate --samples   # optional: regenerate sample_data/
 uv run python -m eval.fetch_receipts       # 20 CORD receipts (CC BY 4.0)
 uv run python -m eval.run                  # → eval/results.md + eval/results.json
 ```

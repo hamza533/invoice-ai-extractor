@@ -20,7 +20,7 @@ Short entries: "chose X over Y because Z". Newest last. This is the "Stack" part
 - **`argon2-cffi`** for password hashing (CONVENTIONS section 10 requires Argon2).
 - **`python-multipart`** is FastAPI's required parser for file uploads.
 - **`sentry-sdk`** is optional error tracking (off unless `SENTRY_DSN` is set), as CONVENTIONS section 10 asks.
-- **`weasyprint` (dev group `eval` only)** renders the HTML invoice templates to PDF for the synthetic test set; it is not in the runtime image.
+- **No PDF library for the synthetic test set.** `eval/generate.py` draws invoices straight to PDF with the 14 standard PDF fonts (about 100 lines). WeasyPrint was tried first but needs Pango system libraries, which made regeneration depend on Docker and apt mirrors; the built-in writer runs anywhere Python runs and still produces a real text layer.
 - **`EXTRACTION_MODE=mock`** over recorded Azure fixtures for tests and the e2e run, because CI has no Azure key. It replays the ground truth of our own synthetic files with deterministic confidences (two fields below threshold) and refuses any other file. Evaluation never uses it.
 - **LLM confidence = self-reported, halved when the value is not in Azure's OCR text**, because Gemini returns no calibrated confidence; the grounding check catches invented values cheaply.
 - **Runtime settings in an `app_settings` table** (threshold, auto-approve, fallback, rules, sheet ID, webhook URL) with `.env` as defaults, because admins change them in the UI while secrets stay in env/Key Vault.
