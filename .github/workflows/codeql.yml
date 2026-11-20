@@ -18,6 +18,9 @@ concurrency:
 jobs:
   analyze:
     name: Analyze (${{ matrix.language }})
+    # Uploading results needs code scanning, which private repos only have with GitHub Code
+    # Security. Runs on public repos, or anywhere once the repository variable CODE_SCANNING=true.
+    if: vars.CODE_SCANNING == 'true' || (github.event.repository && !github.event.repository.private)
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     permissions:
