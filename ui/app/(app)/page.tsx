@@ -356,7 +356,14 @@ export default function DocumentsPage() {
     setBusy(true);
     try {
       const res = await documents.bulkApprove(approvable.map((d) => d.id));
-      toast.success(`Approved ${res.updated} document${res.updated === 1 ? "" : "s"}`);
+      const approvedText = `Approved ${res.updated} document${res.updated === 1 ? "" : "s"}`;
+      if (res.skipped > 0) {
+        // Bulk approve only clears clean documents; the rest still need a person to look.
+        const skippedText = `${res.skipped} still need${res.skipped === 1 ? "s" : ""} review (flagged fields or rule errors). Open ${res.skipped === 1 ? "it" : "them"} to check.`;
+        (res.updated > 0 ? toast.warning : toast.error)(approvedText, { description: skippedText });
+      } else {
+        toast.success(approvedText);
+      }
       setRowSelection({});
       await load();
     } catch (e) {

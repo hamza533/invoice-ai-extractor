@@ -119,7 +119,7 @@ export function LineItemsTable({
 
   return (
     <div className="space-y-space-md">
-      <div className="overflow-x-auto">
+      <div className="relative overflow-x-auto">
         <table className="w-full text-left text-body-sm" data-testid="line-items">
           <thead>
             {table.getHeaderGroups().map((hg) => (

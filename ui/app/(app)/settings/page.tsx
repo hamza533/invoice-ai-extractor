@@ -453,7 +453,7 @@ function UsersSection({ demoMode }: { demoMode: boolean }) {
       {users === null ? (
         <Skeleton className="h-24" />
       ) : (
-        <div className="overflow-x-auto">
+        <div className="relative overflow-x-auto">
           <table className="w-full text-left text-body-sm">
             <thead className="text-label-caps uppercase text-on-surface-variant">
               <tr>

@@ -314,6 +314,9 @@ export default function ReviewPage() {
   const fieldLabel = (name: string) => doc.fields.find((f) => f.name === name)?.label ?? name;
   const flaggedCount = flaggedNames.length;
   const errorCount = doc.issues.filter((i) => i.severity === "error").length;
+  // Rules only run on extracted data: a failed or still-processing document hasn't been checked.
+  const notChecked =
+    doc.status === "failed" || doc.status === "uploaded" || doc.status === "processing";
 
   return (
     <div className="flex flex-col lg:h-[calc(100vh-4rem)]">
@@ -393,6 +396,15 @@ export default function ReviewPage() {
           </Button>
         </div>
       )}
+      {doc.status === "rejected" && (
+        <div
+          className="flex items-center gap-space-xs bg-surface-container-high px-space-lg py-space-sm text-body-sm text-on-surface lg:px-space-xl"
+          data-testid="reject-reason"
+        >
+          <Icon name="block" className="text-base" />
+          {doc.reject_reason ? `Rejected: ${doc.reject_reason}` : "Rejected (no reason given)."}
+        </div>
+      )}
 
       {/* 50/50 split */}
       <div className="relative flex flex-col lg:flex-1 lg:flex-row lg:overflow-hidden">
@@ -436,16 +448,21 @@ export default function ReviewPage() {
                 <span
                   className={cn(
                     "font-mono text-data-mono-sm font-semibold",
-                    errorCount
-                      ? "text-error"
-                      : doc.issues.length
-                        ? "text-amber-700"
-                        : "text-emerald-700",
+                    notChecked
+                      ? "text-on-surface-variant"
+                      : errorCount
+                        ? "text-error"
+                        : doc.issues.length
+                          ? "text-amber-700"
+                          : "text-emerald-700",
                   )}
+                  data-testid="diagnostics-summary"
                 >
-                  {doc.issues.length === 0
-                    ? "All checks passed"
-                    : `${doc.issues.length} flag${doc.issues.length === 1 ? "" : "s"} raised`}
+                  {notChecked
+                    ? "Not checked yet"
+                    : doc.issues.length === 0
+                      ? "All checks passed"
+                      : `${doc.issues.length} flag${doc.issues.length === 1 ? "" : "s"} raised`}
                 </span>
               </div>
               {doc.issues.map((issue) => {

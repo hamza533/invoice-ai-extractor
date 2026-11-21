@@ -13,12 +13,12 @@
 - Infra: Dockerfile, docker-compose (+ e2e override), Makefile, `.env.example`, CI workflows, CodeQL, Dependabot, Bicep production profile (`deploy/azure/`, build + lint clean), `render.yaml`.
 - Docs: README, AGENTS.md, DECISIONS, architecture, API contract, UI design references (`docs/ui/`).
 
-**Not yet run**
-- The Playwright spec itself (`make e2e`): the browser image download did not finish on this machine's network. The same flow was exercised by hand (above).
-- The `ui` image build and `docker compose up --build` as a whole (the API image and UI build were verified separately).
+**Verified in CI**
+- Playwright e2e (upload → review → approve → export), both image builds + Trivy scans.
+- Not yet run anywhere: `docker compose up --build` of the whole stack in one go.
 
 **Next**
-1. Run `make e2e` (and `docker compose up --build`) on a machine with a normal connection.
+1. Run `docker compose up --build` once on a machine with a normal connection.
 2. Get keys (Azure DI F0, Gemini) → `uv run python -m eval.fetch_receipts` → `uv run python -m eval.run` → commit `eval/cache/`, `eval/results.*` and fill the README Results table + case-study line.
 3. Push to GitHub, open a PR, get CI green.
 4. Record demo GIF + 60–90 s video; deploy demo (Render + Vercel + Neon), then add the neon MCP server.
@@ -40,3 +40,4 @@ Expected: samples reach "Needs review" within seconds (mock mode) or ~5–15 s (
 ## Session log
 - 2026-11-19 – Claude Code (desktop) – Captured Stitch designs; built backend, tests, infra, eval tooling and docs on `feat/mvp`.
 - 2026-11-20 – Claude Code (desktop) – Replaced WeasyPrint with a built-in PDF writer; generated samples + eval set; full pytest green; UI installed, linted, built and committed; API image smoke-tested; manual browser e2e passed (fixed toast covering Approve). Playwright run still pending (network).
+- 2026-11-21 – Claude Code (desktop) – Private GitHub repo + PR #1; CI green (Pillow 13, Debian security updates, npm removed from UI runtime, CodeQL skipped on private repo). Manual test of reject, reprocess, duplicates, bulk approve, settings, users, reviewer permissions and phone layout found and fixed 5 bugs: bulk approve bypassed review, reject reason not shown, "All checks passed" on failed documents, stale flag counts after a threshold change, review screen overflowing on phones.

@@ -192,7 +192,10 @@ export const documents = {
   reprocess: (id: string) =>
     request<DocumentDetail>(`/documents/${encodeURIComponent(id)}/reprocess`, { method: "POST" }),
   bulkApprove: (ids: string[]) =>
-    request<{ updated: number }>("/documents/bulk-approve", { method: "POST", body: { ids } }),
+    request<{ updated: number; skipped: number }>("/documents/bulk-approve", {
+      method: "POST",
+      body: { ids },
+    }),
   remove: (id: string) =>
     request<void>(`/documents/${encodeURIComponent(id)}`, { method: "DELETE" }),
   fileUrl: (id: string) => apiUrl(`/documents/${encodeURIComponent(id)}/file`),

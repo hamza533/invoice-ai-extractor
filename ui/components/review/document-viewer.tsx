@@ -151,7 +151,7 @@ export function DocumentViewer({
 
       <div
         ref={containerRef}
-        className="flex flex-1 items-start justify-center overflow-auto bg-slate-200/50 p-space-xl"
+        className="flex flex-1 items-start overflow-auto bg-slate-200/50 p-space-xl"
       >
         {imgError ? (
           <div className="mt-16 flex flex-col items-center gap-space-sm text-center text-on-surface-variant">
@@ -164,7 +164,7 @@ export function DocumentViewer({
           </div>
         ) : (
           <div
-            className="relative shrink-0 bg-white shadow-xl"
+            className="relative mx-auto shrink-0 bg-white shadow-xl"
             style={{ width }}
             data-testid="page-canvas"
           >

@@ -148,6 +148,7 @@ export interface DocumentDetail extends Omit<DocumentSummary, "issues"> {
   exports: ExportRecord[];
   threshold: number;
   models: { ocr: string; llm: string };
+  reject_reason: string | null;
 }
 
 export type StatusCounts = Record<"all" | DocumentStatus, number>;
