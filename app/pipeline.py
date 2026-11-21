@@ -213,6 +213,23 @@ def apply_validation(
     return issues
 
 
+def is_clean(doc: Document, threshold: float) -> bool:
+    """No field needs a human and no rule raised an error: safe to approve without review."""
+    return not flagged_fields(doc, threshold) and not any(i.severity == "error" for i in doc.issues)
+
+
+def refresh_flag_counts(session: Session, threshold: float) -> int:
+    """Recount flagged fields of documents still in review after the threshold changed, so the
+    list agrees with the review screen (which always uses the current threshold)."""
+    docs = session.scalars(select(Document).where(Document.status == "needs_review")).unique()
+    count = 0
+    for doc in docs:
+        doc.flagged_fields = len(flagged_fields(doc, threshold))
+        count += 1
+    session.commit()
+    return count
+
+
 def flagged_fields(doc: Document, threshold: float, issues: list[Issue] | None = None) -> set[str]:
     error_fields = {
         i.field

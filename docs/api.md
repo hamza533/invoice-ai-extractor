@@ -62,7 +62,8 @@ This file is the human-readable contract the UI is built against. Keep both in s
                    "user_email": "reviewer@example.com", "created_at": "..."}],
   "exports": [ExportRecord],
   "threshold": 0.8,
-  "models": {"ocr": "Azure Document Intelligence prebuilt-invoice", "llm": "gemini-2.5-flash"}
+  "models": {"ocr": "Azure Document Intelligence prebuilt-invoice", "llm": "gemini-2.5-flash"},
+  "reject_reason": null
 }
 ```
 - `fields` always lists all 14 header fields in this order: vendor_name, vendor_address, vendor_tax_id, customer_name, invoice_number, invoice_date, due_date, purchase_order, currency, subtotal, tax_amount, total_amount, amount_due, payment_terms.
@@ -85,7 +86,7 @@ This file is the human-readable contract the UI is built against. Keep both in s
 | `POST /documents/{id}/approve` | – | `DocumentDetail` (status `approved`) |
 | `POST /documents/{id}/reject` | `{reason?: string}` | `DocumentDetail` (status `rejected`) |
 | `POST /documents/{id}/reprocess` | – | `DocumentDetail` (status `uploaded`, extraction re-queued) |
-| `POST /documents/bulk-approve` | `{ids: [uuid]}` | `{updated: n}` |
+| `POST /documents/bulk-approve` | `{ids: [uuid]}` | `{updated: n, skipped: m}`. Approves only clean documents (no flagged fields, no `error` issues); the rest stay in review and count as `skipped`. |
 | `DELETE /documents/{id}` | – | `204` (admin only; `403` in demo mode) |
 
 ## Exports
@@ -111,7 +112,7 @@ This file is the human-readable contract the UI is built against. Keep both in s
   "retention_days": 2555, "llm_model": "gemini-2.5-flash"
 }
 ```
-- `PUT /settings` (admin; `403` for reviewers and in demo mode) — partial update of `confidence_threshold` (0.5–0.99), `auto_approve`, `llm_fallback`, `rules`, `google_sheet_id`, `webhook_url`. Returns the full settings.
+- `PUT /settings` (admin; `403` for reviewers and in demo mode) — partial update of `confidence_threshold` (0.5–0.99), `auto_approve`, `llm_fallback`, `rules`, `google_sheet_id`, `webhook_url`. Returns the full settings. Changing `confidence_threshold` recounts `flagged_fields` for documents in review.
 
 ## Users (admin)
 - `GET /users` → `[{id, email, role, is_active, created_at}]`

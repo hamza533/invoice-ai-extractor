@@ -167,6 +167,7 @@ class DocumentDetail(DocumentSummary):
     exports: list[ExportOut]
     threshold: float
     models: Models
+    reject_reason: str | None = None
 
 
 class DocumentList(BaseModel):
@@ -219,6 +220,7 @@ class BulkIds(BaseModel):
 
 class BulkResult(BaseModel):
     updated: int
+    skipped: int = 0  # selected but not approved: still needs review, or not in review
 
 
 class ExportIn(BaseModel):

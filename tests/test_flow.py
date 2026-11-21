@@ -114,9 +114,55 @@ def test_list_stats_pages_and_bulk_approve(client: TestClient, reviewer: dict[st
     page = client.get(f"/documents/{ids[1]}/pages/1")
     assert page.status_code == 200 and page.headers["content-type"] == "image/png"
     assert client.get(f"/documents/{ids[0]}/pages/9").status_code == 404
+    # Both samples have low-confidence fields at the default threshold: bulk approve skips them.
     assert client.post("/documents/bulk-approve", json={"ids": ids}, headers=reviewer).json() == {
-        "updated": 2
+        "updated": 0,
+        "skipped": 2,
     }
+    assert client.get("/documents/stats").json()["needs_review"] == 2
+
+
+def test_bulk_approve_approves_only_clean_documents(
+    client: TestClient, reviewer: dict[str, str], set_env: object
+) -> None:
+    set_env("CONFIDENCE_THRESHOLD", "0.6")  # type: ignore[operator]
+    clean = upload(client, reviewer, SAMPLE)[0]["id"]
+    run_jobs()
+    duplicate = upload(client, reviewer, SAMPLE)[0]["id"]  # same invoice again: duplicate error
+    run_jobs()
+    result = client.post(
+        "/documents/bulk-approve", json={"ids": [clean, duplicate]}, headers=reviewer
+    ).json()
+    assert result == {"updated": 1, "skipped": 1}
+    assert client.get(f"/documents/{clean}").json()["status"] == "approved"
+    assert client.get(f"/documents/{duplicate}").json()["status"] == "needs_review"
+
+
+def test_reject_reason_is_returned(client: TestClient, reviewer: dict[str, str]) -> None:
+    doc_id = upload(client, reviewer, SAMPLE)[0]["id"]
+    run_jobs()
+    client.post(f"/documents/{doc_id}/reject", json={"reason": "Not ours"}, headers=reviewer)
+    body = client.get(f"/documents/{doc_id}").json()
+    assert body["status"] == "rejected" and body["reject_reason"] == "Not ours"
+
+
+def test_threshold_change_recounts_flags_in_list(client: TestClient, admin: dict[str, str]) -> None:
+    doc_id = upload(client, admin, SAMPLE)[0]["id"]
+    run_jobs()
+
+    def listed() -> int:
+        items = client.get("/documents").json()["items"]
+        return int(next(d["flagged_fields"] for d in items if d["id"] == doc_id))
+
+    before = listed()
+    assert before > 0
+    assert (
+        client.put("/settings", json={"confidence_threshold": 0.6}, headers=admin).status_code
+        == 200
+    )
+    after = listed()
+    assert after < before
+    assert after == client.get(f"/documents/{doc_id}").json()["flagged_fields"]
 
 
 def test_auto_approve_clears_clean_documents(

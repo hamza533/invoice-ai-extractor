@@ -15,7 +15,7 @@ from app.fields import FIELD_NAMES
 from app.files import MAX_FILE_BYTES, MAX_FILES_PER_BATCH, UploadRejected, inspect, render_page
 from app.models import Correction, Document, DocumentField, Export, LineItem, User
 from app.normalize import normalize_field, normalize_quantity
-from app.pipeline import apply_validation
+from app.pipeline import apply_validation, is_clean
 from app.schemas import (
     BulkIds,
     BulkResult,
@@ -203,6 +203,9 @@ def stats(_: User = Depends(current_user), db: Session = Depends(get_db)) -> Doc
 def bulk_approve(
     body: BulkIds, user: User = Depends(current_user), db: Session = Depends(get_db)
 ) -> BulkResult:
+    """Approve only clean documents (no flagged fields, no rule errors). Anything a person still
+    has to look at is skipped and counted, so bulk approve never bypasses review."""
+    threshold = runtime_settings.load(db).confidence_threshold
     docs = (
         db.scalars(
             select(Document).where(Document.id.in_(body.ids), Document.status == "needs_review")
@@ -210,11 +213,15 @@ def bulk_approve(
         .unique()
         .all()
     )
+    approved = 0
     for doc in docs:
+        if not is_clean(doc, threshold):
+            continue
         doc.status = "approved"
         doc.reviewed_by = user.id
+        approved += 1
     db.commit()
-    return BulkResult(updated=len(docs))
+    return BulkResult(updated=approved, skipped=len(set(body.ids)) - approved)
 
 
 @router.get("/{document_id}", response_model=DocumentDetail)

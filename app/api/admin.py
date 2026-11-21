@@ -3,7 +3,7 @@ from sqlalchemy import func, select
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
-from app import auth, demo, runtime_settings
+from app import auth, demo, pipeline, runtime_settings
 from app.config import get_settings
 from app.db import get_db
 from app.models import Document, User
@@ -57,7 +57,11 @@ def update_settings(
 ) -> SettingsOut:
     demo.forbid_in_demo("Changing settings")
     changes = body.model_dump(exclude_none=True)
-    return _settings_out(runtime_settings.save(db, changes, user.email))
+    before = runtime_settings.load(db).confidence_threshold
+    saved = runtime_settings.save(db, changes, user.email)
+    if saved.confidence_threshold != before:
+        pipeline.refresh_flag_counts(db, saved.confidence_threshold)
+    return _settings_out(saved)
 
 
 @router.get("/users", response_model=list[UserAdminOut], tags=["users"])

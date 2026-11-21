@@ -92,6 +92,8 @@ def detail(doc: Document, threshold: float, exports: list[Export]) -> DocumentDe
             )
         )
     base = summary(doc).model_dump(exclude={"issues"})
+    if doc.fields:
+        base["flagged_fields"] = len(flagged)  # current threshold, same as the per-field flags
     return DocumentDetail(
         **base,
         issues=[IssueOut.model_validate(i) for i in doc.issues],
@@ -123,4 +125,5 @@ def detail(doc: Document, threshold: float, exports: list[Export]) -> DocumentDe
             else "Mock extractor (offline test mode)",
             llm=doc.llm_model,
         ),
+        reject_reason=doc.reject_reason,
     )
