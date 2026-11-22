@@ -1,11 +1,11 @@
 # Progress (handoff log)
 
 ## Status
-**Milestone:** MVP feature-complete on branch `feat/mvp` (not merged; no remote/PR yet).
+**Milestone:** MVP feature-complete and merged to `main` (PR #1 on the private GitHub repo, CI green).
 
 **Done and verified**
 - Backend: FastAPI app, Alembic, models, auth (Argon2, DB sessions, CSRF, login rate limit, admin/reviewer), Postgres job queue + worker (leases, backoff, dead-letter, graceful shutdown, embedded/separate), Azure DI REST client + mapping, Gemini fallback (`app/llm.py`), mock extractor, normalisation, validation rules, duplicate detection, exports (CSV, Sheets, webhook; idempotent), demo mode (per-IP limit, cost cap, 24 h purge, destructive actions off), JSON logs + request IDs, `/health` + `/ready`, Sentry (optional).
-- Checks: `ruff check`, `ruff format --check`, `mypy` (strict) clean; **56 pytest tests pass** on real Postgres (unit, auth/roles, upload→review→export flow, job durability, exports, demo).
+- Checks: `ruff check`, `ruff format --check`, `mypy` (strict) clean; **59 pytest tests pass** on real Postgres (unit, auth/roles, upload→review→export flow, job durability, exports, demo).
 - UI (Next.js 15 + shadcn/ui + TanStack Table): documents list, upload queue, review screen, exports, settings, login + wake-up overlay. `tsc`, `next lint --max-warnings=0`, `prettier --check` and `next build` pass.
 - API image builds; migrations run on start; `/ready` green.
 - Manual end-to-end run in a browser against the API image + built UI (mock extraction): sign in → load samples → all 5 reach "Needs review" → Acme shows "line items ≠ subtotal" and Verdant "due date before invoice date" → correct fields → save → approve → CSV row has the corrected values → document shows "exported". Found and fixed one bug on the way: toasts covered the Approve button.
@@ -20,8 +20,7 @@
 **Next**
 1. Run `docker compose up --build` once on a machine with a normal connection.
 2. Get keys (Azure DI F0, Gemini) → `uv run python -m eval.fetch_receipts` → `uv run python -m eval.run` → commit `eval/cache/`, `eval/results.*` and fill the README Results table + case-study line.
-3. Push to GitHub, open a PR, get CI green.
-4. Record demo GIF + 60–90 s video; deploy demo (Render + Vercel + Neon), then add the neon MCP server.
+3. Record demo GIF + 60–90 s video; deploy demo (Render + Vercel + Neon), then add the neon MCP server.
 
 ## Blockers / open questions
 - No Azure Document Intelligence or Gemini key in this environment, so the evaluation numbers are not produced yet.
@@ -41,3 +40,4 @@ Expected: samples reach "Needs review" within seconds (mock mode) or ~5–15 s (
 - 2026-11-19 – Claude Code (desktop) – Captured Stitch designs; built backend, tests, infra, eval tooling and docs on `feat/mvp`.
 - 2026-11-20 – Claude Code (desktop) – Replaced WeasyPrint with a built-in PDF writer; generated samples + eval set; full pytest green; UI installed, linted, built and committed; API image smoke-tested; manual browser e2e passed (fixed toast covering Approve). Playwright run still pending (network).
 - 2026-11-21 – Claude Code (desktop) – Private GitHub repo + PR #1; CI green (Pillow 13, Debian security updates, npm removed from UI runtime, CodeQL skipped on private repo). Manual test of reject, reprocess, duplicates, bulk approve, settings, users, reviewer permissions and phone layout found and fixed 5 bugs: bulk approve bypassed review, reject reason not shown, "All checks passed" on failed documents, stale flag counts after a threshold change, review screen overflowing on phones.
+- 2026-11-22 – Claude Code (desktop) – Merged PR #1 (`feat/mvp` → `main`) with all CI jobs green.
