@@ -1,0 +1,66 @@
+# Render Blueprint for the free public demo (docs/SPEC.md section 7a).
+# One Docker web service on the free plan; Postgres is Neon (free), the UI is
+# Vercel (Hobby). The image CMD runs `alembic upgrade head` before uvicorn, so
+# migrations apply on every deploy. Free instances sleep when idle (~40 s cold
+# start); the UI shows a "waking up" message while it polls /health.
+#
+# Variables marked `sync: false` are entered in the Render dashboard on first
+# Blueprint sync and are never stored in git.
+services:
+  - type: web
+    name: invoice-ai-extractor-api
+    runtime: docker
+    plan: free
+    region: oregon
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      # --- Runtime mode (demo) ---
+      - key: PORT
+        value: "8000"
+      - key: WORKER_MODE
+        value: embedded
+      - key: DEMO_MODE
+        value: "true"
+      - key: STORAGE_BACKEND
+        value: postgres
+      - key: COOKIE_SECURE
+        value: "true"
+      - key: EXTRACTION_MODE
+        value: azure
+      - key: CONFIDENCE_THRESHOLD
+        value: "0.8"
+      - key: AUTO_APPROVE
+        value: "false"
+      - key: LLM_FALLBACK
+        value: "true"
+      - key: DAILY_COST_CAP_USD # estimated spend cap per day; free tiers keep real spend at $0
+        value: "1"
+      - key: SESSION_SECRET
+        generateValue: true
+
+      # --- Set in the dashboard (secrets / per-deployment values) ---
+      - key: DATABASE_URL # Neon: postgresql+psycopg://user:pass@host/db?sslmode=require
+        sync: false
+      - key: ALLOWED_ORIGINS # the Vercel domain, e.g. https://invoice-ai-extractor.vercel.app
+        sync: false
+      - key: AZURE_DI_ENDPOINT
+        sync: false
+      - key: AZURE_DI_KEY
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: LLM_MODEL
+        sync: false
+      - key: GOOGLE_SERVICE_ACCOUNT_JSON
+        sync: false
+      - key: GOOGLE_SHEET_ID
+        sync: false
+      - key: WEBHOOK_URL
+        sync: false
+      - key: WEBHOOK_SECRET
+        sync: false
+      - key: SENTRY_DSN
+        sync: false

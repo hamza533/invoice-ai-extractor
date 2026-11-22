@@ -1,0 +1,50 @@
+{
+  "file": "synthetic-06-classic.pdf",
+  "source": "synthetic (eval/generate.py)",
+  "license": "MIT, generated for this repo",
+  "kind": "invoice",
+  "scanned": false,
+  "fields": {
+    "vendor_name": "Verdant Landscaping",
+    "vendor_address": "55 Elm Road, Toronto, ON M4W 1A1",
+    "vendor_tax_id": "CA123456789RT0001",
+    "customer_name": "Maple & Oak Interiors",
+    "invoice_number": "58597",
+    "invoice_date": "2024-10-02",
+    "due_date": "2024-11-01",
+    "purchase_order": null,
+    "currency": "CAD",
+    "subtotal": "9881.95",
+    "tax_amount": "494.10",
+    "total_amount": "10376.05",
+    "amount_due": "10376.05",
+    "payment_terms": "Net 45"
+  },
+  "line_items": [
+    {
+      "description": "Business cards, 500 pcs",
+      "quantity": "5",
+      "unit_price": "68.00",
+      "amount": "340.00"
+    },
+    {
+      "description": "Flat white",
+      "quantity": "1E+1",
+      "unit_price": "4.20",
+      "amount": "42.00"
+    },
+    {
+      "description": "Standard freight shipping - Zone 4",
+      "quantity": "1E+1",
+      "unit_price": "840.00",
+      "amount": "8400.00"
+    },
+    {
+      "description": "Laptop docking station",
+      "quantity": "5",
+      "unit_price": "219.99",
+      "amount": "1099.95"
+    }
+  ],
+  "notes": []
+}

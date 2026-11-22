@@ -1,0 +1,93 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /H 5 0 R /HB 6 0 R /T 7 0 R /TB 8 0 R /C 9 0 R /CB 10 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 2842 >>
+stream
+BT /TB 22 Tf 0.120 0.160 0.220 rg 238.24 757.89 Td (I N V O I C E) Tj ET
+BT /TB 12 Tf 0.120 0.160 0.220 rg 51.00 711.89 Td (Northwind Office Supplies) Tj ET
+BT /T 10.5 Tf 0.120 0.160 0.220 rg 51.00 695.89 Td (1200 Harbor Way, Seattle, WA 98101) Tj ET
+BT /T 10.5 Tf 0.120 0.160 0.220 rg 51.00 679.89 Td (VAT/Tax No. US-91-4410023) Tj ET
+BT /T 10.5 Tf 0.120 0.160 0.220 rg 477.01 711.89 Td (No. 2024-72061) Tj ET
+BT /T 10.5 Tf 0.120 0.160 0.220 rg 443.20 695.89 Td (Invoice date: 2024-11-12) Tj ET
+BT /T 10.5 Tf 0.120 0.160 0.220 rg 455.49 679.89 Td (Due date: 2024-12-27) Tj ET
+BT /T 11 Tf 0.120 0.160 0.220 rg 51.00 629.89 Td (Customer: Riverbend Veterinary Clinic) Tj ET
+BT /TB 9.5 Tf 0.120 0.160 0.220 rg 55.00 591.89 Td (Item) Tj ET
+BT /TB 9.5 Tf 0.120 0.160 0.220 rg 295.31 591.89 Td (Quantity) Tj ET
+BT /TB 9.5 Tf 0.120 0.160 0.220 rg 408.62 591.89 Td (Rate) Tj ET
+BT /TB 9.5 Tf 0.120 0.160 0.220 rg 504.56 591.89 Td (Line total) Tj ET
+0.20 G 0.80 w 51.00 585.89 m 544.00 585.89 l S
+BT /T 10 Tf 0.120 0.160 0.220 rg 55.00 569.89 Td (Almond croissant) Tj ET
+BT /T 10 Tf 0.120 0.160 0.220 rg 304.70 569.89 Td (1E+1) Tj ET
+BT /T 10 Tf 0.120 0.160 0.220 rg 403.50 569.89 Td ($3.80) Tj ET
+BT /T 10 Tf 0.120 0.160 0.220 rg 512.50 569.89 Td ($38.00) Tj ET
+0.80 G 0.30 w 51.00 562.89 m 544.00 562.89 l S
+BT /T 10 Tf 0.120 0.160 0.220 rg 55.00 549.89 Td (On-site IT support \(per hour\)) Tj ET
+BT /T 10 Tf 0.120 0.160 0.220 rg 321.00 549.89 Td (1) Tj ET
+BT /T 10 Tf 0.120 0.160 0.220 rg 393.50 549.89 Td ($120.00) Tj ET
+BT /T 10 Tf 0.120 0.160 0.220 rg 507.50 549.89 Td ($120.00) Tj ET
+0.80 G 0.30 w 51.00 542.89 m 544.00 542.89 l S
+BT /T 10 Tf 0.120 0.160 0.220 rg 55.00 529.89 Td (Copper pipe 15mm \(per metre\)) Tj ET
+BT /T 10 Tf 0.120 0.160 0.220 rg 321.00 529.89 Td (5) Tj ET
+BT /T 10 Tf 0.120 0.160 0.220 rg 403.50 529.89 Td ($7.35) Tj ET
+BT /T 10 Tf 0.120 0.160 0.220 rg 512.50 529.89 Td ($36.75) Tj ET
+0.80 G 0.30 w 51.00 522.89 m 544.00 522.89 l S
+BT /T 10 Tf 0.120 0.160 0.220 rg 55.00 509.89 Td (Copy paper A4, 80gsm \(box of 5 reams\)) Tj ET
+BT /T 10 Tf 0.120 0.160 0.220 rg 321.00 509.89 Td (1) Tj ET
+BT /T 10 Tf 0.120 0.160 0.220 rg 398.50 509.89 Td ($24.50) Tj ET
+BT /T 10 Tf 0.120 0.160 0.220 rg 512.50 509.89 Td ($24.50) Tj ET
+0.80 G 0.30 w 51.00 502.89 m 544.00 502.89 l S
+BT /T 10 Tf 0.120 0.160 0.220 rg 340.00 475.89 Td (Subtotal) Tj ET
+BT /T 10 Tf 0.120 0.160 0.220 rg 507.50 475.89 Td ($219.25) Tj ET
+0.05 G 1.60 w 336.00 465.89 m 544.00 465.89 l S
+BT /TB 11 Tf 0.120 0.160 0.220 rg 340.00 449.89 Td (Total) Tj ET
+BT /TB 11 Tf 0.120 0.160 0.220 rg 504.25 449.89 Td ($219.25) Tj ET
+BT /T 10 Tf 0.120 0.160 0.220 rg 340.00 431.89 Td (Amount due) Tj ET
+BT /T 10 Tf 0.120 0.160 0.220 rg 507.50 431.89 Td ($219.25) Tj ET
+BT /T 10.5 Tf 0.120 0.160 0.220 rg 51.00 387.89 Td (Terms: 2/10 Net 30. Thank you for your business.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman /Encoding /WinAnsiEncoding >>
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold /Encoding /WinAnsiEncoding >>
+endobj
+9 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+10 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier-Bold /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000301 00000 n 
+0000003195 00000 n 
+0000003292 00000 n 
+0000003394 00000 n 
+0000003493 00000 n 
+0000003591 00000 n 
+0000003686 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+3787
+%%EOF

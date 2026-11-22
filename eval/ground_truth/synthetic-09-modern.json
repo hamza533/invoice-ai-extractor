@@ -1,0 +1,62 @@
+{
+  "file": "synthetic-09-modern.pdf",
+  "source": "synthetic (eval/generate.py)",
+  "license": "MIT, generated for this repo",
+  "kind": "invoice",
+  "scanned": false,
+  "fields": {
+    "vendor_name": "Bluebird Café",
+    "vendor_address": "88 Rue de Rivoli, 75004 Paris",
+    "vendor_tax_id": "FR40123456789",
+    "customer_name": "Brightside Dental Group",
+    "invoice_number": "89062",
+    "invoice_date": "2024-03-31",
+    "due_date": "2024-04-15",
+    "purchase_order": "PO-77752",
+    "currency": "AUD",
+    "subtotal": "2641.29",
+    "tax_amount": "132.06",
+    "total_amount": "2773.35",
+    "amount_due": "2773.35",
+    "payment_terms": "2/10 Net 30"
+  },
+  "line_items": [
+    {
+      "description": "Almond croissant",
+      "quantity": "1",
+      "unit_price": "3.80",
+      "amount": "3.80"
+    },
+    {
+      "description": "Single-origin beans 1kg",
+      "quantity": "5",
+      "unit_price": "38.00",
+      "amount": "190.00"
+    },
+    {
+      "description": "Object storage 500 GB",
+      "quantity": "1E+1",
+      "unit_price": "42.75",
+      "amount": "427.50"
+    },
+    {
+      "description": "On-site IT support (per hour)",
+      "quantity": "5",
+      "unit_price": "120.00",
+      "amount": "600.00"
+    },
+    {
+      "description": "Fuel surcharge & handling",
+      "quantity": "3",
+      "unit_price": "400.00",
+      "amount": "1200.00"
+    },
+    {
+      "description": "Laptop docking station",
+      "quantity": "1",
+      "unit_price": "219.99",
+      "amount": "219.99"
+    }
+  ],
+  "notes": []
+}

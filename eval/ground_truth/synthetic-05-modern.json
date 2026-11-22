@@ -1,0 +1,50 @@
+{
+  "file": "synthetic-05-modern.pdf",
+  "source": "synthetic (eval/generate.py)",
+  "license": "MIT, generated for this repo",
+  "kind": "invoice",
+  "scanned": false,
+  "fields": {
+    "vendor_name": "Helios Cloud Hosting Ltd",
+    "vendor_address": "14 King Street, London EC2V 8EA",
+    "vendor_tax_id": "GB219488390",
+    "customer_name": "Brightside Dental Group",
+    "invoice_number": "INV-12727",
+    "invoice_date": "2024-06-21",
+    "due_date": "2024-07-21",
+    "purchase_order": null,
+    "currency": "CAD",
+    "subtotal": "1622.57",
+    "tax_amount": "324.51",
+    "total_amount": "1947.08",
+    "amount_due": "1947.08",
+    "payment_terms": "Due on receipt"
+  },
+  "line_items": [
+    {
+      "description": "Laptop docking station",
+      "quantity": "3",
+      "unit_price": "219.99",
+      "amount": "659.97"
+    },
+    {
+      "description": "Flat white",
+      "quantity": "3",
+      "unit_price": "4.20",
+      "amount": "12.60"
+    },
+    {
+      "description": "Fuel surcharge & handling",
+      "quantity": "1",
+      "unit_price": "400.00",
+      "amount": "400.00"
+    },
+    {
+      "description": "Hedge trimming (per hour)",
+      "quantity": "1E+1",
+      "unit_price": "55.00",
+      "amount": "550.00"
+    }
+  ],
+  "notes": []
+}

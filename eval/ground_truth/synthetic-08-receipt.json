@@ -1,0 +1,38 @@
+{
+  "file": "synthetic-08-receipt.pdf",
+  "source": "synthetic (eval/generate.py)",
+  "license": "MIT, generated for this repo",
+  "kind": "receipt",
+  "scanned": false,
+  "fields": {
+    "vendor_name": "Pinecrest Plumbing Co.",
+    "vendor_address": "301 Cedar Ave, Denver, CO 80203",
+    "vendor_tax_id": "US-47-1102938",
+    "customer_name": null,
+    "invoice_number": "R-63789",
+    "invoice_date": "2024-02-09",
+    "due_date": null,
+    "purchase_order": null,
+    "currency": "USD",
+    "subtotal": "1415.00",
+    "tax_amount": null,
+    "total_amount": "1415.00",
+    "amount_due": null,
+    "payment_terms": null
+  },
+  "line_items": [
+    {
+      "description": "Brand identity workshop (half day)",
+      "quantity": "1",
+      "unit_price": "1250.00",
+      "amount": "1250.00"
+    },
+    {
+      "description": "Hedge trimming (per hour)",
+      "quantity": "3",
+      "unit_price": "55.00",
+      "amount": "165.00"
+    }
+  ],
+  "notes": []
+}

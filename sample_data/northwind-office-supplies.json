@@ -1,0 +1,38 @@
+{
+  "file": "northwind-office-supplies.pdf",
+  "source": "synthetic (eval/generate.py)",
+  "license": "MIT, generated for this repo",
+  "kind": "invoice",
+  "scanned": false,
+  "fields": {
+    "vendor_name": "Northwind Office Supplies",
+    "vendor_address": "1200 Harbor Way, Seattle, WA 98101",
+    "vendor_tax_id": "US-91-4410023",
+    "customer_name": "Quantum Analytics LLC",
+    "invoice_number": "INV-2024-1042",
+    "invoice_date": "2024-09-12",
+    "due_date": "2024-10-12",
+    "purchase_order": "PO-55120",
+    "currency": "USD",
+    "subtotal": "537.98",
+    "tax_amount": "43.04",
+    "total_amount": "581.02",
+    "amount_due": "581.02",
+    "payment_terms": "Net 30"
+  },
+  "line_items": [
+    {
+      "description": "Copy paper A4, 80gsm (box of 5 reams)",
+      "quantity": "4",
+      "unit_price": "24.50",
+      "amount": "98.00"
+    },
+    {
+      "description": "Laptop docking station",
+      "quantity": "2",
+      "unit_price": "219.99",
+      "amount": "439.98"
+    }
+  ],
+  "notes": []
+}

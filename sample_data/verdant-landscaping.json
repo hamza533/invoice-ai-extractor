@@ -1,0 +1,40 @@
+{
+  "file": "verdant-landscaping.pdf",
+  "source": "synthetic (eval/generate.py)",
+  "license": "MIT, generated for this repo",
+  "kind": "invoice",
+  "scanned": false,
+  "fields": {
+    "vendor_name": "Verdant Landscaping",
+    "vendor_address": "55 Elm Road, Toronto, ON M4W 1A1",
+    "vendor_tax_id": "CA123456789RT0001",
+    "customer_name": "Maple & Oak Interiors",
+    "invoice_number": "VL-1187",
+    "invoice_date": "2024-09-30",
+    "due_date": "2024-09-15",
+    "purchase_order": null,
+    "currency": "CAD",
+    "subtotal": "545.00",
+    "tax_amount": "27.25",
+    "total_amount": "572.25",
+    "amount_due": "572.25",
+    "payment_terms": "Net 15"
+  },
+  "line_items": [
+    {
+      "description": "Lawn maintenance visit",
+      "quantity": "4",
+      "unit_price": "95.00",
+      "amount": "380.00"
+    },
+    {
+      "description": "Hedge trimming (per hour)",
+      "quantity": "3",
+      "unit_price": "55.00",
+      "amount": "165.00"
+    }
+  ],
+  "notes": [
+    "Due date printed before the invoice date."
+  ]
+}

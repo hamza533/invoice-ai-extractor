@@ -1,0 +1,38 @@
+{
+  "file": "bluebird-cafe-receipt.jpg",
+  "source": "synthetic (eval/generate.py)",
+  "license": "MIT, generated for this repo",
+  "kind": "receipt",
+  "scanned": true,
+  "fields": {
+    "vendor_name": "Bluebird Café",
+    "vendor_address": "88 Rue de Rivoli, 75004 Paris",
+    "vendor_tax_id": "FR40123456789",
+    "customer_name": null,
+    "invoice_number": "R-20931",
+    "invoice_date": "2024-09-18",
+    "due_date": null,
+    "purchase_order": null,
+    "currency": "EUR",
+    "subtotal": "16.00",
+    "tax_amount": "1.60",
+    "total_amount": "17.60",
+    "amount_due": null,
+    "payment_terms": null
+  },
+  "line_items": [
+    {
+      "description": "Flat white",
+      "quantity": "2",
+      "unit_price": "4.20",
+      "amount": "8.40"
+    },
+    {
+      "description": "Almond croissant",
+      "quantity": "2",
+      "unit_price": "3.80",
+      "amount": "7.60"
+    }
+  ],
+  "notes": []
+}

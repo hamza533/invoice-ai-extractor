@@ -1,0 +1,56 @@
+{
+  "file": "synthetic-30-classic.jpg",
+  "source": "synthetic (eval/generate.py)",
+  "license": "MIT, generated for this repo",
+  "kind": "invoice",
+  "scanned": true,
+  "fields": {
+    "vendor_name": "Northwind Office Supplies",
+    "vendor_address": "1200 Harbor Way, Seattle, WA 98101",
+    "vendor_tax_id": "US-91-4410023",
+    "customer_name": "Brightside Dental Group",
+    "invoice_number": "A81410",
+    "invoice_date": "2024-08-21",
+    "due_date": "2024-10-05",
+    "purchase_order": "PO-45494",
+    "currency": "CAD",
+    "subtotal": "574.00",
+    "tax_amount": null,
+    "total_amount": "574.00",
+    "amount_due": "574.00",
+    "payment_terms": "Net 30"
+  },
+  "line_items": [
+    {
+      "description": "Lawn maintenance visit",
+      "quantity": "1",
+      "unit_price": "95.00",
+      "amount": "95.00"
+    },
+    {
+      "description": "Copy paper A4, 80gsm (box of 5 reams)",
+      "quantity": "2",
+      "unit_price": "24.50",
+      "amount": "49.00"
+    },
+    {
+      "description": "Single-origin beans 1kg",
+      "quantity": "2",
+      "unit_price": "38.00",
+      "amount": "76.00"
+    },
+    {
+      "description": "Emergency call-out fee",
+      "quantity": "1",
+      "unit_price": "150.00",
+      "amount": "150.00"
+    },
+    {
+      "description": "Business cards, 500 pcs",
+      "quantity": "3",
+      "unit_price": "68.00",
+      "amount": "204.00"
+    }
+  ],
+  "notes": []
+}

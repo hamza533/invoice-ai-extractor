@@ -1,0 +1,44 @@
+{
+  "file": "synthetic-24-receipt.pdf",
+  "source": "synthetic (eval/generate.py)",
+  "license": "MIT, generated for this repo",
+  "kind": "receipt",
+  "scanned": false,
+  "fields": {
+    "vendor_name": "Sakura Design Agency",
+    "vendor_address": "2-11-3 Shibuya, Tokyo 150-0002",
+    "vendor_tax_id": "JP1234567890123",
+    "customer_name": null,
+    "invoice_number": "R-30112",
+    "invoice_date": "2024-03-31",
+    "due_date": null,
+    "purchase_order": null,
+    "currency": "GBP",
+    "subtotal": "434.99",
+    "tax_amount": "21.75",
+    "total_amount": "456.74",
+    "amount_due": null,
+    "payment_terms": null
+  },
+  "line_items": [
+    {
+      "description": "Lawn maintenance visit",
+      "quantity": "1",
+      "unit_price": "95.00",
+      "amount": "95.00"
+    },
+    {
+      "description": "Laptop docking station",
+      "quantity": "1",
+      "unit_price": "219.99",
+      "amount": "219.99"
+    },
+    {
+      "description": "On-site IT support (per hour)",
+      "quantity": "1",
+      "unit_price": "120.00",
+      "amount": "120.00"
+    }
+  ],
+  "notes": []
+}
