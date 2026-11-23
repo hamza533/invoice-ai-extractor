@@ -15,12 +15,15 @@
 
 **Verified in CI**
 - Playwright e2e (upload → review → approve → export), both image builds + Trivy scans.
-- Not yet run anywhere: `docker compose up --build` of the whole stack in one go.
+
+**Verified locally with `docker compose up --build`** (2026-11-23, mock extraction)
+- All four services become healthy. Through the UI proxy: sign in, samples → separate worker → "Needs review"; approve; CSV export (document becomes "exported"); page images served from the shared uploads volume.
+- Data and sessions survive `docker compose restart`; the worker stops cleanly on SIGTERM.
+- Without keys (default `EXTRACTION_MODE=azure`) an upload fails with "Azure Document Intelligence is not configured." in the UI.
 
 **Next**
-1. Run `docker compose up --build` once on a machine with a normal connection.
-2. Get keys (Azure DI F0, Gemini) → `uv run python -m eval.fetch_receipts` → `uv run python -m eval.run` → commit `eval/cache/`, `eval/results.*` and fill the README Results table + case-study line.
-3. Record demo GIF + 60–90 s video; deploy demo (Render + Vercel + Neon), then add the neon MCP server.
+1. Get keys (Azure DI F0, Gemini) → `uv run python -m eval.fetch_receipts` → `uv run python -m eval.run` → commit `eval/cache/`, `eval/results.*` and fill the README Results table + case-study line.
+2. Record demo GIF + 60–90 s video; deploy demo (Render + Vercel + Neon), then add the neon MCP server.
 
 ## Blockers / open questions
 - No Azure Document Intelligence or Gemini key in this environment, so the evaluation numbers are not produced yet.
@@ -31,6 +34,7 @@
 docker compose up -d --build --wait        # db, api, worker, ui
 docker compose exec api python -m app.cli create-admin
 # http://localhost:3000 → sign in → Upload → "Try with sample invoices"
+# Ports 3000/8000/55432 taken? UI_PORT=3020 API_PORT=8020 DB_PORT=55442 ALLOWED_ORIGINS=http://localhost:3020 docker compose up ...
 make check                                 # ruff + mypy + eslint/tsc + pytest (needs uv + node)
 make e2e                                   # Playwright: upload → review → approve → export
 ```
@@ -41,3 +45,4 @@ Expected: samples reach "Needs review" within seconds (mock mode) or ~5–15 s (
 - 2026-11-20 – Claude Code (desktop) – Replaced WeasyPrint with a built-in PDF writer; generated samples + eval set; full pytest green; UI installed, linted, built and committed; API image smoke-tested; manual browser e2e passed (fixed toast covering Approve). Playwright run still pending (network).
 - 2026-11-21 – Claude Code (desktop) – Private GitHub repo + PR #1; CI green (Pillow 13, Debian security updates, npm removed from UI runtime, CodeQL skipped on private repo). Manual test of reject, reprocess, duplicates, bulk approve, settings, users, reviewer permissions and phone layout found and fixed 5 bugs: bulk approve bypassed review, reject reason not shown, "All checks passed" on failed documents, stale flag counts after a threshold change, review screen overflowing on phones.
 - 2026-11-22 – Claude Code (desktop) – Merged PR #1 (`feat/mvp` → `main`) with all CI jobs green. Merged the safe Dependabot PRs: #3 (setup-uv 10.4, trivy-action 0.36), #14 (argon2-cffi 25.1), #11 (psycopg 3.3). Left open for a deliberate upgrade: #2 (Python 3.15 / uv 0.13 images, e2e fails), #8 (FastAPI 0.165, SQLAlchemy 2.1, Ruff 0.17; backend fails), #10 (uvicorn 0.34 → 0.54), and the major bumps #4–#7, #9, #12, #13, #15–#17.
+- 2026-11-23 – Claude Code (desktop) – First full `docker compose up --build` (on alternate ports): stack healthy; sign-in, samples, approve, CSV export, restart persistence and the no-key error all verified; no bugs found.
