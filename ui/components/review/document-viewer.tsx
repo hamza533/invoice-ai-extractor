@@ -9,7 +9,8 @@ import type { Field } from "@/lib/types";
 import { cn } from "@/lib/utils";
 
 const BASE_WIDTH = 680;
-const MIN_ZOOM = 60;
+// Low enough that "Fit width" can fit a page on a phone (~390 px wide needs ~50%).
+const MIN_ZOOM = 30;
 const MAX_ZOOM = 180;
 
 const BOX_STYLE: Record<FieldTone, string> = {
@@ -118,6 +119,8 @@ export function DocumentViewer({
           <button
             type="button"
             onClick={fitWidth}
+            title="Fit width"
+            aria-label="Fit width"
             className="inline-flex items-center gap-1 rounded-lg px-2.5 py-1 text-body-sm text-on-surface-variant transition-colors hover:bg-surface-container"
           >
             <Icon name="fit_screen" className="text-sm" />
