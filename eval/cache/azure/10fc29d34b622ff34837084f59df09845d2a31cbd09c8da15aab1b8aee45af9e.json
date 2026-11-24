@@ -1,0 +1,1825 @@
+{
+ "latency_s": 18.776,
+ "analyzeResult": {
+  "apiVersion": "2024-11-30",
+  "modelId": "prebuilt-invoice",
+  "stringIndexType": "textElements",
+  "content": "Orion IT Services GmbH\nFriedrichstraße 120, 10117 Berlin\nTax ID DE298765432\nReceipt: R-20623\nDate: 04.11.2024\n3 x Brand identity workshop :selected:\nCA$3,750.00\n(half day)\n1 x Copy paper A4, 80gsm (box :selected:\nCA$24.50\nof 5 reams)\nSubtotal\nCA$3,774.50\nTax\nCA$754.90\nTOTAL CAD\nCA$4,529.40\nThank you!",
+  "pages": [
+   {
+    "pageNumber": 1,
+    "angle": -0.03590000048279762,
+    "width": 3.1389,
+    "height": 7.8611,
+    "unit": "inch",
+    "words": [
+     {
+      "content": "Orion",
+      "polygon": [
+       0.7413,
+       0.329,
+       1.1189,
+       0.3284,
+       1.1189,
+       0.4332,
+       0.7412,
+       0.4321
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 0,
+       "length": 5
+      }
+     },
+     {
+      "content": "IT",
+      "polygon": [
+       1.2009,
+       0.3282,
+       1.341,
+       0.3278,
+       1.3408,
+       0.4326,
+       1.2007,
+       0.4333
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 6,
+       "length": 2
+      }
+     },
+     {
+      "content": "Services",
+      "polygon": [
+       1.423,
+       0.3286,
+       2.009,
+       0.327,
+       2.009,
+       0.4317,
+       1.4229,
+       0.4327
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 9,
+       "length": 8
+      }
+     },
+     {
+      "content": "GmbH",
+      "polygon": [
+       2.0928,
+       0.3273,
+       2.4012,
+       0.3268,
+       2.4012,
+       0.429,
+       2.0927,
+       0.4311
+      ],
+      "confidence": 0.991,
+      "span": {
+       "offset": 18,
+       "length": 4
+      }
+     },
+     {
+      "content": "Friedrichstraße",
+      "polygon": [
+       0.5387,
+       0.5187,
+       1.4696,
+       0.5175,
+       1.4695,
+       0.613,
+       0.5388,
+       0.6133
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 23,
+       "length": 15
+      }
+     },
+     {
+      "content": "120,",
+      "polygon": [
+       1.546,
+       0.5181,
+       1.7627,
+       0.5177,
+       1.7627,
+       0.6135,
+       1.5459,
+       0.6135
+      ],
+      "confidence": 0.989,
+      "span": {
+       "offset": 39,
+       "length": 4
+      }
+     },
+     {
+      "content": "10117",
+      "polygon": [
+       1.8563,
+       0.5177,
+       2.151,
+       0.5192,
+       2.151,
+       0.6125,
+       1.8563,
+       0.6135
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 44,
+       "length": 5
+      }
+     },
+     {
+      "content": "Berlin",
+      "polygon": [
+       2.2243,
+       0.5192,
+       2.601,
+       0.5178,
+       2.601,
+       0.6119,
+       2.2243,
+       0.6124
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 50,
+       "length": 6
+      }
+     },
+     {
+      "content": "Tax",
+      "polygon": [
+       1.0057,
+       0.6762,
+       1.1913,
+       0.6756,
+       1.1911,
+       0.7632,
+       1.0055,
+       0.7629
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 57,
+       "length": 3
+      }
+     },
+     {
+      "content": "ID",
+      "polygon": [
+       1.2659,
+       0.6751,
+       1.3799,
+       0.6745,
+       1.3797,
+       0.763,
+       1.2657,
+       0.763
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 61,
+       "length": 2
+      }
+     },
+     {
+      "content": "DE298765432",
+      "polygon": [
+       1.4501,
+       0.674,
+       2.1284,
+       0.6716,
+       2.1282,
+       0.7619,
+       1.4499,
+       0.7626
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 64,
+       "length": 11
+      }
+     },
+     {
+      "content": "Receipt:",
+      "polygon": [
+       0.1879,
+       0.9813,
+       0.6697,
+       0.9803,
+       0.6696,
+       1.0782,
+       0.1878,
+       1.0786
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 76,
+       "length": 8
+      }
+     },
+     {
+      "content": "R-20623",
+      "polygon": [
+       0.7546,
+       0.9806,
+       1.191,
+       0.9761,
+       1.191,
+       1.0752,
+       0.7544,
+       1.0775
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 85,
+       "length": 7
+      }
+     },
+     {
+      "content": "Date:",
+      "polygon": [
+       0.1929,
+       1.1331,
+       0.4828,
+       1.1308,
+       0.4828,
+       1.2206,
+       0.1929,
+       1.2206
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 93,
+       "length": 5
+      }
+     },
+     {
+      "content": "04.11.2024",
+      "polygon": [
+       0.5739,
+       1.1309,
+       1.191,
+       1.1266,
+       1.191,
+       1.2199,
+       0.574,
+       1.2204
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 99,
+       "length": 10
+      }
+     },
+     {
+      "content": "3",
+      "polygon": [
+       0.1938,
+       1.4344,
+       0.2466,
+       1.4347,
+       0.2462,
+       1.5309,
+       0.1934,
+       1.5312
+      ],
+      "confidence": 0.988,
+      "span": {
+       "offset": 110,
+       "length": 1
+      }
+     },
+     {
+      "content": "x",
+      "polygon": [
+       0.3275,
+       1.4351,
+       0.3688,
+       1.435,
+       0.3683,
+       1.5306,
+       0.3271,
+       1.5306
+      ],
+      "confidence": 0.699,
+      "span": {
+       "offset": 112,
+       "length": 1
+      }
+     },
+     {
+      "content": "Brand",
+      "polygon": [
+       0.4431,
+       1.4348,
+       0.7535,
+       1.4342,
+       0.7533,
+       1.5342,
+       0.4427,
+       1.5306
+      ],
+      "confidence": 0.997,
+      "span": {
+       "offset": 114,
+       "length": 5
+      }
+     },
+     {
+      "content": "identity",
+      "polygon": [
+       0.8212,
+       1.4341,
+       1.3132,
+       1.4362,
+       1.3129,
+       1.5393,
+       0.8209,
+       1.5351
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 120,
+       "length": 8
+      }
+     },
+     {
+      "content": "workshop",
+      "polygon": [
+       1.3759,
+       1.4359,
+       1.8749,
+       1.4368,
+       1.8749,
+       1.5413,
+       1.3756,
+       1.5394
+      ],
+      "confidence": 0.997,
+      "span": {
+       "offset": 129,
+       "length": 8
+      }
+     },
+     {
+      "content": "CA$3,750.00",
+      "polygon": [
+       2.2578,
+       1.4322,
+       2.9429,
+       1.4326,
+       2.9429,
+       1.5317,
+       2.2578,
+       1.5331
+      ],
+      "confidence": 0.977,
+      "span": {
+       "offset": 149,
+       "length": 11
+      }
+     },
+     {
+      "content": "(half",
+      "polygon": [
+       0.3393,
+       1.584,
+       0.6264,
+       1.586,
+       0.6258,
+       1.6879,
+       0.3391,
+       1.6858
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 161,
+       "length": 5
+      }
+     },
+     {
+      "content": "day)",
+      "polygon": [
+       0.6948,
+       1.5868,
+       0.9221,
+       1.5861,
+       0.9221,
+       1.6889,
+       0.694,
+       1.6882
+      ],
+      "confidence": 0.99,
+      "span": {
+       "offset": 167,
+       "length": 4
+      }
+     },
+     {
+      "content": "1",
+      "polygon": [
+       0.1961,
+       1.7418,
+       0.2455,
+       1.7416,
+       0.2451,
+       1.8413,
+       0.1958,
+       1.8407
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 172,
+       "length": 1
+      }
+     },
+     {
+      "content": "x",
+      "polygon": [
+       0.3288,
+       1.7413,
+       0.368,
+       1.7416,
+       0.3675,
+       1.8427,
+       0.3284,
+       1.8423
+      ],
+      "confidence": 0.804,
+      "span": {
+       "offset": 174,
+       "length": 1
+      }
+     },
+     {
+      "content": "Copy",
+      "polygon": [
+       0.4445,
+       1.7422,
+       0.6895,
+       1.7418,
+       0.6894,
+       1.8462,
+       0.444,
+       1.8435
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 176,
+       "length": 4
+      }
+     },
+     {
+      "content": "paper",
+      "polygon": [
+       0.7525,
+       1.7415,
+       1.0604,
+       1.7404,
+       1.0604,
+       1.8459,
+       0.7524,
+       1.8463
+      ],
+      "confidence": 0.997,
+      "span": {
+       "offset": 181,
+       "length": 5
+      }
+     },
+     {
+      "content": "A4,",
+      "polygon": [
+       1.1234,
+       1.7405,
+       1.2901,
+       1.7396,
+       1.2899,
+       1.845,
+       1.1233,
+       1.8456
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 187,
+       "length": 3
+      }
+     },
+     {
+      "content": "80gsm",
+      "polygon": [
+       1.3854,
+       1.7392,
+       1.6883,
+       1.7383,
+       1.688,
+       1.8432,
+       1.3852,
+       1.8451
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 191,
+       "length": 5
+      }
+     },
+     {
+      "content": "(box",
+      "polygon": [
+       1.7767,
+       1.7392,
+       2.0055,
+       1.741,
+       2.0055,
+       1.8428,
+       1.7764,
+       1.8424
+      ],
+      "confidence": 0.989,
+      "span": {
+       "offset": 197,
+       "length": 4
+      }
+     },
+     {
+      "content": "CA$24.50",
+      "polygon": [
+       2.4455,
+       1.7389,
+       2.9429,
+       1.7372,
+       2.9429,
+       1.8314,
+       2.4456,
+       1.8335
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 213,
+       "length": 8
+      }
+     },
+     {
+      "content": "of",
+      "polygon": [
+       0.3156,
+       1.8973,
+       0.4381,
+       1.8973,
+       0.4377,
+       1.9858,
+       0.3155,
+       1.9858
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 222,
+       "length": 2
+      }
+     },
+     {
+      "content": "5",
+      "polygon": [
+       0.511,
+       1.8986,
+       0.5577,
+       1.8976,
+       0.5572,
+       1.9856,
+       0.5106,
+       1.9856
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 225,
+       "length": 1
+      }
+     },
+     {
+      "content": "reams)",
+      "polygon": [
+       0.6335,
+       1.8994,
+       0.9835,
+       1.8992,
+       0.9835,
+       1.9883,
+       0.633,
+       1.9874
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 227,
+       "length": 6
+      }
+     },
+     {
+      "content": "Subtotal",
+      "polygon": [
+       0.1921,
+       2.1964,
+       0.6877,
+       2.1951,
+       0.6877,
+       2.2874,
+       0.1919,
+       2.2877
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 234,
+       "length": 8
+      }
+     },
+     {
+      "content": "CA$3,774.50",
+      "polygon": [
+       2.2576,
+       2.1945,
+       2.9429,
+       2.1927,
+       2.9429,
+       2.2896,
+       2.2576,
+       2.2924
+      ],
+      "confidence": 0.963,
+      "span": {
+       "offset": 243,
+       "length": 11
+      }
+     },
+     {
+      "content": "Tax",
+      "polygon": [
+       0.1928,
+       2.3579,
+       0.3865,
+       2.3601,
+       0.3859,
+       2.4396,
+       0.1924,
+       2.4394
+      ],
+      "confidence": 0.998,
+      "span": {
+       "offset": 255,
+       "length": 3
+      }
+     },
+     {
+      "content": "CA$754.90",
+      "polygon": [
+       2.3811,
+       2.3511,
+       2.9429,
+       2.349,
+       2.9429,
+       2.4419,
+       2.3813,
+       2.4435
+      ],
+      "confidence": 0.987,
+      "span": {
+       "offset": 259,
+       "length": 9
+      }
+     },
+     {
+      "content": "TOTAL",
+      "polygon": [
+       0.1904,
+       2.5051,
+       0.5035,
+       2.5062,
+       0.5032,
+       2.5933,
+       0.1905,
+       2.5934
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 269,
+       "length": 5
+      }
+     },
+     {
+      "content": "CAD",
+      "polygon": [
+       0.5667,
+       2.506,
+       0.7569,
+       2.5042,
+       0.7569,
+       2.5933,
+       0.5664,
+       2.5931
+      ],
+      "confidence": 0.999,
+      "span": {
+       "offset": 275,
+       "length": 3
+      }
+     },
+     {
+      "content": "CA$4,529.40",
+      "polygon": [
+       2.2566,
+       2.5014,
+       2.9468,
+       2.5012,
+       2.9468,
+       2.598,
+       2.2565,
+       2.6
+      ],
+      "confidence": 0.986,
+      "span": {
+       "offset": 279,
+       "length": 11
+      }
+     },
+     {
+      "content": "Thank",
+      "polygon": [
+       1.2546,
+       2.8641,
+       1.5675,
+       2.8663,
+       1.5673,
+       2.9656,
+       1.2548,
+       2.9659
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 291,
+       "length": 5
+      }
+     },
+     {
+      "content": "you!",
+      "polygon": [
+       1.6346,
+       2.8681,
+       1.8672,
+       2.8658,
+       1.8672,
+       2.9659,
+       1.6344,
+       2.9656
+      ],
+      "confidence": 0.982,
+      "span": {
+       "offset": 297,
+       "length": 4
+      }
+     }
+    ],
+    "selectionMarks": [
+     {
+      "state": "selected",
+      "polygon": [
+       0.3273,
+       1.4595,
+       0.3668,
+       1.4606,
+       0.3674,
+       1.5005,
+       0.3278,
+       1.4999
+      ],
+      "confidence": 0.492,
+      "span": {
+       "offset": 138,
+       "length": 10
+      }
+     },
+     {
+      "state": "selected",
+      "polygon": [
+       0.3275,
+       1.7634,
+       0.3688,
+       1.7641,
+       0.3696,
+       1.8052,
+       0.3277,
+       1.8049
+      ],
+      "confidence": 0.492,
+      "span": {
+       "offset": 202,
+       "length": 10
+      }
+     }
+    ],
+    "lines": [
+     {
+      "content": "Orion IT Services GmbH",
+      "polygon": [
+       0.7411,
+       0.3283,
+       2.3982,
+       0.3264,
+       2.3984,
+       0.4302,
+       0.7412,
+       0.4321
+      ],
+      "spans": [
+       {
+        "offset": 0,
+        "length": 22
+       }
+      ]
+     },
+     {
+      "content": "Friedrichstraße 120, 10117 Berlin",
+      "polygon": [
+       0.5387,
+       0.5171,
+       2.5985,
+       0.5169,
+       2.5985,
+       0.612,
+       0.5387,
+       0.6121
+      ],
+      "spans": [
+       {
+        "offset": 23,
+        "length": 33
+       }
+      ]
+     },
+     {
+      "content": "Tax ID DE298765432",
+      "polygon": [
+       1.0055,
+       0.6719,
+       2.1268,
+       0.6712,
+       2.1268,
+       0.7614,
+       1.0056,
+       0.7621
+      ],
+      "spans": [
+       {
+        "offset": 57,
+        "length": 18
+       }
+      ]
+     },
+     {
+      "content": "Receipt: R-20623",
+      "polygon": [
+       0.1873,
+       0.9813,
+       1.1884,
+       0.9762,
+       1.1889,
+       1.0749,
+       0.1878,
+       1.0786
+      ],
+      "spans": [
+       {
+        "offset": 76,
+        "length": 16
+       }
+      ]
+     },
+     {
+      "content": "Date: 04.11.2024",
+      "polygon": [
+       0.1923,
+       1.1316,
+       1.1887,
+       1.1259,
+       1.1893,
+       1.2187,
+       0.1929,
+       1.2206
+      ],
+      "spans": [
+       {
+        "offset": 93,
+        "length": 16
+       }
+      ]
+     },
+     {
+      "content": "3 x Brand identity workshop",
+      "polygon": [
+       0.1938,
+       1.4317,
+       1.8734,
+       1.4367,
+       1.873,
+       1.5395,
+       0.1934,
+       1.5336
+      ],
+      "spans": [
+       {
+        "offset": 110,
+        "length": 27
+       }
+      ]
+     },
+     {
+      "content": "CA$3,750.00",
+      "polygon": [
+       2.2578,
+       1.4322,
+       2.9412,
+       1.4326,
+       2.9411,
+       1.5322,
+       2.2577,
+       1.5318
+      ],
+      "spans": [
+       {
+        "offset": 149,
+        "length": 11
+       }
+      ]
+     },
+     {
+      "content": "(half day)",
+      "polygon": [
+       0.3393,
+       1.584,
+       0.9185,
+       1.5862,
+       0.9181,
+       1.6888,
+       0.3389,
+       1.6867
+      ],
+      "spans": [
+       {
+        "offset": 161,
+        "length": 10
+       }
+      ]
+     },
+     {
+      "content": "1 x Copy paper A4, 80gsm (box",
+      "polygon": [
+       0.1955,
+       1.7417,
+       2.0039,
+       1.7366,
+       2.0042,
+       1.842,
+       0.1958,
+       1.8463
+      ],
+      "spans": [
+       {
+        "offset": 172,
+        "length": 29
+       }
+      ]
+     },
+     {
+      "content": "CA$24.50",
+      "polygon": [
+       2.4453,
+       1.7389,
+       2.9422,
+       1.7373,
+       2.9425,
+       1.8307,
+       2.4456,
+       1.8324
+      ],
+      "spans": [
+       {
+        "offset": 213,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "content": "of 5 reams)",
+      "polygon": [
+       0.3156,
+       1.8966,
+       0.9812,
+       1.8981,
+       0.981,
+       1.9883,
+       0.3154,
+       1.9869
+      ],
+      "spans": [
+       {
+        "offset": 222,
+        "length": 11
+       }
+      ]
+     },
+     {
+      "content": "Subtotal",
+      "polygon": [
+       0.1917,
+       2.1964,
+       0.6873,
+       2.1951,
+       0.6875,
+       2.2863,
+       0.1919,
+       2.2875
+      ],
+      "spans": [
+       {
+        "offset": 234,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "content": "CA$3,774.50",
+      "polygon": [
+       2.2574,
+       2.1945,
+       2.9403,
+       2.1927,
+       2.9406,
+       2.29,
+       2.2576,
+       2.2919
+      ],
+      "spans": [
+       {
+        "offset": 243,
+        "length": 11
+       }
+      ]
+     },
+     {
+      "content": "Tax",
+      "polygon": [
+       0.1928,
+       2.3579,
+       0.3851,
+       2.3593,
+       0.3845,
+       2.4395,
+       0.1922,
+       2.4382
+      ],
+      "spans": [
+       {
+        "offset": 255,
+        "length": 3
+       }
+      ]
+     },
+     {
+      "content": "CA$754.90",
+      "polygon": [
+       2.3809,
+       2.351,
+       2.9421,
+       2.3488,
+       2.9425,
+       2.4404,
+       2.3813,
+       2.4426
+      ],
+      "spans": [
+       {
+        "offset": 259,
+        "length": 9
+       }
+      ]
+     },
+     {
+      "content": "TOTAL CAD",
+      "polygon": [
+       0.1904,
+       2.5051,
+       0.7559,
+       2.5042,
+       0.756,
+       2.5919,
+       0.1905,
+       2.5927
+      ],
+      "spans": [
+       {
+        "offset": 269,
+        "length": 9
+       }
+      ]
+     },
+     {
+      "content": "CA$4,529.40",
+      "polygon": [
+       2.2565,
+       2.5014,
+       2.9438,
+       2.5011,
+       2.9438,
+       2.5983,
+       2.2565,
+       2.5987
+      ],
+      "spans": [
+       {
+        "offset": 279,
+        "length": 11
+       }
+      ]
+     },
+     {
+      "content": "Thank you!",
+      "polygon": [
+       1.2546,
+       2.8635,
+       1.8669,
+       2.8642,
+       1.8668,
+       2.9651,
+       1.2545,
+       2.9643
+      ],
+      "spans": [
+       {
+        "offset": 291,
+        "length": 10
+       }
+      ]
+     }
+    ],
+    "spans": [
+     {
+      "offset": 0,
+      "length": 301
+     }
+    ]
+   }
+  ],
+  "tables": [
+   {
+    "rowCount": 3,
+    "columnCount": 2,
+    "cells": [
+     {
+      "rowIndex": 0,
+      "columnIndex": 0,
+      "content": "Subtotal",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         0.1537,
+         2.1534,
+         1.5022,
+         2.1534,
+         1.5022,
+         2.3146,
+         0.1498,
+         2.3184
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 234,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "rowIndex": 0,
+      "columnIndex": 1,
+      "content": "CA$3,774.50",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         1.5022,
+         2.1534,
+         2.9737,
+         2.1534,
+         2.9775,
+         2.3146,
+         1.5022,
+         2.3146
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 243,
+        "length": 11
+       }
+      ]
+     },
+     {
+      "rowIndex": 1,
+      "columnIndex": 0,
+      "content": "Tax",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         0.1498,
+         2.3184,
+         1.5022,
+         2.3146,
+         1.5022,
+         2.4681,
+         0.146,
+         2.4681
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 255,
+        "length": 3
+       }
+      ]
+     },
+     {
+      "rowIndex": 1,
+      "columnIndex": 1,
+      "content": "CA$754.90",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         1.5022,
+         2.3146,
+         2.9775,
+         2.3146,
+         2.9775,
+         2.472,
+         1.5022,
+         2.4681
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 259,
+        "length": 9
+       }
+      ]
+     },
+     {
+      "rowIndex": 2,
+      "columnIndex": 0,
+      "content": "TOTAL CAD",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         0.146,
+         2.4681,
+         1.5022,
+         2.4681,
+         1.5022,
+         2.6255,
+         0.1422,
+         2.6216
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 269,
+        "length": 9
+       }
+      ]
+     },
+     {
+      "rowIndex": 2,
+      "columnIndex": 1,
+      "content": "CA$4,529.40",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         1.5022,
+         2.4681,
+         2.9775,
+         2.472,
+         2.9814,
+         2.6255,
+         1.5022,
+         2.6255
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 279,
+        "length": 11
+       }
+      ]
+     }
+    ],
+    "boundingRegions": [
+     {
+      "pageNumber": 1,
+      "polygon": [
+       0.1757,
+       2.167,
+       2.9604,
+       2.1667,
+       2.9603,
+       2.6061,
+       0.1753,
+       2.6064
+      ]
+     }
+    ],
+    "spans": [
+     {
+      "offset": 234,
+      "length": 56
+     }
+    ]
+   }
+  ],
+  "styles": [],
+  "documents": [
+   {
+    "docType": "invoice",
+    "boundingRegions": [
+     {
+      "pageNumber": 1,
+      "polygon": [
+       0,
+       0,
+       3.1389,
+       0,
+       3.1389,
+       7.8611,
+       0,
+       7.8611
+      ]
+     }
+    ],
+    "fields": {
+     "InvoiceDate": {
+      "type": "date",
+      "valueDate": "2024-11-04",
+      "content": "04.11.2024",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         0.5739,
+         1.1309,
+         1.191,
+         1.1266,
+         1.191,
+         1.2199,
+         0.574,
+         1.2204
+        ]
+       }
+      ],
+      "confidence": 0.978,
+      "spans": [
+       {
+        "offset": 99,
+        "length": 10
+       }
+      ]
+     },
+     "InvoiceId": {
+      "type": "string",
+      "valueString": "R-20623",
+      "content": "R-20623",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         0.7546,
+         0.9806,
+         1.191,
+         0.9761,
+         1.191,
+         1.0752,
+         0.7544,
+         1.0775
+        ]
+       }
+      ],
+      "confidence": 0.976,
+      "spans": [
+       {
+        "offset": 85,
+        "length": 7
+       }
+      ]
+     },
+     "InvoiceTotal": {
+      "type": "currency",
+      "valueCurrency": {
+       "currencySymbol": "CA$",
+       "amount": 4529.4,
+       "currencyCode": "CAD"
+      },
+      "content": "CA$4,529.40",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         2.2566,
+         2.5014,
+         2.9468,
+         2.5012,
+         2.9468,
+         2.598,
+         2.2565,
+         2.6
+        ]
+       }
+      ],
+      "confidence": 0.976,
+      "spans": [
+       {
+        "offset": 279,
+        "length": 11
+       }
+      ]
+     },
+     "Items": {
+      "type": "array",
+      "valueArray": [
+       {
+        "type": "object",
+        "valueObject": {
+         "Amount": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "CA$",
+           "amount": 3750.0,
+           "currencyCode": "CAD"
+          },
+          "content": "CA$3,750.00",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             2.2578,
+             1.4322,
+             2.9429,
+             1.4326,
+             2.9429,
+             1.5317,
+             2.2578,
+             1.5331
+            ]
+           }
+          ],
+          "confidence": 0.967,
+          "spans": [
+           {
+            "offset": 149,
+            "length": 11
+           }
+          ]
+         },
+         "Description": {
+          "type": "string",
+          "valueString": "3 x Brand identity workshop\n(half day)",
+          "content": "3 x Brand identity workshop\n(half day)",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             0.1937,
+             1.4321,
+             1.8752,
+             1.4368,
+             1.8745,
+             1.6916,
+             0.193,
+             1.6869
+            ]
+           }
+          ],
+          "confidence": 0.715,
+          "spans": [
+           {
+            "offset": 110,
+            "length": 27
+           },
+           {
+            "offset": 161,
+            "length": 10
+           }
+          ]
+         }
+        },
+        "content": "3 x Brand identity workshop\nCA$3,750.00\n(half day)",
+        "boundingRegions": [
+         {
+          "pageNumber": 1,
+          "polygon": [
+           0.1937,
+           1.4249,
+           2.9432,
+           1.4326,
+           2.9424,
+           1.6946,
+           0.193,
+           1.6869
+          ]
+         }
+        ],
+        "confidence": 0.944,
+        "spans": [
+         {
+          "offset": 110,
+          "length": 27
+         },
+         {
+          "offset": 149,
+          "length": 22
+         }
+        ]
+       },
+       {
+        "type": "object",
+        "valueObject": {
+         "Amount": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "CA$",
+           "amount": 24.5,
+           "currencyCode": "CAD"
+          },
+          "content": "CA$24.50",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             2.4455,
+             1.7389,
+             2.9429,
+             1.7372,
+             2.9429,
+             1.8314,
+             2.4456,
+             1.8335
+            ]
+           }
+          ],
+          "confidence": 0.966,
+          "spans": [
+           {
+            "offset": 213,
+            "length": 8
+           }
+          ]
+         },
+         "Description": {
+          "type": "string",
+          "valueString": "1 x Copy paper A4, 80gsm (box\nof 5 reams)",
+          "content": "1 x Copy paper A4, 80gsm (box\nof 5 reams)",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             0.1959,
+             1.7368,
+             2.0056,
+             1.7386,
+             2.0054,
+             1.9893,
+             0.1957,
+             1.9875
+            ]
+           }
+          ],
+          "confidence": 0.724,
+          "spans": [
+           {
+            "offset": 172,
+            "length": 29
+           },
+           {
+            "offset": 222,
+            "length": 11
+           }
+          ]
+         }
+        },
+        "content": "1 x Copy paper A4, 80gsm (box\nCA$24.50\nof 5 reams)",
+        "boundingRegions": [
+         {
+          "pageNumber": 1,
+          "polygon": [
+           0.1958,
+           1.7372,
+           2.9429,
+           1.7372,
+           2.9429,
+           1.9883,
+           0.1958,
+           1.9883
+          ]
+         }
+        ],
+        "confidence": 0.942,
+        "spans": [
+         {
+          "offset": 172,
+          "length": 29
+         },
+         {
+          "offset": 213,
+          "length": 20
+         }
+        ]
+       }
+      ]
+     },
+     "SubTotal": {
+      "type": "currency",
+      "valueCurrency": {
+       "currencySymbol": "CA$",
+       "amount": 3774.5,
+       "currencyCode": "CAD"
+      },
+      "content": "CA$3,774.50",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         2.2576,
+         2.1945,
+         2.9429,
+         2.1927,
+         2.9429,
+         2.2896,
+         2.2576,
+         2.2924
+        ]
+       }
+      ],
+      "confidence": 0.98,
+      "spans": [
+       {
+        "offset": 243,
+        "length": 11
+       }
+      ]
+     },
+     "TotalTax": {
+      "type": "currency",
+      "valueCurrency": {
+       "currencySymbol": "CA$",
+       "amount": 754.9,
+       "currencyCode": "CAD"
+      },
+      "content": "CA$754.90",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         2.3811,
+         2.3511,
+         2.9429,
+         2.349,
+         2.9429,
+         2.4419,
+         2.3813,
+         2.4435
+        ]
+       }
+      ],
+      "confidence": 0.977,
+      "spans": [
+       {
+        "offset": 259,
+        "length": 9
+       }
+      ]
+     },
+     "VendorAddress": {
+      "type": "address",
+      "content": "Friedrichstraße 120, 10117 Berlin",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         0.5387,
+         0.5183,
+         2.601,
+         0.5166,
+         2.6011,
+         0.6129,
+         0.5388,
+         0.6146
+        ]
+       }
+      ],
+      "confidence": 0.925,
+      "spans": [
+       {
+        "offset": 23,
+        "length": 33
+       }
+      ],
+      "valueAddress": {
+       "houseNumber": "120",
+       "road": "Friedrichstraße",
+       "postalCode": "10117",
+       "city": "Berlin",
+       "streetAddress": "120 Friedrichstraße"
+      }
+     },
+     "VendorAddressRecipient": {
+      "type": "string",
+      "valueString": "Orion IT Services GmbH",
+      "content": "Orion IT Services GmbH",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         0.741,
+         0.329,
+         2.4012,
+         0.3253,
+         2.4014,
+         0.4308,
+         0.7412,
+         0.4345
+        ]
+       }
+      ],
+      "confidence": 0.915,
+      "spans": [
+       {
+        "offset": 0,
+        "length": 22
+       }
+      ]
+     },
+     "VendorName": {
+      "type": "string",
+      "valueString": "Orion IT Services GmbH",
+      "content": "Orion IT Services GmbH",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         0.741,
+         0.329,
+         2.4012,
+         0.3253,
+         2.4014,
+         0.4308,
+         0.7412,
+         0.4345
+        ]
+       }
+      ],
+      "confidence": 0.915,
+      "spans": [
+       {
+        "offset": 0,
+        "length": 22
+       }
+      ]
+     }
+    },
+    "confidence": 1,
+    "spans": [
+     {
+      "offset": 0,
+      "length": 301
+     }
+    ]
+   }
+  ],
+  "contentFormat": "text"
+ }
+}

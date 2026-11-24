@@ -1,0 +1,1663 @@
+{
+ "latency_s": 9.157,
+ "analyzeResult": {
+  "apiVersion": "2024-11-30",
+  "modelId": "prebuilt-invoice",
+  "stringIndexType": "textElements",
+  "content": "Orion IT Services GmbH\nFriedrichstraße 120, 10117 Berlin\nTax ID DE298765432\nReceipt: R-3923\nDate: 28 Jun 2024\n3 x Copy paper A4, 80gsm (box :selected:\n$73.50\nof 5 reams)\n2 x Fuel surcharge & handling :selected:\n$800.00\nSubtotal\n$873.50\nTOTAL USD\n$873.50\nThank you!",
+  "pages": [
+   {
+    "pageNumber": 1,
+    "angle": 0.043064989149570465,
+    "width": 3.1389,
+    "height": 7.8611,
+    "unit": "inch",
+    "words": [
+     {
+      "content": "Orion",
+      "polygon": [
+       0.7411,
+       0.329,
+       1.1184,
+       0.3288,
+       1.1185,
+       0.4336,
+       0.7411,
+       0.4325
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 0,
+       "length": 5
+      }
+     },
+     {
+      "content": "IT",
+      "polygon": [
+       1.2004,
+       0.3286,
+       1.3404,
+       0.3282,
+       1.3403,
+       0.4328,
+       1.2003,
+       0.4337
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 6,
+       "length": 2
+      }
+     },
+     {
+      "content": "Services",
+      "polygon": [
+       1.424,
+       0.329,
+       2.0097,
+       0.3272,
+       2.0097,
+       0.4317,
+       1.424,
+       0.4329
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 9,
+       "length": 8
+      }
+     },
+     {
+      "content": "GmbH",
+      "polygon": [
+       2.0933,
+       0.3276,
+       2.4007,
+       0.3272,
+       2.4008,
+       0.4291,
+       2.0934,
+       0.4312
+      ],
+      "confidence": 0.991,
+      "span": {
+       "offset": 18,
+       "length": 4
+      }
+     },
+     {
+      "content": "Friedrichstraße",
+      "polygon": [
+       0.5386,
+       0.5186,
+       1.4698,
+       0.5176,
+       1.4697,
+       0.6132,
+       0.5387,
+       0.6134
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 23,
+       "length": 15
+      }
+     },
+     {
+      "content": "120,",
+      "polygon": [
+       1.546,
+       0.5182,
+       1.7625,
+       0.5179,
+       1.7625,
+       0.6136,
+       1.546,
+       0.6136
+      ],
+      "confidence": 0.988,
+      "span": {
+       "offset": 39,
+       "length": 4
+      }
+     },
+     {
+      "content": "10117",
+      "polygon": [
+       1.8575,
+       0.518,
+       2.1518,
+       0.5195,
+       2.1518,
+       0.6127,
+       1.8575,
+       0.6136
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 44,
+       "length": 5
+      }
+     },
+     {
+      "content": "Berlin",
+      "polygon": [
+       2.2234,
+       0.5195,
+       2.6002,
+       0.5178,
+       2.6002,
+       0.6119,
+       2.2235,
+       0.6124
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 50,
+       "length": 6
+      }
+     },
+     {
+      "content": "Tax",
+      "polygon": [
+       1.0059,
+       0.6764,
+       1.1909,
+       0.6759,
+       1.1908,
+       0.7632,
+       1.0059,
+       0.7624
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 57,
+       "length": 3
+      }
+     },
+     {
+      "content": "ID",
+      "polygon": [
+       1.2652,
+       0.6755,
+       1.3788,
+       0.6749,
+       1.3787,
+       0.7631,
+       1.265,
+       0.7631
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 61,
+       "length": 2
+      }
+     },
+     {
+      "content": "DE298765432",
+      "polygon": [
+       1.4487,
+       0.6745,
+       2.1285,
+       0.6717,
+       2.1285,
+       0.7616,
+       1.4486,
+       0.7628
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 64,
+       "length": 11
+      }
+     },
+     {
+      "content": "Receipt:",
+      "polygon": [
+       0.1875,
+       0.9812,
+       0.6684,
+       0.9797,
+       0.6683,
+       1.0786,
+       0.1874,
+       1.0786
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 76,
+       "length": 8
+      }
+     },
+     {
+      "content": "R-3923",
+      "polygon": [
+       0.7553,
+       0.9798,
+       1.1295,
+       0.976,
+       1.1295,
+       1.0745,
+       0.7552,
+       1.0776
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 85,
+       "length": 6
+      }
+     },
+     {
+      "content": "Date:",
+      "polygon": [
+       0.1927,
+       1.1334,
+       0.4825,
+       1.1315,
+       0.4825,
+       1.2219,
+       0.1926,
+       1.2223
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 92,
+       "length": 5
+      }
+     },
+     {
+      "content": "28",
+      "polygon": [
+       0.5711,
+       1.1318,
+       0.6807,
+       1.131,
+       0.6808,
+       1.2221,
+       0.571,
+       1.222
+      ],
+      "confidence": 0.998,
+      "span": {
+       "offset": 98,
+       "length": 2
+      }
+     },
+     {
+      "content": "Jun",
+      "polygon": [
+       0.7588,
+       1.1304,
+       0.9359,
+       1.1294,
+       0.9361,
+       1.2216,
+       0.7588,
+       1.2222
+      ],
+      "confidence": 0.997,
+      "span": {
+       "offset": 101,
+       "length": 3
+      }
+     },
+     {
+      "content": "2024",
+      "polygon": [
+       1.008,
+       1.1284,
+       1.2525,
+       1.1272,
+       1.2525,
+       1.2213,
+       1.0081,
+       1.2226
+      ],
+      "confidence": 0.991,
+      "span": {
+       "offset": 105,
+       "length": 4
+      }
+     },
+     {
+      "content": "3",
+      "polygon": [
+       0.196,
+       1.4366,
+       0.2477,
+       1.4366,
+       0.247,
+       1.5349,
+       0.1953,
+       1.5338
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 110,
+       "length": 1
+      }
+     },
+     {
+      "content": "x",
+      "polygon": [
+       0.3278,
+       1.4366,
+       0.3695,
+       1.4372,
+       0.3687,
+       1.5374,
+       0.3271,
+       1.5366
+      ],
+      "confidence": 0.607,
+      "span": {
+       "offset": 112,
+       "length": 1
+      }
+     },
+     {
+      "content": "Copy",
+      "polygon": [
+       0.4446,
+       1.4382,
+       0.6897,
+       1.4384,
+       0.6892,
+       1.5409,
+       0.4436,
+       1.539
+      ],
+      "confidence": 0.989,
+      "span": {
+       "offset": 114,
+       "length": 4
+      }
+     },
+     {
+      "content": "paper",
+      "polygon": [
+       0.7531,
+       1.4386,
+       1.06,
+       1.4389,
+       1.0598,
+       1.5415,
+       0.7528,
+       1.5412
+      ],
+      "confidence": 0.997,
+      "span": {
+       "offset": 119,
+       "length": 5
+      }
+     },
+     {
+      "content": "A4,",
+      "polygon": [
+       1.1234,
+       1.4391,
+       1.2902,
+       1.4382,
+       1.2899,
+       1.5409,
+       1.1232,
+       1.5415
+      ],
+      "confidence": 0.985,
+      "span": {
+       "offset": 125,
+       "length": 3
+      }
+     },
+     {
+      "content": "80gsm",
+      "polygon": [
+       1.3853,
+       1.4375,
+       1.6872,
+       1.437,
+       1.687,
+       1.5399,
+       1.3849,
+       1.5413
+      ],
+      "confidence": 0.998,
+      "span": {
+       "offset": 129,
+       "length": 5
+      }
+     },
+     {
+      "content": "(box",
+      "polygon": [
+       1.7772,
+       1.4377,
+       2.0055,
+       1.4394,
+       2.0055,
+       1.5387,
+       1.777,
+       1.5391
+      ],
+      "confidence": 0.989,
+      "span": {
+       "offset": 135,
+       "length": 4
+      }
+     },
+     {
+      "content": "$73.50",
+      "polygon": [
+       2.5719,
+       1.433,
+       2.9429,
+       1.4332,
+       2.9429,
+       1.5291,
+       2.5719,
+       1.5315
+      ],
+      "confidence": 0.99,
+      "span": {
+       "offset": 151,
+       "length": 6
+      }
+     },
+     {
+      "content": "of",
+      "polygon": [
+       0.3154,
+       1.5903,
+       0.4388,
+       1.5909,
+       0.4384,
+       1.6787,
+       0.3152,
+       1.6787
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 158,
+       "length": 2
+      }
+     },
+     {
+      "content": "5",
+      "polygon": [
+       0.5114,
+       1.5919,
+       0.5579,
+       1.591,
+       0.5574,
+       1.679,
+       0.511,
+       1.6789
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 161,
+       "length": 1
+      }
+     },
+     {
+      "content": "reams)",
+      "polygon": [
+       0.6333,
+       1.5921,
+       0.9833,
+       1.5918,
+       0.983,
+       1.6812,
+       0.6329,
+       1.6803
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 163,
+       "length": 6
+      }
+     },
+     {
+      "content": "2",
+      "polygon": [
+       0.1936,
+       1.7389,
+       0.2468,
+       1.7387,
+       0.2463,
+       1.8354,
+       0.1931,
+       1.8353
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 170,
+       "length": 1
+      }
+     },
+     {
+      "content": "x",
+      "polygon": [
+       0.3283,
+       1.7384,
+       0.3682,
+       1.7383,
+       0.3676,
+       1.8358,
+       0.3277,
+       1.8357
+      ],
+      "confidence": 0.657,
+      "span": {
+       "offset": 172,
+       "length": 1
+      }
+     },
+     {
+      "content": "Fuel",
+      "polygon": [
+       0.4463,
+       1.7381,
+       0.684,
+       1.7393,
+       0.6834,
+       1.8388,
+       0.4458,
+       1.8361
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 174,
+       "length": 4
+      }
+     },
+     {
+      "content": "surcharge",
+      "polygon": [
+       0.7622,
+       1.7393,
+       1.3091,
+       1.739,
+       1.3088,
+       1.8429,
+       0.7616,
+       1.8396
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 179,
+       "length": 9
+      }
+     },
+     {
+      "content": "&",
+      "polygon": [
+       1.3856,
+       1.7394,
+       1.4305,
+       1.7398,
+       1.4302,
+       1.8431,
+       1.3853,
+       1.8431
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 189,
+       "length": 1
+      }
+     },
+     {
+      "content": "handling",
+      "polygon": [
+       1.502,
+       1.7403,
+       2.0055,
+       1.7396,
+       2.0055,
+       1.8456,
+       1.5016,
+       1.843
+      ],
+      "confidence": 0.997,
+      "span": {
+       "offset": 191,
+       "length": 8
+      }
+     },
+     {
+      "content": "$800.00",
+      "polygon": [
+       2.5116,
+       1.7345,
+       2.9429,
+       1.7359,
+       2.9429,
+       1.8338,
+       2.5116,
+       1.8343
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 211,
+       "length": 7
+      }
+     },
+     {
+      "content": "Subtotal",
+      "polygon": [
+       0.1931,
+       2.0483,
+       0.6877,
+       2.0474,
+       0.6877,
+       2.138,
+       0.1931,
+       2.1375
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 219,
+       "length": 8
+      }
+     },
+     {
+      "content": "$873.50",
+      "polygon": [
+       2.5121,
+       2.0417,
+       2.9429,
+       2.0431,
+       2.9429,
+       2.1412,
+       2.5119,
+       2.1418
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 228,
+       "length": 7
+      }
+     },
+     {
+      "content": "TOTAL",
+      "polygon": [
+       0.19,
+       2.1982,
+       0.5025,
+       2.1989,
+       0.5024,
+       2.2864,
+       0.1901,
+       2.286
+      ],
+      "confidence": 0.997,
+      "span": {
+       "offset": 236,
+       "length": 5
+      }
+     },
+     {
+      "content": "USD",
+      "polygon": [
+       0.5658,
+       2.1989,
+       0.7569,
+       2.1982,
+       0.7569,
+       2.287,
+       0.5657,
+       2.2867
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 242,
+       "length": 3
+      }
+     },
+     {
+      "content": "$873.50",
+      "polygon": [
+       2.5092,
+       2.1901,
+       2.9468,
+       2.1914,
+       2.9468,
+       2.2909,
+       2.5091,
+       2.2915
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 246,
+       "length": 7
+      }
+     },
+     {
+      "content": "Thank",
+      "polygon": [
+       1.2547,
+       2.5564,
+       1.5676,
+       2.5592,
+       1.5675,
+       2.6585,
+       1.2549,
+       2.6584
+      ],
+      "confidence": 0.997,
+      "span": {
+       "offset": 254,
+       "length": 5
+      }
+     },
+     {
+      "content": "you!",
+      "polygon": [
+       1.6348,
+       2.5607,
+       1.8672,
+       2.5582,
+       1.8672,
+       2.6589,
+       1.6346,
+       2.6585
+      ],
+      "confidence": 0.985,
+      "span": {
+       "offset": 260,
+       "length": 4
+      }
+     }
+    ],
+    "selectionMarks": [
+     {
+      "state": "selected",
+      "polygon": [
+       0.3262,
+       1.4609,
+       0.368,
+       1.4616,
+       0.3679,
+       1.5008,
+       0.328,
+       1.5004
+      ],
+      "confidence": 0.364,
+      "span": {
+       "offset": 140,
+       "length": 10
+      }
+     },
+     {
+      "state": "selected",
+      "polygon": [
+       0.3249,
+       1.7626,
+       0.3685,
+       1.7636,
+       0.3698,
+       1.8045,
+       0.3265,
+       1.8041
+      ],
+      "confidence": 0.364,
+      "span": {
+       "offset": 200,
+       "length": 10
+      }
+     }
+    ],
+    "lines": [
+     {
+      "content": "Orion IT Services GmbH",
+      "polygon": [
+       0.741,
+       0.3284,
+       2.3984,
+       0.3267,
+       2.3985,
+       0.4308,
+       0.7411,
+       0.4325
+      ],
+      "spans": [
+       {
+        "offset": 0,
+        "length": 22
+       }
+      ]
+     },
+     {
+      "content": "Friedrichstraße 120, 10117 Berlin",
+      "polygon": [
+       0.5386,
+       0.5172,
+       2.5982,
+       0.5173,
+       2.5982,
+       0.6122,
+       0.5386,
+       0.6121
+      ],
+      "spans": [
+       {
+        "offset": 23,
+        "length": 33
+       }
+      ]
+     },
+     {
+      "content": "Tax ID DE298765432",
+      "polygon": [
+       1.0059,
+       0.6713,
+       2.1263,
+       0.6712,
+       2.1263,
+       0.7617,
+       1.0059,
+       0.7618
+      ],
+      "spans": [
+       {
+        "offset": 57,
+        "length": 18
+       }
+      ]
+     },
+     {
+      "content": "Receipt: R-3923",
+      "polygon": [
+       0.1869,
+       0.9812,
+       1.1261,
+       0.9762,
+       1.1266,
+       1.075,
+       0.1874,
+       1.0786
+      ],
+      "spans": [
+       {
+        "offset": 76,
+        "length": 15
+       }
+      ]
+     },
+     {
+      "content": "Date: 28 Jun 2024",
+      "polygon": [
+       0.1923,
+       1.1305,
+       1.2517,
+       1.127,
+       1.252,
+       1.2206,
+       0.1926,
+       1.2241
+      ],
+      "spans": [
+       {
+        "offset": 92,
+        "length": 17
+       }
+      ]
+     },
+     {
+      "content": "3 x Copy paper A4, 80gsm (box",
+      "polygon": [
+       0.1954,
+       1.4365,
+       2.0043,
+       1.4364,
+       2.0043,
+       1.5399,
+       0.1954,
+       1.54
+      ],
+      "spans": [
+       {
+        "offset": 110,
+        "length": 29
+       }
+      ]
+     },
+     {
+      "content": "$73.50",
+      "polygon": [
+       2.5719,
+       1.433,
+       2.9416,
+       1.4333,
+       2.9416,
+       1.5304,
+       2.5719,
+       1.5301
+      ],
+      "spans": [
+       {
+        "offset": 151,
+        "length": 6
+       }
+      ]
+     },
+     {
+      "content": "of 5 reams)",
+      "polygon": [
+       0.3154,
+       1.5896,
+       0.9816,
+       1.591,
+       0.9814,
+       1.6808,
+       0.3152,
+       1.6793
+      ],
+      "spans": [
+       {
+        "offset": 158,
+        "length": 11
+       }
+      ]
+     },
+     {
+      "content": "2 x Fuel surcharge & handling",
+      "polygon": [
+       0.1935,
+       1.735,
+       2.0027,
+       1.7395,
+       2.0024,
+       1.8437,
+       0.1931,
+       1.8373
+      ],
+      "spans": [
+       {
+        "offset": 170,
+        "length": 29
+       }
+      ]
+     },
+     {
+      "content": "$800.00",
+      "polygon": [
+       2.5116,
+       1.7345,
+       2.942,
+       1.736,
+       2.9417,
+       1.8341,
+       2.5113,
+       1.8327
+      ],
+      "spans": [
+       {
+        "offset": 211,
+        "length": 7
+       }
+      ]
+     },
+     {
+      "content": "Subtotal",
+      "polygon": [
+       0.1931,
+       2.0461,
+       0.6876,
+       2.0474,
+       0.6874,
+       2.1375,
+       0.1929,
+       2.1362
+      ],
+      "spans": [
+       {
+        "offset": 219,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "content": "$873.50",
+      "polygon": [
+       2.5121,
+       2.0417,
+       2.9422,
+       2.0431,
+       2.9419,
+       2.1418,
+       2.5117,
+       2.1405
+      ],
+      "spans": [
+       {
+        "offset": 228,
+        "length": 7
+       }
+      ]
+     },
+     {
+      "content": "TOTAL USD",
+      "polygon": [
+       0.19,
+       2.1982,
+       0.7563,
+       2.1982,
+       0.7564,
+       2.2859,
+       0.19,
+       2.286
+      ],
+      "spans": [
+       {
+        "offset": 236,
+        "length": 9
+       }
+      ]
+     },
+     {
+      "content": "$873.50",
+      "polygon": [
+       2.5092,
+       2.1901,
+       2.9447,
+       2.1905,
+       2.9446,
+       2.2913,
+       2.5091,
+       2.2909
+      ],
+      "spans": [
+       {
+        "offset": 246,
+        "length": 7
+       }
+      ]
+     },
+     {
+      "content": "Thank you!",
+      "polygon": [
+       1.2547,
+       2.5558,
+       1.8669,
+       2.5572,
+       1.8666,
+       2.6582,
+       1.2544,
+       2.6567
+      ],
+      "spans": [
+       {
+        "offset": 254,
+        "length": 10
+       }
+      ]
+     }
+    ],
+    "spans": [
+     {
+      "offset": 0,
+      "length": 264
+     }
+    ]
+   }
+  ],
+  "tables": [
+   {
+    "rowCount": 2,
+    "columnCount": 2,
+    "cells": [
+     {
+      "rowIndex": 0,
+      "columnIndex": 0,
+      "content": "Subtotal",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         0.1498,
+         2.0037,
+         1.6175,
+         2.0037,
+         1.6175,
+         2.1649,
+         0.146,
+         2.1649
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 219,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "rowIndex": 0,
+      "columnIndex": 1,
+      "content": "$873.50",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         1.6175,
+         2.0037,
+         2.9775,
+         1.9998,
+         2.9775,
+         2.1572,
+         1.6175,
+         2.1649
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 228,
+        "length": 7
+       }
+      ]
+     },
+     {
+      "rowIndex": 1,
+      "columnIndex": 0,
+      "content": "TOTAL USD",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         0.146,
+         2.1649,
+         1.6175,
+         2.1649,
+         1.6175,
+         2.3223,
+         0.146,
+         2.3223
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 236,
+        "length": 9
+       }
+      ]
+     },
+     {
+      "rowIndex": 1,
+      "columnIndex": 1,
+      "content": "$873.50",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         1.6175,
+         2.1649,
+         2.9775,
+         2.1572,
+         2.9775,
+         2.3261,
+         1.6175,
+         2.3223
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 246,
+        "length": 7
+       }
+      ]
+     }
+    ],
+    "boundingRegions": [
+     {
+      "pageNumber": 1,
+      "polygon": [
+       0.1775,
+       2.018,
+       2.9613,
+       2.0181,
+       2.9605,
+       2.3119,
+       0.1765,
+       2.3117
+      ]
+     }
+    ],
+    "spans": [
+     {
+      "offset": 219,
+      "length": 34
+     }
+    ]
+   }
+  ],
+  "styles": [],
+  "documents": [
+   {
+    "docType": "invoice",
+    "boundingRegions": [
+     {
+      "pageNumber": 1,
+      "polygon": [
+       0,
+       0,
+       3.1389,
+       0,
+       3.1389,
+       7.8611,
+       0,
+       7.8611
+      ]
+     }
+    ],
+    "fields": {
+     "InvoiceDate": {
+      "type": "date",
+      "valueDate": "2024-06-28",
+      "content": "28 Jun 2024",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         0.5706,
+         1.1303,
+         1.2525,
+         1.1272,
+         1.2529,
+         1.2215,
+         0.571,
+         1.2246
+        ]
+       }
+      ],
+      "confidence": 0.937,
+      "spans": [
+       {
+        "offset": 98,
+        "length": 11
+       }
+      ]
+     },
+     "InvoiceId": {
+      "type": "string",
+      "valueString": "R-3923",
+      "content": "R-3923",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         0.7553,
+         0.9798,
+         1.1295,
+         0.976,
+         1.1295,
+         1.0745,
+         0.7552,
+         1.0776
+        ]
+       }
+      ],
+      "confidence": 0.972,
+      "spans": [
+       {
+        "offset": 85,
+        "length": 6
+       }
+      ]
+     },
+     "InvoiceTotal": {
+      "type": "currency",
+      "valueCurrency": {
+       "currencySymbol": "$",
+       "amount": 873.5,
+       "currencyCode": "USD"
+      },
+      "content": "$873.50",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         2.5092,
+         2.1901,
+         2.9468,
+         2.1914,
+         2.9468,
+         2.2909,
+         2.5091,
+         2.2915
+        ]
+       }
+      ],
+      "confidence": 0.975,
+      "spans": [
+       {
+        "offset": 246,
+        "length": 7
+       }
+      ]
+     },
+     "Items": {
+      "type": "array",
+      "valueArray": [
+       {
+        "type": "object",
+        "valueObject": {
+         "Amount": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "$",
+           "amount": 73.5,
+           "currencyCode": "USD"
+          },
+          "content": "$73.50",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             2.5719,
+             1.433,
+             2.9429,
+             1.4332,
+             2.9429,
+             1.5291,
+             2.5719,
+             1.5315
+            ]
+           }
+          ],
+          "confidence": 0.523,
+          "spans": [
+           {
+            "offset": 151,
+            "length": 6
+           }
+          ]
+         },
+         "Description": {
+          "type": "string",
+          "valueString": "3 x Copy paper A4, 80gsm (box\nof 5 reams)",
+          "content": "3 x Copy paper A4, 80gsm (box\nof 5 reams)",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             0.1955,
+             1.4334,
+             2.0057,
+             1.4378,
+             2.0051,
+             1.6837,
+             0.1949,
+             1.6793
+            ]
+           }
+          ],
+          "confidence": 0.093,
+          "spans": [
+           {
+            "offset": 110,
+            "length": 29
+           },
+           {
+            "offset": 158,
+            "length": 11
+           }
+          ]
+         }
+        },
+        "content": "3 x Copy paper A4, 80gsm (box\n$73.50\nof 5 reams)",
+        "boundingRegions": [
+         {
+          "pageNumber": 1,
+          "polygon": [
+           0.1954,
+           1.4305,
+           2.943,
+           1.4332,
+           2.9427,
+           1.6831,
+           0.1952,
+           1.6804
+          ]
+         }
+        ],
+        "confidence": 0.824,
+        "spans": [
+         {
+          "offset": 110,
+          "length": 29
+         },
+         {
+          "offset": 151,
+          "length": 18
+         }
+        ]
+       },
+       {
+        "type": "object",
+        "valueObject": {
+         "Amount": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "$",
+           "amount": 800.0,
+           "currencyCode": "USD"
+          },
+          "content": "$800.00",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             2.5116,
+             1.7345,
+             2.9429,
+             1.7359,
+             2.9429,
+             1.8338,
+             2.5116,
+             1.8343
+            ]
+           }
+          ],
+          "confidence": 0.523,
+          "spans": [
+           {
+            "offset": 211,
+            "length": 7
+           }
+          ]
+         },
+         "Description": {
+          "type": "string",
+          "valueString": "2 x Fuel surcharge & handling",
+          "content": "2 x Fuel surcharge & handling",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             0.1934,
+             1.7346,
+             2.0058,
+             1.7396,
+             2.0055,
+             1.8456,
+             0.1931,
+             1.8406
+            ]
+           }
+          ],
+          "confidence": 0.134,
+          "spans": [
+           {
+            "offset": 170,
+            "length": 29
+           }
+          ]
+         }
+        },
+        "content": "2 x Fuel surcharge & handling\n$800.00",
+        "boundingRegions": [
+         {
+          "pageNumber": 1,
+          "polygon": [
+           0.1933,
+           1.7301,
+           2.9431,
+           1.7353,
+           2.9429,
+           1.8474,
+           0.1931,
+           1.8422
+          ]
+         }
+        ],
+        "confidence": 0.845,
+        "spans": [
+         {
+          "offset": 170,
+          "length": 29
+         },
+         {
+          "offset": 211,
+          "length": 7
+         }
+        ]
+       }
+      ]
+     },
+     "SubTotal": {
+      "type": "currency",
+      "valueCurrency": {
+       "currencySymbol": "$",
+       "amount": 873.5,
+       "currencyCode": "USD"
+      },
+      "content": "$873.50",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         2.5121,
+         2.0417,
+         2.9429,
+         2.0431,
+         2.9429,
+         2.1412,
+         2.5119,
+         2.1418
+        ]
+       }
+      ],
+      "confidence": 0.976,
+      "spans": [
+       {
+        "offset": 228,
+        "length": 7
+       }
+      ]
+     },
+     "VendorAddress": {
+      "type": "address",
+      "content": "Friedrichstraße 120, 10117 Berlin",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         0.5386,
+         0.5182,
+         2.6002,
+         0.5169,
+         2.6003,
+         0.6131,
+         0.5387,
+         0.6144
+        ]
+       }
+      ],
+      "confidence": 0.925,
+      "spans": [
+       {
+        "offset": 23,
+        "length": 33
+       }
+      ],
+      "valueAddress": {
+       "houseNumber": "120",
+       "road": "Friedrichstraße",
+       "postalCode": "10117",
+       "city": "Berlin",
+       "streetAddress": "120 Friedrichstraße"
+      }
+     },
+     "VendorAddressRecipient": {
+      "type": "string",
+      "valueString": "Orion IT Services GmbH",
+      "content": "Orion IT Services GmbH",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         0.7408,
+         0.329,
+         2.4007,
+         0.3247,
+         2.401,
+         0.4307,
+         0.7411,
+         0.4349
+        ]
+       }
+      ],
+      "confidence": 0.889,
+      "spans": [
+       {
+        "offset": 0,
+        "length": 22
+       }
+      ]
+     },
+     "VendorName": {
+      "type": "string",
+      "valueString": "Orion IT Services GmbH",
+      "content": "Orion IT Services GmbH",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         0.7408,
+         0.329,
+         2.4007,
+         0.3247,
+         2.401,
+         0.4307,
+         0.7411,
+         0.4349
+        ]
+       }
+      ],
+      "confidence": 0.889,
+      "spans": [
+       {
+        "offset": 0,
+        "length": 22
+       }
+      ]
+     }
+    },
+    "confidence": 1,
+    "spans": [
+     {
+      "offset": 0,
+      "length": 264
+     }
+    ]
+   }
+  ],
+  "contentFormat": "text"
+ }
+}

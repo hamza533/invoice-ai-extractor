@@ -14,7 +14,7 @@ from sqlalchemy.orm import Session
 
 from app import azure_di, llm, mock_extractor, runtime_settings
 from app.config import get_settings
-from app.extraction import ExtractedValue, ExtractionResult
+from app.extraction import ExtractedValue, ExtractionError, ExtractionResult
 from app.fields import FIELD_NAMES, REQUIRED_FIELDS
 from app.models import Document, DocumentField, LineItem, UsageLog, ValidationIssue
 from app.normalize import comparable, normalize_field, normalize_quantity
@@ -56,7 +56,17 @@ def run_extraction(
         if result.fields[name].value is None or (result.fields[name].confidence or 0.0) < threshold
     ]
     if use_llm and weak and settings.gemini_api_key and settings.extraction_mode == "azure":
-        answer = llm.extract_fields(data, content_type, weak, settings)
+        try:
+            answer = llm.extract_fields(data, content_type, weak, settings)
+        except ExtractionError as exc:
+            # The fallback only improves weak fields; Azure's result is still valid, so a
+            # Gemini outage or a bad LLM_MODEL must not fail the document. The weak fields
+            # stay flagged for review.
+            log.warning(
+                "llm fallback failed",
+                extra={"error": type(exc).__name__, "weak_fields": len(weak)},
+            )
+            return result, usage, None
         llm_model = answer.model
         usage.append(
             UsageLog(

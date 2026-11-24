@@ -1,0 +1,2472 @@
+{
+ "latency_s": 8.405,
+ "analyzeResult": {
+  "apiVersion": "2024-11-30",
+  "modelId": "prebuilt-invoice",
+  "stringIndexType": "textElements",
+  "content": "Sakura Design Agency\n2-11-3 Shibuya, Tokyo 150-0002 · JP1234567890123\nInvoice INV-8588\nInvoice date: April 11, 2024\nFor: Maple & Oak Interiors\nDue date: May 26, 2024\nPO number: PO-66741\nDescription\nQty\nPrice\nAmount\nCopy paper A4, 80gsm (box of 5 reams)\n1\n€24.50\n€24.50\nSubtotal\n€24.50\nTax (5%)\n€1.23\nTotal\n€25.73\nAmount due\n€25.73\nNet 15",
+  "pages": [
+   {
+    "pageNumber": 1,
+    "angle": 0.1177958995103836,
+    "width": 8.2639,
+    "height": 11.6806,
+    "unit": "inch",
+    "words": [
+     {
+      "content": "Sakura",
+      "polygon": [
+       0.7065,
+       0.9053,
+       1.6645,
+       0.9136,
+       1.6586,
+       1.2398,
+       0.7038,
+       1.225
+      ],
+      "confidence": 0.998,
+      "span": {
+       "offset": 0,
+       "length": 6
+      }
+     },
+     {
+      "content": "Design",
+      "polygon": [
+       1.7829,
+       0.9132,
+       2.6978,
+       0.9216,
+       2.6921,
+       1.2554,
+       1.7758,
+       1.2421
+      ],
+      "confidence": 0.998,
+      "span": {
+       "offset": 7,
+       "length": 6
+      }
+     },
+     {
+      "content": "Agency",
+      "polygon": [
+       2.8001,
+       0.9232,
+       3.8238,
+       0.9384,
+       3.8188,
+       1.2662,
+       2.7937,
+       1.2563
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 14,
+       "length": 6
+      }
+     },
+     {
+      "content": "2-11-3",
+      "polygon": [
+       0.696,
+       1.3241,
+       1.0843,
+       1.3232,
+       1.0837,
+       1.482,
+       0.6954,
+       1.4797
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 21,
+       "length": 6
+      }
+     },
+     {
+      "content": "Shibuya,",
+      "polygon": [
+       1.1283,
+       1.3232,
+       1.6279,
+       1.3223,
+       1.6273,
+       1.4823,
+       1.1278,
+       1.4819
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 28,
+       "length": 8
+      }
+     },
+     {
+      "content": "Tokyo",
+      "polygon": [
+       1.6719,
+       1.322,
+       2.0317,
+       1.321,
+       2.031,
+       1.4818,
+       1.6713,
+       1.4824
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 37,
+       "length": 5
+      }
+     },
+     {
+      "content": "150-0002",
+      "polygon": [
+       2.0808,
+       1.321,
+       2.6244,
+       1.3205,
+       2.6234,
+       1.4779,
+       2.0802,
+       1.4817
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 43,
+       "length": 8
+      }
+     },
+     {
+      "content": "·",
+      "polygon": [
+       2.6736,
+       1.3206,
+       2.6943,
+       1.3206,
+       2.6933,
+       1.4774,
+       2.6726,
+       1.4776
+      ],
+      "confidence": 0.61,
+      "span": {
+       "offset": 52,
+       "length": 1
+      }
+     },
+     {
+      "content": "JP1234567890123",
+      "polygon": [
+       2.7357,
+       1.3206,
+       3.8523,
+       1.3195,
+       3.8523,
+       1.4738,
+       2.7348,
+       1.4773
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 54,
+       "length": 15
+      }
+     },
+     {
+      "content": "Invoice",
+      "polygon": [
+       0.7043,
+       1.8511,
+       1.1401,
+       1.847,
+       1.1401,
+       1.9927,
+       0.7048,
+       1.996
+      ],
+      "confidence": 0.977,
+      "span": {
+       "offset": 70,
+       "length": 7
+      }
+     },
+     {
+      "content": "INV-8588",
+      "polygon": [
+       1.1948,
+       1.8467,
+       1.7806,
+       1.8437,
+       1.7806,
+       1.9901,
+       1.1948,
+       1.9924
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 78,
+       "length": 8
+      }
+     },
+     {
+      "content": "Invoice",
+      "polygon": [
+       5.8685,
+       1.8445,
+       6.3118,
+       1.8444,
+       6.3113,
+       2.0019,
+       5.8687,
+       2.0019
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 87,
+       "length": 7
+      }
+     },
+     {
+      "content": "date:",
+      "polygon": [
+       6.3509,
+       1.8446,
+       6.6534,
+       1.8444,
+       6.653,
+       2.0019,
+       6.3505,
+       2.0019
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 95,
+       "length": 5
+      }
+     },
+     {
+      "content": "April",
+      "polygon": [
+       6.6977,
+       1.8446,
+       6.9715,
+       1.8433,
+       6.9713,
+       2.0019,
+       6.6974,
+       2.0019
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 101,
+       "length": 5
+      }
+     },
+     {
+      "content": "11,",
+      "polygon": [
+       7.0263,
+       1.843,
+       7.201,
+       1.8421,
+       7.2003,
+       2.0019,
+       7.0261,
+       2.0019
+      ],
+      "confidence": 0.997,
+      "span": {
+       "offset": 107,
+       "length": 3
+      }
+     },
+     {
+      "content": "2024",
+      "polygon": [
+       7.2479,
+       1.8423,
+       7.5676,
+       1.8411,
+       7.5676,
+       1.9999,
+       7.2473,
+       2.0018
+      ],
+      "confidence": 0.99,
+      "span": {
+       "offset": 111,
+       "length": 4
+      }
+     },
+     {
+      "content": "For:",
+      "polygon": [
+       0.7033,
+       2.0686,
+       0.9438,
+       2.0682,
+       0.9434,
+       2.2243,
+       0.7029,
+       2.2243
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 116,
+       "length": 4
+      }
+     },
+     {
+      "content": "Maple",
+      "polygon": [
+       0.9976,
+       2.0679,
+       1.366,
+       2.0675,
+       1.3656,
+       2.2241,
+       0.997,
+       2.2243
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 121,
+       "length": 5
+      }
+     },
+     {
+      "content": "&",
+      "polygon": [
+       1.4121,
+       2.0673,
+       1.4991,
+       2.0674,
+       1.4988,
+       2.2243,
+       1.4117,
+       2.2238
+      ],
+      "confidence": 0.978,
+      "span": {
+       "offset": 127,
+       "length": 1
+      }
+     },
+     {
+      "content": "Oak",
+      "polygon": [
+       1.5426,
+       2.0675,
+       1.7934,
+       2.068,
+       1.7928,
+       2.2241,
+       1.5423,
+       2.2243
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 129,
+       "length": 3
+      }
+     },
+     {
+      "content": "Interiors",
+      "polygon": [
+       1.842,
+       2.0679,
+       2.3456,
+       2.0677,
+       2.3456,
+       2.2222,
+       1.8413,
+       2.2233
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 133,
+       "length": 9
+      }
+     },
+     {
+      "content": "Due",
+      "polygon": [
+       6.1167,
+       2.0562,
+       6.3698,
+       2.0567,
+       6.3697,
+       2.2152,
+       6.1165,
+       2.215
+      ],
+      "confidence": 0.998,
+      "span": {
+       "offset": 143,
+       "length": 3
+      }
+     },
+     {
+      "content": "date:",
+      "polygon": [
+       6.4116,
+       2.0564,
+       6.7012,
+       2.0568,
+       6.7013,
+       2.2154,
+       6.4114,
+       2.2155
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 147,
+       "length": 5
+      }
+     },
+     {
+      "content": "May",
+      "polygon": [
+       6.7325,
+       2.0567,
+       7.0222,
+       2.0567,
+       7.0223,
+       2.214,
+       6.7326,
+       2.2156
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 153,
+       "length": 3
+      }
+     },
+     {
+      "content": "26,",
+      "polygon": [
+       7.0613,
+       2.0568,
+       7.244,
+       2.0551,
+       7.2439,
+       2.215,
+       7.0614,
+       2.2139
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 157,
+       "length": 3
+      }
+     },
+     {
+      "content": "2024",
+      "polygon": [
+       7.291,
+       2.0549,
+       7.6076,
+       2.0515,
+       7.6076,
+       2.2128,
+       7.2908,
+       2.2152
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 161,
+       "length": 4
+      }
+     },
+     {
+      "content": "PO",
+      "polygon": [
+       6.1632,
+       2.2589,
+       6.3407,
+       2.2607,
+       6.3403,
+       2.4125,
+       6.1627,
+       2.4125
+      ],
+      "confidence": 0.998,
+      "span": {
+       "offset": 166,
+       "length": 2
+      }
+     },
+     {
+      "content": "number:",
+      "polygon": [
+       6.3832,
+       2.2605,
+       6.9057,
+       2.2599,
+       6.9055,
+       2.4115,
+       6.3828,
+       2.4125
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 169,
+       "length": 7
+      }
+     },
+     {
+      "content": "PO-66741",
+      "polygon": [
+       6.9607,
+       2.2599,
+       7.5847,
+       2.2561,
+       7.5847,
+       2.4113,
+       6.9604,
+       2.4113
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 177,
+       "length": 8
+      }
+     },
+     {
+      "content": "Description",
+      "polygon": [
+       0.7599,
+       2.967,
+       1.4268,
+       2.9662,
+       1.4268,
+       3.1126,
+       0.7595,
+       3.1102
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 186,
+       "length": 11
+      }
+     },
+     {
+      "content": "Qty",
+      "polygon": [
+       4.3305,
+       2.9688,
+       4.5478,
+       2.9732,
+       4.545,
+       3.1169,
+       4.3284,
+       3.1136
+      ],
+      "confidence": 0.997,
+      "span": {
+       "offset": 198,
+       "length": 3
+      }
+     },
+     {
+      "content": "Price",
+      "polygon": [
+       5.585,
+       2.9699,
+       5.8954,
+       2.971,
+       5.8954,
+       3.0999,
+       5.5838,
+       3.099
+      ],
+      "confidence": 0.997,
+      "span": {
+       "offset": 202,
+       "length": 5
+      }
+     },
+     {
+      "content": "Amount",
+      "polygon": [
+       7.0516,
+       2.9706,
+       7.5277,
+       2.9701,
+       7.5277,
+       3.101,
+       7.0508,
+       3.1021
+      ],
+      "confidence": 0.998,
+      "span": {
+       "offset": 208,
+       "length": 6
+      }
+     },
+     {
+      "content": "Copy",
+      "polygon": [
+       0.7566,
+       3.2628,
+       1.0711,
+       3.2653,
+       1.0708,
+       3.4349,
+       0.7557,
+       3.4354
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 215,
+       "length": 4
+      }
+     },
+     {
+      "content": "paper",
+      "polygon": [
+       1.1049,
+       3.2655,
+       1.4756,
+       3.2633,
+       1.4751,
+       3.4353,
+       1.1045,
+       3.4345
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 220,
+       "length": 5
+      }
+     },
+     {
+      "content": "A4,",
+      "polygon": [
+       1.5093,
+       3.2633,
+       1.7172,
+       3.2627,
+       1.7165,
+       3.4344,
+       1.5087,
+       3.4352
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 226,
+       "length": 3
+      }
+     },
+     {
+      "content": "80gsm",
+      "polygon": [
+       1.7677,
+       3.2624,
+       2.175,
+       3.2618,
+       2.1742,
+       3.4331,
+       1.7671,
+       3.434
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 230,
+       "length": 5
+      }
+     },
+     {
+      "content": "(box",
+      "polygon": [
+       2.2228,
+       3.2618,
+       2.4896,
+       3.2615,
+       2.4889,
+       3.4329,
+       2.222,
+       3.4332
+      ],
+      "confidence": 0.987,
+      "span": {
+       "offset": 236,
+       "length": 4
+      }
+     },
+     {
+      "content": "of",
+      "polygon": [
+       2.5318,
+       3.2614,
+       2.6497,
+       3.2618,
+       2.6485,
+       3.4327,
+       2.5309,
+       3.4327
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 241,
+       "length": 2
+      }
+     },
+     {
+      "content": "5",
+      "polygon": [
+       2.6862,
+       3.262,
+       2.7452,
+       3.2622,
+       2.7439,
+       3.4326,
+       2.6849,
+       3.4327
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 244,
+       "length": 1
+      }
+     },
+     {
+      "content": "reams)",
+      "polygon": [
+       2.7789,
+       3.2623,
+       3.2416,
+       3.2597,
+       3.2416,
+       3.4329,
+       2.7777,
+       3.4325
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 246,
+       "length": 6
+      }
+     },
+     {
+      "content": "1",
+      "polygon": [
+       4.4562,
+       3.2768,
+       4.52,
+       3.2778,
+       4.52,
+       3.3977,
+       4.4555,
+       3.3968
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 253,
+       "length": 1
+      }
+     },
+     {
+      "content": "€24.50",
+      "polygon": [
+       5.4777,
+       3.2673,
+       5.924,
+       3.2692,
+       5.924,
+       3.4089,
+       5.4769,
+       3.4088
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 255,
+       "length": 6
+      }
+     },
+     {
+      "content": "€24.50",
+      "polygon": [
+       7.061,
+       3.2681,
+       7.5048,
+       3.2707,
+       7.5048,
+       3.4074,
+       7.0603,
+       3.4058
+      ],
+      "confidence": 0.997,
+      "span": {
+       "offset": 262,
+       "length": 6
+      }
+     },
+     {
+      "content": "Subtotal",
+      "polygon": [
+       4.716,
+       3.7352,
+       5.2391,
+       3.7371,
+       5.2391,
+       3.8783,
+       4.7154,
+       3.8783
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 269,
+       "length": 8
+      }
+     },
+     {
+      "content": "€24.50",
+      "polygon": [
+       7.0623,
+       3.7372,
+       7.503,
+       3.7384,
+       7.502,
+       3.876,
+       7.0619,
+       3.8752
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 278,
+       "length": 6
+      }
+     },
+     {
+      "content": "Tax",
+      "polygon": [
+       4.7157,
+       3.983,
+       4.9501,
+       3.9841,
+       4.9495,
+       4.1449,
+       4.7152,
+       4.1424
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 285,
+       "length": 3
+      }
+     },
+     {
+      "content": "(5%)",
+      "polygon": [
+       4.9949,
+       3.9852,
+       5.2905,
+       3.9877,
+       5.2905,
+       4.1493,
+       4.9942,
+       4.1461
+      ],
+      "confidence": 0.975,
+      "span": {
+       "offset": 289,
+       "length": 4
+      }
+     },
+     {
+      "content": "€1.23",
+      "polygon": [
+       7.1389,
+       3.9877,
+       7.5048,
+       3.9897,
+       7.5048,
+       4.1264,
+       7.1388,
+       4.1257
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 294,
+       "length": 5
+      }
+     },
+     {
+      "content": "Total",
+      "polygon": [
+       4.7144,
+       4.3373,
+       5.0964,
+       4.3388,
+       5.0964,
+       4.4886,
+       4.7139,
+       4.4886
+      ],
+      "confidence": 0.997,
+      "span": {
+       "offset": 300,
+       "length": 5
+      }
+     },
+     {
+      "content": "€25.73",
+      "polygon": [
+       7.0226,
+       4.3382,
+       7.5031,
+       4.3392,
+       7.5024,
+       4.4863,
+       7.0223,
+       4.4862
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 306,
+       "length": 6
+      }
+     },
+     {
+      "content": "Amount",
+      "polygon": [
+       4.7123,
+       4.5988,
+       5.1987,
+       4.5998,
+       5.1972,
+       4.7426,
+       4.7116,
+       4.7426
+      ],
+      "confidence": 0.997,
+      "span": {
+       "offset": 313,
+       "length": 6
+      }
+     },
+     {
+      "content": "due",
+      "polygon": [
+       5.2361,
+       4.5997,
+       5.4788,
+       4.6011,
+       5.4775,
+       4.7438,
+       5.2347,
+       4.7424
+      ],
+      "confidence": 0.998,
+      "span": {
+       "offset": 320,
+       "length": 3
+      }
+     },
+     {
+      "content": "€25.73",
+      "polygon": [
+       7.0621,
+       4.5984,
+       7.5048,
+       4.5993,
+       7.5048,
+       4.7344,
+       7.0617,
+       4.7348
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 324,
+       "length": 6
+      }
+     },
+     {
+      "content": "Net",
+      "polygon": [
+       0.7021,
+       5.1539,
+       0.9135,
+       5.1543,
+       0.9128,
+       5.2918,
+       0.7017,
+       5.2917
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 331,
+       "length": 3
+      }
+     },
+     {
+      "content": "15",
+      "polygon": [
+       0.9584,
+       5.1541,
+       1.1068,
+       5.1546,
+       1.1061,
+       5.2913,
+       0.9577,
+       5.2921
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 335,
+       "length": 2
+      }
+     }
+    ],
+    "lines": [
+     {
+      "content": "Sakura Design Agency",
+      "polygon": [
+       0.7066,
+       0.9011,
+       3.8222,
+       0.9322,
+       3.8185,
+       1.2629,
+       0.7029,
+       1.2285
+      ],
+      "spans": [
+       {
+        "offset": 0,
+        "length": 20
+       }
+      ]
+     },
+     {
+      "content": "2-11-3 Shibuya, Tokyo 150-0002 · JP1234567890123",
+      "polygon": [
+       0.6952,
+       1.3226,
+       3.8522,
+       1.318,
+       3.8523,
+       1.4768,
+       0.6954,
+       1.4814
+      ],
+      "spans": [
+       {
+        "offset": 21,
+        "length": 48
+       }
+      ]
+     },
+     {
+      "content": "Invoice INV-8588",
+      "polygon": [
+       0.704,
+       1.849,
+       1.7788,
+       1.8434,
+       1.7795,
+       1.988,
+       0.7048,
+       1.9936
+      ],
+      "spans": [
+       {
+        "offset": 70,
+        "length": 16
+       }
+      ]
+     },
+     {
+      "content": "Invoice date: April 11, 2024",
+      "polygon": [
+       5.8683,
+       1.8445,
+       7.5634,
+       1.8408,
+       7.5637,
+       1.999,
+       5.8687,
+       2.0019
+      ],
+      "spans": [
+       {
+        "offset": 87,
+        "length": 28
+       }
+      ]
+     },
+     {
+      "content": "For: Maple & Oak Interiors",
+      "polygon": [
+       0.7029,
+       2.0673,
+       2.3412,
+       2.0674,
+       2.3412,
+       2.2223,
+       0.7029,
+       2.2222
+      ],
+      "spans": [
+       {
+        "offset": 116,
+        "length": 26
+       }
+      ]
+     },
+     {
+      "content": "Due date: May 26, 2024",
+      "polygon": [
+       6.116,
+       2.0562,
+       7.6062,
+       2.0515,
+       7.6067,
+       2.2115,
+       6.1165,
+       2.2163
+      ],
+      "spans": [
+       {
+        "offset": 143,
+        "length": 22
+       }
+      ]
+     },
+     {
+      "content": "PO number: PO-66741",
+      "polygon": [
+       6.1624,
+       2.2587,
+       7.5843,
+       2.256,
+       7.5846,
+       2.4087,
+       6.1627,
+       2.4113
+      ],
+      "spans": [
+       {
+        "offset": 166,
+        "length": 19
+       }
+      ]
+     },
+     {
+      "content": "Description",
+      "polygon": [
+       0.7599,
+       2.9658,
+       1.4267,
+       2.9662,
+       1.4264,
+       3.1102,
+       0.7595,
+       3.1086
+      ],
+      "spans": [
+       {
+        "offset": 186,
+        "length": 11
+       }
+      ]
+     },
+     {
+      "content": "Qty",
+      "polygon": [
+       4.3305,
+       2.9679,
+       4.5446,
+       2.9712,
+       4.5424,
+       3.1144,
+       4.3283,
+       3.1111
+      ],
+      "spans": [
+       {
+        "offset": 198,
+        "length": 3
+       }
+      ]
+     },
+     {
+      "content": "Price",
+      "polygon": [
+       5.5847,
+       2.9688,
+       5.8947,
+       2.971,
+       5.8937,
+       3.0991,
+       5.5838,
+       3.0969
+      ],
+      "spans": [
+       {
+        "offset": 202,
+        "length": 5
+       }
+      ]
+     },
+     {
+      "content": "Amount",
+      "polygon": [
+       7.0507,
+       2.9706,
+       7.5266,
+       2.9702,
+       7.5267,
+       3.0995,
+       7.0508,
+       3.0999
+      ],
+      "spans": [
+       {
+        "offset": 208,
+        "length": 6
+       }
+      ]
+     },
+     {
+      "content": "Copy paper A4, 80gsm (box of 5 reams)",
+      "polygon": [
+       0.7554,
+       3.2628,
+       3.2368,
+       3.2597,
+       3.237,
+       3.4306,
+       0.7557,
+       3.4338
+      ],
+      "spans": [
+       {
+        "offset": 215,
+        "length": 37
+       }
+      ]
+     },
+     {
+      "content": "1",
+      "polygon": [
+       4.4562,
+       3.2768,
+       4.5182,
+       3.2772,
+       4.5175,
+       3.3964,
+       4.4555,
+       3.3961
+      ],
+      "spans": [
+       {
+        "offset": 253,
+        "length": 1
+       }
+      ]
+     },
+     {
+      "content": "€24.50",
+      "polygon": [
+       5.4774,
+       3.2673,
+       5.9191,
+       3.269,
+       5.9186,
+       3.4082,
+       5.4769,
+       3.4065
+      ],
+      "spans": [
+       {
+        "offset": 255,
+        "length": 6
+       }
+      ]
+     },
+     {
+      "content": "€24.50",
+      "polygon": [
+       7.061,
+       3.2681,
+       7.5016,
+       3.2706,
+       7.5008,
+       3.4061,
+       7.0602,
+       3.4036
+      ],
+      "spans": [
+       {
+        "offset": 262,
+        "length": 6
+       }
+      ]
+     },
+     {
+      "content": "Subtotal",
+      "polygon": [
+       4.7156,
+       3.7351,
+       5.2353,
+       3.7357,
+       5.2352,
+       3.877,
+       4.7154,
+       3.8764
+      ],
+      "spans": [
+       {
+        "offset": 269,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "content": "€24.50",
+      "polygon": [
+       7.0623,
+       3.7372,
+       7.5,
+       3.7384,
+       7.4997,
+       3.8751,
+       7.0619,
+       3.8739
+      ],
+      "spans": [
+       {
+        "offset": 278,
+        "length": 6
+       }
+      ]
+     },
+     {
+      "content": "Tax (5%)",
+      "polygon": [
+       4.7157,
+       3.9815,
+       5.2874,
+       3.9876,
+       5.2857,
+       4.1471,
+       4.7141,
+       4.1411
+      ],
+      "spans": [
+       {
+        "offset": 285,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "content": "€1.23",
+      "polygon": [
+       7.1389,
+       3.9877,
+       7.4995,
+       3.9896,
+       7.4988,
+       4.1261,
+       7.1382,
+       4.1242
+      ],
+      "spans": [
+       {
+        "offset": 294,
+        "length": 5
+       }
+      ]
+     },
+     {
+      "content": "Total",
+      "polygon": [
+       4.7143,
+       4.3366,
+       5.091,
+       4.3374,
+       5.0907,
+       4.4873,
+       4.7139,
+       4.4865
+      ],
+      "spans": [
+       {
+        "offset": 300,
+        "length": 5
+       }
+      ]
+     },
+     {
+      "content": "€25.73",
+      "polygon": [
+       7.0226,
+       4.3382,
+       7.5,
+       4.3391,
+       7.4997,
+       4.4848,
+       7.0223,
+       4.4838
+      ],
+      "spans": [
+       {
+        "offset": 306,
+        "length": 6
+       }
+      ]
+     },
+     {
+      "content": "Amount due",
+      "polygon": [
+       4.712,
+       4.5983,
+       5.4769,
+       4.6002,
+       5.4765,
+       4.7421,
+       4.7117,
+       4.7402
+      ],
+      "spans": [
+       {
+        "offset": 313,
+        "length": 10
+       }
+      ]
+     },
+     {
+      "content": "€25.73",
+      "polygon": [
+       7.0619,
+       4.5984,
+       7.5016,
+       4.5992,
+       7.5013,
+       4.7343,
+       7.0617,
+       4.7335
+      ],
+      "spans": [
+       {
+        "offset": 324,
+        "length": 6
+       }
+      ]
+     },
+     {
+      "content": "Net 15",
+      "polygon": [
+       0.702,
+       5.1536,
+       1.1022,
+       5.1544,
+       1.1019,
+       5.2902,
+       0.7017,
+       5.2894
+      ],
+      "spans": [
+       {
+        "offset": 331,
+        "length": 6
+       }
+      ]
+     }
+    ],
+    "spans": [
+     {
+      "offset": 0,
+      "length": 337
+     }
+    ]
+   }
+  ],
+  "tables": [
+   {
+    "rowCount": 2,
+    "columnCount": 4,
+    "cells": [
+     {
+      "kind": "columnHeader",
+      "rowIndex": 0,
+      "columnIndex": 0,
+      "content": "Description",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         0.6867,
+         2.9164,
+         3.7772,
+         2.9164,
+         3.7772,
+         3.1562,
+         0.6797,
+         3.1562
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 186,
+        "length": 11
+       }
+      ]
+     },
+     {
+      "kind": "columnHeader",
+      "rowIndex": 0,
+      "columnIndex": 1,
+      "content": "Qty",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         3.7772,
+         2.9164,
+         5.012,
+         2.9164,
+         5.012,
+         3.1562,
+         3.7772,
+         3.1562
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 198,
+        "length": 3
+       }
+      ]
+     },
+     {
+      "kind": "columnHeader",
+      "rowIndex": 0,
+      "columnIndex": 2,
+      "content": "Price",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         5.012,
+         2.9164,
+         6.4866,
+         2.9164,
+         6.4937,
+         3.1562,
+         5.012,
+         3.1562
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 202,
+        "length": 5
+       }
+      ]
+     },
+     {
+      "kind": "columnHeader",
+      "rowIndex": 0,
+      "columnIndex": 3,
+      "content": "Amount",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         6.4866,
+         2.9164,
+         7.5732,
+         2.9164,
+         7.5803,
+         3.1562,
+         6.4937,
+         3.1562
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 208,
+        "length": 6
+       }
+      ]
+     },
+     {
+      "rowIndex": 1,
+      "columnIndex": 0,
+      "content": "Copy paper A4, 80gsm (box of 5 reams)",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         0.6797,
+         3.1562,
+         3.7772,
+         3.1562,
+         3.7772,
+         3.4806,
+         0.6797,
+         3.4806
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 215,
+        "length": 37
+       }
+      ]
+     },
+     {
+      "rowIndex": 1,
+      "columnIndex": 1,
+      "content": "1",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         3.7772,
+         3.1562,
+         5.012,
+         3.1562,
+         5.012,
+         3.4806,
+         3.7772,
+         3.4806
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 253,
+        "length": 1
+       }
+      ]
+     },
+     {
+      "rowIndex": 1,
+      "columnIndex": 2,
+      "content": "€24.50",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         5.012,
+         3.1562,
+         6.4937,
+         3.1562,
+         6.4937,
+         3.4806,
+         5.012,
+         3.4806
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 255,
+        "length": 6
+       }
+      ]
+     },
+     {
+      "rowIndex": 1,
+      "columnIndex": 3,
+      "content": "€24.50",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         6.4937,
+         3.1562,
+         7.5803,
+         3.1562,
+         7.5803,
+         3.4806,
+         6.4937,
+         3.4806
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 262,
+        "length": 6
+       }
+      ]
+     }
+    ],
+    "boundingRegions": [
+     {
+      "pageNumber": 1,
+      "polygon": [
+       0.7036,
+       2.9349,
+       7.5638,
+       2.9351,
+       7.5633,
+       3.492,
+       0.703,
+       3.4916
+      ]
+     }
+    ],
+    "spans": [
+     {
+      "offset": 186,
+      "length": 82
+     }
+    ]
+   },
+   {
+    "rowCount": 4,
+    "columnCount": 2,
+    "cells": [
+     {
+      "rowIndex": 0,
+      "columnIndex": 0,
+      "content": "Subtotal",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         4.6456,
+         3.6673,
+         6.2379,
+         3.673,
+         6.2379,
+         3.9296,
+         4.6399,
+         3.9239
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 269,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "rowIndex": 0,
+      "columnIndex": 1,
+      "content": "€24.50",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         6.2379,
+         3.673,
+         7.5562,
+         3.6787,
+         7.5562,
+         3.9296,
+         6.2379,
+         3.9296
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 278,
+        "length": 6
+       }
+      ]
+     },
+     {
+      "rowIndex": 1,
+      "columnIndex": 0,
+      "content": "Tax (5%)",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         4.6399,
+         3.9239,
+         6.2379,
+         3.9296,
+         6.2379,
+         4.2376,
+         4.6342,
+         4.2376
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 285,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "rowIndex": 1,
+      "columnIndex": 1,
+      "content": "€1.23",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         6.2379,
+         3.9296,
+         7.5562,
+         3.9296,
+         7.5619,
+         4.2433,
+         6.2379,
+         4.2376
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 294,
+        "length": 5
+       }
+      ]
+     },
+     {
+      "rowIndex": 2,
+      "columnIndex": 0,
+      "content": "Total",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         4.6342,
+         4.2376,
+         6.2379,
+         4.2376,
+         6.2379,
+         4.5399,
+         4.6342,
+         4.5342
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 300,
+        "length": 5
+       }
+      ]
+     },
+     {
+      "rowIndex": 2,
+      "columnIndex": 1,
+      "content": "€25.73",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         6.2379,
+         4.2376,
+         7.5619,
+         4.2433,
+         7.5619,
+         4.5399,
+         6.2379,
+         4.5399
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 306,
+        "length": 6
+       }
+      ]
+     },
+     {
+      "rowIndex": 3,
+      "columnIndex": 0,
+      "content": "Amount due",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         4.6342,
+         4.5342,
+         6.2379,
+         4.5399,
+         6.2379,
+         4.7794,
+         4.6285,
+         4.7794
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 313,
+        "length": 10
+       }
+      ]
+     },
+     {
+      "rowIndex": 3,
+      "columnIndex": 1,
+      "content": "€25.73",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         6.2379,
+         4.5399,
+         7.5619,
+         4.5399,
+         7.5676,
+         4.7794,
+         6.2379,
+         4.7794
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 324,
+        "length": 6
+       }
+      ]
+     }
+    ],
+    "boundingRegions": [
+     {
+      "pageNumber": 1,
+      "polygon": [
+       4.6601,
+       3.6893,
+       7.5523,
+       3.6882,
+       7.5536,
+       4.7623,
+       4.6612,
+       4.7631
+      ]
+     }
+    ],
+    "spans": [
+     {
+      "offset": 269,
+      "length": 61
+     }
+    ]
+   }
+  ],
+  "styles": [],
+  "documents": [
+   {
+    "docType": "invoice",
+    "boundingRegions": [
+     {
+      "pageNumber": 1,
+      "polygon": [
+       0,
+       0,
+       8.2639,
+       0,
+       8.2639,
+       11.6806,
+       0,
+       11.6806
+      ]
+     }
+    ],
+    "fields": {
+     "AmountDue": {
+      "type": "currency",
+      "valueCurrency": {
+       "currencySymbol": "€",
+       "amount": 25.73,
+       "currencyCode": "EUR"
+      },
+      "content": "€25.73",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         7.0621,
+         4.5984,
+         7.5048,
+         4.5993,
+         7.5048,
+         4.7344,
+         7.0617,
+         4.7348
+        ]
+       }
+      ],
+      "confidence": 0.982,
+      "spans": [
+       {
+        "offset": 324,
+        "length": 6
+       }
+      ]
+     },
+     "DueDate": {
+      "type": "date",
+      "valueDate": "2024-05-26",
+      "content": "May 26, 2024",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         6.7322,
+         2.0539,
+         7.6076,
+         2.0515,
+         7.608,
+         2.2143,
+         6.7326,
+         2.2167
+        ]
+       }
+      ],
+      "confidence": 0.938,
+      "spans": [
+       {
+        "offset": 153,
+        "length": 12
+       }
+      ]
+     },
+     "InvoiceDate": {
+      "type": "date",
+      "valueDate": "2024-04-11",
+      "content": "April 11, 2024",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         6.697,
+         1.8433,
+         7.5676,
+         1.8411,
+         7.568,
+         2.001,
+         6.6974,
+         2.0032
+        ]
+       }
+      ],
+      "confidence": 0.938,
+      "spans": [
+       {
+        "offset": 101,
+        "length": 14
+       }
+      ]
+     },
+     "InvoiceId": {
+      "type": "string",
+      "valueString": "INV-8588",
+      "content": "INV-8588",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         1.1948,
+         1.8467,
+         1.7806,
+         1.8437,
+         1.7806,
+         1.9901,
+         1.1948,
+         1.9924
+        ]
+       }
+      ],
+      "confidence": 0.982,
+      "spans": [
+       {
+        "offset": 78,
+        "length": 8
+       }
+      ]
+     },
+     "InvoiceTotal": {
+      "type": "currency",
+      "valueCurrency": {
+       "currencySymbol": "€",
+       "amount": 25.73,
+       "currencyCode": "EUR"
+      },
+      "content": "€25.73",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         7.0226,
+         4.3382,
+         7.5031,
+         4.3392,
+         7.5024,
+         4.4863,
+         7.0223,
+         4.4862
+        ]
+       }
+      ],
+      "confidence": 0.982,
+      "spans": [
+       {
+        "offset": 306,
+        "length": 6
+       }
+      ]
+     },
+     "Items": {
+      "type": "array",
+      "valueArray": [
+       {
+        "type": "object",
+        "valueObject": {
+         "Amount": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "€",
+           "amount": 24.5,
+           "currencyCode": "EUR"
+          },
+          "content": "€24.50",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             7.061,
+             3.2681,
+             7.5048,
+             3.2707,
+             7.5048,
+             3.4074,
+             7.0603,
+             3.4058
+            ]
+           }
+          ],
+          "confidence": 0.886,
+          "spans": [
+           {
+            "offset": 262,
+            "length": 6
+           }
+          ]
+         },
+         "Description": {
+          "type": "string",
+          "valueString": "Copy paper A4, 80gsm (box of 5 reams)",
+          "content": "Copy paper A4, 80gsm (box of 5 reams)",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             0.7555,
+             3.2625,
+             3.2416,
+             3.2597,
+             3.2418,
+             3.4333,
+             0.7557,
+             3.4361
+            ]
+           }
+          ],
+          "confidence": 0.719,
+          "spans": [
+           {
+            "offset": 215,
+            "length": 37
+           }
+          ]
+         },
+         "Quantity": {
+          "type": "number",
+          "valueNumber": 1,
+          "content": "1",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             4.4562,
+             3.2768,
+             4.52,
+             3.2778,
+             4.52,
+             3.3977,
+             4.4555,
+             3.3968
+            ]
+           }
+          ],
+          "confidence": 0.886,
+          "spans": [
+           {
+            "offset": 253,
+            "length": 1
+           }
+          ]
+         },
+         "UnitPrice": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "€",
+           "amount": 24.5,
+           "currencyCode": "EUR"
+          },
+          "content": "€24.50",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             5.4777,
+             3.2673,
+             5.924,
+             3.2692,
+             5.924,
+             3.4089,
+             5.4769,
+             3.4088
+            ]
+           }
+          ],
+          "confidence": 0.886,
+          "spans": [
+           {
+            "offset": 255,
+            "length": 6
+           }
+          ]
+         }
+        },
+        "content": "Copy paper A4, 80gsm (box of 5 reams)\n1\n€24.50\n€24.50",
+        "boundingRegions": [
+         {
+          "pageNumber": 1,
+          "polygon": [
+           0.7559,
+           3.2576,
+           7.5049,
+           3.2633,
+           7.5048,
+           3.4411,
+           0.7557,
+           3.4354
+          ]
+         }
+        ],
+        "confidence": 0.788,
+        "spans": [
+         {
+          "offset": 215,
+          "length": 53
+         }
+        ]
+       }
+      ]
+     },
+     "PurchaseOrder": {
+      "type": "string",
+      "valueString": "PO-66741",
+      "content": "PO-66741",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         6.9607,
+         2.2599,
+         7.5847,
+         2.2561,
+         7.5847,
+         2.4113,
+         6.9604,
+         2.4113
+        ]
+       }
+      ],
+      "confidence": 0.982,
+      "spans": [
+       {
+        "offset": 177,
+        "length": 8
+       }
+      ]
+     },
+     "SubTotal": {
+      "type": "currency",
+      "valueCurrency": {
+       "currencySymbol": "€",
+       "amount": 24.5,
+       "currencyCode": "EUR"
+      },
+      "content": "€24.50",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         7.0623,
+         3.7372,
+         7.503,
+         3.7384,
+         7.502,
+         3.876,
+         7.0619,
+         3.8752
+        ]
+       }
+      ],
+      "confidence": 0.982,
+      "spans": [
+       {
+        "offset": 278,
+        "length": 6
+       }
+      ]
+     },
+     "TotalTax": {
+      "type": "currency",
+      "valueCurrency": {
+       "currencySymbol": "€",
+       "amount": 1.23,
+       "currencyCode": "EUR"
+      },
+      "content": "€1.23",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         7.1389,
+         3.9877,
+         7.5048,
+         3.9897,
+         7.5048,
+         4.1264,
+         7.1388,
+         4.1257
+        ]
+       }
+      ],
+      "confidence": 0.982,
+      "spans": [
+       {
+        "offset": 294,
+        "length": 5
+       }
+      ]
+     },
+     "VendorAddress": {
+      "type": "address",
+      "content": "2-11-3 Shibuya, Tokyo 150-0002\nJP1234567890123",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         0.6951,
+         1.3238,
+         3.8523,
+         1.3173,
+         3.8526,
+         1.4781,
+         0.6954,
+         1.4846
+        ]
+       }
+      ],
+      "confidence": 0.575,
+      "spans": [
+       {
+        "offset": 21,
+        "length": 30
+       },
+       {
+        "offset": 54,
+        "length": 15
+       }
+      ],
+      "valueAddress": {
+       "houseNumber": "2-11-3",
+       "postalCode": "150-0002",
+       "city": "Tokyo",
+       "state": "JP1234567890123",
+       "streetAddress": "2-11-3",
+       "cityDistrict": "Shibuya"
+      }
+     },
+     "VendorAddressRecipient": {
+      "type": "string",
+      "valueString": "Sakura Design Agency",
+      "content": "Sakura Design Agency",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         0.7066,
+         0.8976,
+         3.8238,
+         0.9352,
+         3.8198,
+         1.269,
+         0.7026,
+         1.2314
+        ]
+       }
+      ],
+      "confidence": 0.926,
+      "spans": [
+       {
+        "offset": 0,
+        "length": 20
+       }
+      ]
+     },
+     "VendorName": {
+      "type": "string",
+      "valueString": "Sakura Design Agency",
+      "content": "Sakura Design Agency",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         0.7066,
+         0.8976,
+         3.8238,
+         0.9352,
+         3.8198,
+         1.269,
+         0.7026,
+         1.2314
+        ]
+       }
+      ],
+      "confidence": 0.926,
+      "spans": [
+       {
+        "offset": 0,
+        "length": 20
+       }
+      ]
+     }
+    },
+    "confidence": 1,
+    "spans": [
+     {
+      "offset": 0,
+      "length": 337
+     }
+    ]
+   }
+  ],
+  "contentFormat": "text"
+ }
+}

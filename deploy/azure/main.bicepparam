@@ -24,7 +24,7 @@ param postgresAllowAzureServices = true
 param keyVaultAdminPrincipalId = ''
 
 param azureDiEndpoint = 'https://example-docintel.cognitiveservices.azure.com/'
-param llmModel = 'gemini-2.5-flash'
+param llmModel = 'gemini-3.6-flash'
 param llmFallback = true
 param allowedOrigins = 'https://invoices.example.com'
 param confidenceThreshold = '0.8'

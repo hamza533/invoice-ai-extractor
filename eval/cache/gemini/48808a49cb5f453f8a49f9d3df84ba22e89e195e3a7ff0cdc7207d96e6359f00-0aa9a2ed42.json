@@ -1,0 +1,12 @@
+{
+ "latency_s": 20.55,
+ "model": "gemini-3.6-flash",
+ "input_tokens": 607,
+ "output_tokens": 19,
+ "values": {
+  "vendor_name": {
+   "value": "Northwind Office Supplies",
+   "confidence": 0.99
+  }
+ }
+}

@@ -86,7 +86,7 @@ param keyVaultAdminPrincipalType string = 'User'
 param azureDiEndpoint string
 
 @description('Gemini Flash model name (paid tier / Vertex AI for client data).')
-param llmModel string = 'gemini-2.5-flash'
+param llmModel string = 'gemini-3.6-flash'
 
 @description('Enable the LLM fallback.')
 param llmFallback bool = true

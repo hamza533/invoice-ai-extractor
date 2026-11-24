@@ -1,0 +1,2687 @@
+{
+ "latency_s": 10.353,
+ "analyzeResult": {
+  "apiVersion": "2024-11-30",
+  "modelId": "prebuilt-invoice",
+  "stringIndexType": "textElements",
+  "content": "Harbour Coffee Roasters\n12 Pier Road, Sydney NSW 2000 · AU51824753556\nInvoice A44387\nInvoice date: 21.09.2024\nFor: Nexus Corp Finance\nDue date: 05.11.2024\nDescription\nQty\nPrice\nAmount\nLaptop docking station\n1\nA$219.99\nA$219.99\nSingle-origin beans 1kg\n1E+1\nA$38.00\nA$380.00\nSubtotal\nA$599.99\nTax (8%)\nA$48.00\nTotal\nA$647.99\nAmount due\nA$647.99\nNet 45",
+  "pages": [
+   {
+    "pageNumber": 1,
+    "angle": 0.7766746878623962,
+    "width": 1273,
+    "height": 1776,
+    "unit": "pixel",
+    "words": [
+     {
+      "content": "Harbour",
+      "polygon": [
+       135,
+       139,
+       301,
+       142,
+       301,
+       186,
+       134,
+       183
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 0,
+       "length": 7
+      }
+     },
+     {
+      "content": "Coffee",
+      "polygon": [
+       315,
+       142,
+       448,
+       145,
+       447,
+       189,
+       314,
+       186
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 8,
+       "length": 6
+      }
+     },
+     {
+      "content": "Roasters",
+      "polygon": [
+       464,
+       146,
+       646,
+       150,
+       646,
+       192,
+       464,
+       189
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 15,
+       "length": 8
+      }
+     },
+     {
+      "content": "12",
+      "polygon": [
+       134,
+       200,
+       156,
+       200,
+       155,
+       225,
+       133,
+       224
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 24,
+       "length": 2
+      }
+     },
+     {
+      "content": "Pier",
+      "polygon": [
+       162,
+       201,
+       197,
+       201,
+       197,
+       226,
+       162,
+       225
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 27,
+       "length": 4
+      }
+     },
+     {
+      "content": "Road,",
+      "polygon": [
+       203,
+       201,
+       254,
+       202,
+       254,
+       227,
+       203,
+       226
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 32,
+       "length": 5
+      }
+     },
+     {
+      "content": "Sydney",
+      "polygon": [
+       261,
+       202,
+       327,
+       203,
+       326,
+       228,
+       261,
+       227
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 38,
+       "length": 6
+      }
+     },
+     {
+      "content": "NSW",
+      "polygon": [
+       333,
+       203,
+       378,
+       204,
+       378,
+       228,
+       332,
+       228
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 45,
+       "length": 3
+      }
+     },
+     {
+      "content": "2000",
+      "polygon": [
+       384,
+       204,
+       428,
+       205,
+       427,
+       229,
+       383,
+       228
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 49,
+       "length": 4
+      }
+     },
+     {
+      "content": "·",
+      "polygon": [
+       434,
+       205,
+       438,
+       205,
+       438,
+       229,
+       434,
+       229
+      ],
+      "confidence": 0.46,
+      "span": {
+       "offset": 54,
+       "length": 1
+      }
+     },
+     {
+      "content": "AU51824753556",
+      "polygon": [
+       445,
+       205,
+       595,
+       208,
+       595,
+       232,
+       444,
+       229
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 56,
+       "length": 13
+      }
+     },
+     {
+      "content": "Invoice",
+      "polygon": [
+       131,
+       280,
+       199,
+       280,
+       199,
+       303,
+       131,
+       302
+      ],
+      "confidence": 0.97,
+      "span": {
+       "offset": 70,
+       "length": 7
+      }
+     },
+     {
+      "content": "A44387",
+      "polygon": [
+       204,
+       281,
+       279,
+       281,
+       279,
+       303,
+       203,
+       303
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 78,
+       "length": 6
+      }
+     },
+     {
+      "content": "Invoice",
+      "polygon": [
+       936,
+       294,
+       1003,
+       295,
+       1003,
+       317,
+       936,
+       317
+      ],
+      "confidence": 0.952,
+      "span": {
+       "offset": 85,
+       "length": 7
+      }
+     },
+     {
+      "content": "date:",
+      "polygon": [
+       1009,
+       295,
+       1058,
+       295,
+       1058,
+       318,
+       1009,
+       317
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 93,
+       "length": 5
+      }
+     },
+     {
+      "content": "21.09.2024",
+      "polygon": [
+       1062,
+       296,
+       1168,
+       297,
+       1168,
+       319,
+       1062,
+       318
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 99,
+       "length": 10
+      }
+     },
+     {
+      "content": "For:",
+      "polygon": [
+       131,
+       313,
+       168,
+       313,
+       168,
+       337,
+       131,
+       337
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 110,
+       "length": 4
+      }
+     },
+     {
+      "content": "Nexus",
+      "polygon": [
+       175,
+       313,
+       234,
+       314,
+       234,
+       338,
+       175,
+       337
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 115,
+       "length": 5
+      }
+     },
+     {
+      "content": "Corp",
+      "polygon": [
+       240,
+       314,
+       285,
+       315,
+       284,
+       339,
+       239,
+       339
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 121,
+       "length": 4
+      }
+     },
+     {
+      "content": "Finance",
+      "polygon": [
+       292,
+       315,
+       367,
+       316,
+       367,
+       340,
+       291,
+       339
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 126,
+       "length": 7
+      }
+     },
+     {
+      "content": "Due",
+      "polygon": [
+       965,
+       326,
+       1004,
+       326,
+       1004,
+       349,
+       965,
+       348
+      ],
+      "confidence": 0.998,
+      "span": {
+       "offset": 134,
+       "length": 3
+      }
+     },
+     {
+      "content": "date:",
+      "polygon": [
+       1010,
+       326,
+       1055,
+       327,
+       1055,
+       349,
+       1010,
+       349
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 138,
+       "length": 5
+      }
+     },
+     {
+      "content": "05.11.2024",
+      "polygon": [
+       1062,
+       327,
+       1169,
+       328,
+       1169,
+       351,
+       1062,
+       349
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 144,
+       "length": 10
+      }
+     },
+     {
+      "content": "Description",
+      "polygon": [
+       137,
+       448,
+       239,
+       449,
+       239,
+       472,
+       137,
+       470
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 155,
+       "length": 11
+      }
+     },
+     {
+      "content": "Qty",
+      "polygon": [
+       673,
+       458,
+       707,
+       459,
+       707,
+       480,
+       673,
+       479
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 167,
+       "length": 3
+      }
+     },
+     {
+      "content": "Price",
+      "polygon": [
+       862,
+       461,
+       909,
+       462,
+       909,
+       482,
+       861,
+       481
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 171,
+       "length": 5
+      }
+     },
+     {
+      "content": "Amount",
+      "polygon": [
+       1082,
+       465,
+       1153,
+       466,
+       1153,
+       486,
+       1081,
+       485
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 177,
+       "length": 6
+      }
+     },
+     {
+      "content": "Laptop",
+      "polygon": [
+       136,
+       492,
+       201,
+       493,
+       201,
+       518,
+       136,
+       517
+      ],
+      "confidence": 0.998,
+      "span": {
+       "offset": 184,
+       "length": 6
+      }
+     },
+     {
+      "content": "docking",
+      "polygon": [
+       207,
+       493,
+       278,
+       494,
+       278,
+       519,
+       206,
+       518
+      ],
+      "confidence": 0.997,
+      "span": {
+       "offset": 191,
+       "length": 7
+      }
+     },
+     {
+      "content": "station",
+      "polygon": [
+       285,
+       494,
+       348,
+       494,
+       348,
+       520,
+       285,
+       519
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 199,
+       "length": 7
+      }
+     },
+     {
+      "content": "1",
+      "polygon": [
+       691,
+       503,
+       702,
+       503,
+       702,
+       522,
+       691,
+       522
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 207,
+       "length": 1
+      }
+     },
+     {
+      "content": "A$219.99",
+      "polygon": [
+       820,
+       504,
+       912,
+       505,
+       912,
+       528,
+       819,
+       526
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 209,
+       "length": 8
+      }
+     },
+     {
+      "content": "A$219.99",
+      "polygon": [
+       1058,
+       508,
+       1150,
+       509,
+       1150,
+       532,
+       1057,
+       531
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 218,
+       "length": 8
+      }
+     },
+     {
+      "content": "Single-origin",
+      "polygon": [
+       135,
+       533,
+       251,
+       536,
+       251,
+       561,
+       135,
+       559
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 227,
+       "length": 13
+      }
+     },
+     {
+      "content": "beans",
+      "polygon": [
+       258,
+       536,
+       315,
+       537,
+       315,
+       562,
+       258,
+       561
+      ],
+      "confidence": 0.997,
+      "span": {
+       "offset": 241,
+       "length": 5
+      }
+     },
+     {
+      "content": "1kg",
+      "polygon": [
+       322,
+       537,
+       356,
+       537,
+       356,
+       563,
+       321,
+       562
+      ],
+      "confidence": 0.999,
+      "span": {
+       "offset": 247,
+       "length": 3
+      }
+     },
+     {
+      "content": "1E+1",
+      "polygon": [
+       654,
+       543,
+       703,
+       543,
+       703,
+       565,
+       654,
+       565
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 251,
+       "length": 4
+      }
+     },
+     {
+      "content": "A$38.00",
+      "polygon": [
+       830,
+       546,
+       911,
+       548,
+       911,
+       570,
+       830,
+       569
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 256,
+       "length": 7
+      }
+     },
+     {
+      "content": "A$380.00",
+      "polygon": [
+       1056,
+       550,
+       1149,
+       552,
+       1149,
+       573,
+       1056,
+       573
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 264,
+       "length": 8
+      }
+     },
+     {
+      "content": "Subtotal",
+      "polygon": [
+       728,
+       616,
+       808,
+       616,
+       808,
+       638,
+       728,
+       637
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 273,
+       "length": 8
+      }
+     },
+     {
+      "content": "A$599.99",
+      "polygon": [
+       1056,
+       621,
+       1147,
+       623,
+       1147,
+       645,
+       1056,
+       644
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 282,
+       "length": 8
+      }
+     },
+     {
+      "content": "Tax",
+      "polygon": [
+       728,
+       653,
+       763,
+       653,
+       763,
+       676,
+       727,
+       676
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 291,
+       "length": 3
+      }
+     },
+     {
+      "content": "(8%)",
+      "polygon": [
+       770,
+       653,
+       814,
+       654,
+       814,
+       678,
+       770,
+       677
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 295,
+       "length": 4
+      }
+     },
+     {
+      "content": "A$48.00",
+      "polygon": [
+       1066,
+       659,
+       1146,
+       660,
+       1146,
+       682,
+       1066,
+       681
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 300,
+       "length": 7
+      }
+     },
+     {
+      "content": "Total",
+      "polygon": [
+       726,
+       706,
+       783,
+       707,
+       783,
+       730,
+       726,
+       729
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 308,
+       "length": 5
+      }
+     },
+     {
+      "content": "A$647.99",
+      "polygon": [
+       1045,
+       712,
+       1146,
+       713,
+       1146,
+       737,
+       1045,
+       736
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 314,
+       "length": 8
+      }
+     },
+     {
+      "content": "Amount",
+      "polygon": [
+       726,
+       745,
+       798,
+       746,
+       798,
+       768,
+       725,
+       767
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 323,
+       "length": 6
+      }
+     },
+     {
+      "content": "due",
+      "polygon": [
+       804,
+       746,
+       840,
+       746,
+       840,
+       768,
+       804,
+       768
+      ],
+      "confidence": 0.998,
+      "span": {
+       "offset": 330,
+       "length": 3
+      }
+     },
+     {
+      "content": "A$647.99",
+      "polygon": [
+       1053,
+       751,
+       1144,
+       752,
+       1144,
+       774,
+       1053,
+       773
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 334,
+       "length": 8
+      }
+     },
+     {
+      "content": "Net",
+      "polygon": [
+       121,
+       817,
+       154,
+       818,
+       154,
+       839,
+       121,
+       838
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 343,
+       "length": 3
+      }
+     },
+     {
+      "content": "45",
+      "polygon": [
+       159,
+       818,
+       183,
+       818,
+       183,
+       840,
+       159,
+       839
+      ],
+      "confidence": 0.997,
+      "span": {
+       "offset": 347,
+       "length": 2
+      }
+     }
+    ],
+    "lines": [
+     {
+      "content": "Harbour Coffee Roasters",
+      "polygon": [
+       135,
+       139,
+       646,
+       148,
+       646,
+       191,
+       134,
+       183
+      ],
+      "spans": [
+       {
+        "offset": 0,
+        "length": 23
+       }
+      ]
+     },
+     {
+      "content": "12 Pier Road, Sydney NSW 2000 · AU51824753556",
+      "polygon": [
+       134,
+       200,
+       595,
+       207,
+       595,
+       231,
+       133,
+       225
+      ],
+      "spans": [
+       {
+        "offset": 24,
+        "length": 45
+       }
+      ]
+     },
+     {
+      "content": "Invoice A44387",
+      "polygon": [
+       131,
+       280,
+       278,
+       281,
+       278,
+       303,
+       131,
+       302
+      ],
+      "spans": [
+       {
+        "offset": 70,
+        "length": 14
+       }
+      ]
+     },
+     {
+      "content": "Invoice date: 21.09.2024",
+      "polygon": [
+       936,
+       294,
+       1168,
+       297,
+       1168,
+       319,
+       936,
+       316
+      ],
+      "spans": [
+       {
+        "offset": 85,
+        "length": 24
+       }
+      ]
+     },
+     {
+      "content": "For: Nexus Corp Finance",
+      "polygon": [
+       131,
+       312,
+       366,
+       316,
+       366,
+       340,
+       131,
+       336
+      ],
+      "spans": [
+       {
+        "offset": 110,
+        "length": 23
+       }
+      ]
+     },
+     {
+      "content": "Due date: 05.11.2024",
+      "polygon": [
+       965,
+       326,
+       1168,
+       328,
+       1168,
+       351,
+       965,
+       349
+      ],
+      "spans": [
+       {
+        "offset": 134,
+        "length": 20
+       }
+      ]
+     },
+     {
+      "content": "Description",
+      "polygon": [
+       137,
+       448,
+       238,
+       449,
+       238,
+       472,
+       137,
+       470
+      ],
+      "spans": [
+       {
+        "offset": 155,
+        "length": 11
+       }
+      ]
+     },
+     {
+      "content": "Qty",
+      "polygon": [
+       673,
+       458,
+       706,
+       458,
+       706,
+       480,
+       672,
+       479
+      ],
+      "spans": [
+       {
+        "offset": 167,
+        "length": 3
+       }
+      ]
+     },
+     {
+      "content": "Price",
+      "polygon": [
+       862,
+       461,
+       909,
+       461,
+       909,
+       482,
+       861,
+       481
+      ],
+      "spans": [
+       {
+        "offset": 171,
+        "length": 5
+       }
+      ]
+     },
+     {
+      "content": "Amount",
+      "polygon": [
+       1082,
+       465,
+       1153,
+       466,
+       1153,
+       486,
+       1081,
+       485
+      ],
+      "spans": [
+       {
+        "offset": 177,
+        "length": 6
+       }
+      ]
+     },
+     {
+      "content": "Laptop docking station",
+      "polygon": [
+       136,
+       491,
+       348,
+       494,
+       347,
+       520,
+       136,
+       517
+      ],
+      "spans": [
+       {
+        "offset": 184,
+        "length": 22
+       }
+      ]
+     },
+     {
+      "content": "1",
+      "polygon": [
+       691,
+       502,
+       702,
+       503,
+       702,
+       522,
+       691,
+       522
+      ],
+      "spans": [
+       {
+        "offset": 207,
+        "length": 1
+       }
+      ]
+     },
+     {
+      "content": "A$219.99",
+      "polygon": [
+       820,
+       504,
+       911,
+       505,
+       911,
+       527,
+       819,
+       526
+      ],
+      "spans": [
+       {
+        "offset": 209,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "content": "A$219.99",
+      "polygon": [
+       1058,
+       508,
+       1149,
+       509,
+       1149,
+       532,
+       1057,
+       530
+      ],
+      "spans": [
+       {
+        "offset": 218,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "content": "Single-origin beans 1kg",
+      "polygon": [
+       135,
+       533,
+       356,
+       537,
+       355,
+       563,
+       135,
+       559
+      ],
+      "spans": [
+       {
+        "offset": 227,
+        "length": 23
+       }
+      ]
+     },
+     {
+      "content": "1E+1",
+      "polygon": [
+       654,
+       543,
+       702,
+       543,
+       702,
+       565,
+       654,
+       565
+      ],
+      "spans": [
+       {
+        "offset": 251,
+        "length": 4
+       }
+      ]
+     },
+     {
+      "content": "A$38.00",
+      "polygon": [
+       830,
+       546,
+       911,
+       547,
+       910,
+       570,
+       830,
+       569
+      ],
+      "spans": [
+       {
+        "offset": 256,
+        "length": 7
+       }
+      ]
+     },
+     {
+      "content": "A$380.00",
+      "polygon": [
+       1056,
+       550,
+       1148,
+       552,
+       1148,
+       574,
+       1056,
+       572
+      ],
+      "spans": [
+       {
+        "offset": 264,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "content": "Subtotal",
+      "polygon": [
+       728,
+       615,
+       807,
+       616,
+       807,
+       638,
+       728,
+       637
+      ],
+      "spans": [
+       {
+        "offset": 273,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "content": "A$599.99",
+      "polygon": [
+       1056,
+       621,
+       1147,
+       623,
+       1147,
+       645,
+       1055,
+       644
+      ],
+      "spans": [
+       {
+        "offset": 282,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "content": "Tax (8%)",
+      "polygon": [
+       728,
+       652,
+       814,
+       654,
+       814,
+       678,
+       727,
+       676
+      ],
+      "spans": [
+       {
+        "offset": 291,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "content": "A$48.00",
+      "polygon": [
+       1066,
+       659,
+       1146,
+       660,
+       1146,
+       682,
+       1066,
+       681
+      ],
+      "spans": [
+       {
+        "offset": 300,
+        "length": 7
+       }
+      ]
+     },
+     {
+      "content": "Total",
+      "polygon": [
+       726,
+       706,
+       783,
+       707,
+       783,
+       729,
+       726,
+       729
+      ],
+      "spans": [
+       {
+        "offset": 308,
+        "length": 5
+       }
+      ]
+     },
+     {
+      "content": "A$647.99",
+      "polygon": [
+       1045,
+       712,
+       1146,
+       713,
+       1146,
+       737,
+       1044,
+       736
+      ],
+      "spans": [
+       {
+        "offset": 314,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "content": "Amount due",
+      "polygon": [
+       726,
+       745,
+       840,
+       746,
+       840,
+       768,
+       725,
+       767
+      ],
+      "spans": [
+       {
+        "offset": 323,
+        "length": 10
+       }
+      ]
+     },
+     {
+      "content": "A$647.99",
+      "polygon": [
+       1053,
+       751,
+       1144,
+       751,
+       1143,
+       773,
+       1052,
+       772
+      ],
+      "spans": [
+       {
+        "offset": 334,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "content": "Net 45",
+      "polygon": [
+       121,
+       817,
+       183,
+       818,
+       182,
+       839,
+       121,
+       838
+      ],
+      "spans": [
+       {
+        "offset": 343,
+        "length": 6
+       }
+      ]
+     }
+    ],
+    "spans": [
+     {
+      "offset": 0,
+      "length": 349
+     }
+    ]
+   }
+  ],
+  "tables": [
+   {
+    "rowCount": 3,
+    "columnCount": 4,
+    "cells": [
+     {
+      "kind": "columnHeader",
+      "rowIndex": 0,
+      "columnIndex": 0,
+      "content": "Description",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         123,
+         430,
+         508,
+         437,
+         508,
+         482,
+         122,
+         475
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 155,
+        "length": 11
+       }
+      ]
+     },
+     {
+      "kind": "columnHeader",
+      "rowIndex": 0,
+      "columnIndex": 1,
+      "content": "Qty",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         508,
+         437,
+         762,
+         443,
+         762,
+         488,
+         508,
+         482
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 167,
+        "length": 3
+       }
+      ]
+     },
+     {
+      "kind": "columnHeader",
+      "rowIndex": 0,
+      "columnIndex": 2,
+      "content": "Price",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         762,
+         443,
+         984,
+         447,
+         984,
+         491,
+         762,
+         488
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 171,
+        "length": 5
+       }
+      ]
+     },
+     {
+      "kind": "columnHeader",
+      "rowIndex": 0,
+      "columnIndex": 3,
+      "content": "Amount",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         984,
+         447,
+         1163,
+         450,
+         1163,
+         494,
+         984,
+         491
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 177,
+        "length": 6
+       }
+      ]
+     },
+     {
+      "rowIndex": 1,
+      "columnIndex": 0,
+      "content": "Laptop docking station",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         122,
+         475,
+         508,
+         482,
+         507,
+         531,
+         122,
+         523
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 184,
+        "length": 22
+       }
+      ]
+     },
+     {
+      "rowIndex": 1,
+      "columnIndex": 1,
+      "content": "1",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         508,
+         482,
+         762,
+         488,
+         762,
+         536,
+         507,
+         531
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 207,
+        "length": 1
+       }
+      ]
+     },
+     {
+      "rowIndex": 1,
+      "columnIndex": 2,
+      "content": "A$219.99",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         762,
+         488,
+         984,
+         491,
+         984,
+         539,
+         762,
+         536
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 209,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "rowIndex": 1,
+      "columnIndex": 3,
+      "content": "A$219.99",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         984,
+         491,
+         1163,
+         494,
+         1163,
+         543,
+         984,
+         539
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 218,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "rowIndex": 2,
+      "columnIndex": 0,
+      "content": "Single-origin beans 1kg",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         122,
+         523,
+         507,
+         531,
+         507,
+         573,
+         121,
+         566
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 227,
+        "length": 23
+       }
+      ]
+     },
+     {
+      "rowIndex": 2,
+      "columnIndex": 1,
+      "content": "1E+1",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         507,
+         531,
+         762,
+         536,
+         762,
+         577,
+         507,
+         573
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 251,
+        "length": 4
+       }
+      ]
+     },
+     {
+      "rowIndex": 2,
+      "columnIndex": 2,
+      "content": "A$38.00",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         762,
+         536,
+         984,
+         539,
+         984,
+         581,
+         762,
+         577
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 256,
+        "length": 7
+       }
+      ]
+     },
+     {
+      "rowIndex": 2,
+      "columnIndex": 3,
+      "content": "A$380.00",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         984,
+         539,
+         1163,
+         543,
+         1162,
+         584,
+         984,
+         581
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 264,
+        "length": 8
+       }
+      ]
+     }
+    ],
+    "boundingRegions": [
+     {
+      "pageNumber": 1,
+      "polygon": [
+       126,
+       430,
+       1161,
+       438,
+       1160,
+       581,
+       125,
+       573
+      ]
+     }
+    ],
+    "spans": [
+     {
+      "offset": 155,
+      "length": 117
+     }
+    ]
+   },
+   {
+    "rowCount": 4,
+    "columnCount": 2,
+    "cells": [
+     {
+      "rowIndex": 0,
+      "columnIndex": 0,
+      "content": "Subtotal",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         715,
+         603,
+         940,
+         608,
+         940,
+         649,
+         714,
+         644
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 273,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "rowIndex": 0,
+      "columnIndex": 1,
+      "content": "A$599.99",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         940,
+         608,
+         1158,
+         612,
+         1158,
+         653,
+         940,
+         649
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 282,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "rowIndex": 1,
+      "columnIndex": 0,
+      "content": "Tax (8%)",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         714,
+         644,
+         940,
+         649,
+         939,
+         695,
+         714,
+         690
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 291,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "rowIndex": 1,
+      "columnIndex": 1,
+      "content": "A$48.00",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         940,
+         649,
+         1158,
+         653,
+         1158,
+         698,
+         939,
+         695
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 300,
+        "length": 7
+       }
+      ]
+     },
+     {
+      "rowIndex": 2,
+      "columnIndex": 0,
+      "content": "Total",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         714,
+         690,
+         939,
+         695,
+         939,
+         740,
+         713,
+         736
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 308,
+        "length": 5
+       }
+      ]
+     },
+     {
+      "rowIndex": 2,
+      "columnIndex": 1,
+      "content": "A$647.99",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         939,
+         695,
+         1158,
+         698,
+         1158,
+         744,
+         939,
+         740
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 314,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "rowIndex": 3,
+      "columnIndex": 0,
+      "content": "Amount due",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         713,
+         736,
+         939,
+         740,
+         939,
+         779,
+         713,
+         776
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 323,
+        "length": 10
+       }
+      ]
+     },
+     {
+      "rowIndex": 3,
+      "columnIndex": 1,
+      "content": "A$647.99",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         939,
+         740,
+         1158,
+         744,
+         1158,
+         782,
+         939,
+         779
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 334,
+        "length": 8
+       }
+      ]
+     }
+    ],
+    "boundingRegions": [
+     {
+      "pageNumber": 1,
+      "polygon": [
+       720,
+       609,
+       1157,
+       610,
+       1157,
+       776,
+       719,
+       775
+      ]
+     }
+    ],
+    "spans": [
+     {
+      "offset": 273,
+      "length": 69
+     }
+    ]
+   }
+  ],
+  "styles": [],
+  "documents": [
+   {
+    "docType": "invoice",
+    "boundingRegions": [
+     {
+      "pageNumber": 1,
+      "polygon": [
+       0,
+       0,
+       1273,
+       0,
+       1273,
+       1776,
+       0,
+       1776
+      ]
+     }
+    ],
+    "fields": {
+     "AmountDue": {
+      "type": "currency",
+      "valueCurrency": {
+       "currencySymbol": "A$",
+       "amount": 647.99,
+       "currencyCode": "AUD"
+      },
+      "content": "A$647.99",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         1053,
+         751,
+         1144,
+         752,
+         1144,
+         774,
+         1053,
+         773
+        ]
+       }
+      ],
+      "confidence": 0.987,
+      "spans": [
+       {
+        "offset": 334,
+        "length": 8
+       }
+      ]
+     },
+     "CustomerName": {
+      "type": "string",
+      "valueString": "Nexus Corp Finance",
+      "content": "Nexus Corp Finance",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         175,
+         313,
+         367,
+         316,
+         367,
+         341,
+         175,
+         338
+        ]
+       }
+      ],
+      "confidence": 0.402,
+      "spans": [
+       {
+        "offset": 115,
+        "length": 18
+       }
+      ]
+     },
+     "DueDate": {
+      "type": "date",
+      "valueDate": "2024-11-05",
+      "content": "05.11.2024",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         1062,
+         327,
+         1169,
+         328,
+         1169,
+         351,
+         1062,
+         349
+        ]
+       }
+      ],
+      "confidence": 0.988,
+      "spans": [
+       {
+        "offset": 144,
+        "length": 10
+       }
+      ]
+     },
+     "InvoiceDate": {
+      "type": "date",
+      "valueDate": "2024-09-21",
+      "content": "21.09.2024",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         1062,
+         296,
+         1168,
+         297,
+         1168,
+         319,
+         1062,
+         318
+        ]
+       }
+      ],
+      "confidence": 0.988,
+      "spans": [
+       {
+        "offset": 99,
+        "length": 10
+       }
+      ]
+     },
+     "InvoiceId": {
+      "type": "string",
+      "valueString": "A44387",
+      "content": "A44387",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         204,
+         281,
+         279,
+         281,
+         279,
+         303,
+         203,
+         303
+        ]
+       }
+      ],
+      "confidence": 0.987,
+      "spans": [
+       {
+        "offset": 78,
+        "length": 6
+       }
+      ]
+     },
+     "InvoiceTotal": {
+      "type": "currency",
+      "valueCurrency": {
+       "currencySymbol": "A$",
+       "amount": 647.99,
+       "currencyCode": "AUD"
+      },
+      "content": "A$647.99",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         1045,
+         712,
+         1146,
+         713,
+         1146,
+         737,
+         1045,
+         736
+        ]
+       }
+      ],
+      "confidence": 0.988,
+      "spans": [
+       {
+        "offset": 314,
+        "length": 8
+       }
+      ]
+     },
+     "Items": {
+      "type": "array",
+      "valueArray": [
+       {
+        "type": "object",
+        "valueObject": {
+         "Amount": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "A$",
+           "amount": 219.99,
+           "currencyCode": "AUD"
+          },
+          "content": "A$219.99",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             1058,
+             508,
+             1150,
+             509,
+             1150,
+             532,
+             1057,
+             531
+            ]
+           }
+          ],
+          "confidence": 0.949,
+          "spans": [
+           {
+            "offset": 218,
+            "length": 8
+           }
+          ]
+         },
+         "Description": {
+          "type": "string",
+          "valueString": "Laptop docking station",
+          "content": "Laptop docking station",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             136,
+             491,
+             348,
+             494,
+             348,
+             520,
+             136,
+             517
+            ]
+           }
+          ],
+          "confidence": 0.938,
+          "spans": [
+           {
+            "offset": 184,
+            "length": 22
+           }
+          ]
+         },
+         "Quantity": {
+          "type": "number",
+          "valueNumber": 1,
+          "content": "1",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             691,
+             503,
+             702,
+             503,
+             702,
+             522,
+             691,
+             522
+            ]
+           }
+          ],
+          "confidence": 0.948,
+          "spans": [
+           {
+            "offset": 207,
+            "length": 1
+           }
+          ]
+         },
+         "UnitPrice": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "A$",
+           "amount": 219.99,
+           "currencyCode": "AUD"
+          },
+          "content": "A$219.99",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             820,
+             504,
+             912,
+             505,
+             912,
+             528,
+             819,
+             526
+            ]
+           }
+          ],
+          "confidence": 0.949,
+          "spans": [
+           {
+            "offset": 209,
+            "length": 8
+           }
+          ]
+         }
+        },
+        "content": "Laptop docking station\n1\nA$219.99\nA$219.99",
+        "boundingRegions": [
+         {
+          "pageNumber": 1,
+          "polygon": [
+           136,
+           491,
+           1150,
+           505,
+           1150,
+           532,
+           136,
+           518
+          ]
+         }
+        ],
+        "confidence": 0.955,
+        "spans": [
+         {
+          "offset": 184,
+          "length": 42
+         }
+        ]
+       },
+       {
+        "type": "object",
+        "valueObject": {
+         "Amount": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "A$",
+           "amount": 380.0,
+           "currencyCode": "AUD"
+          },
+          "content": "A$380.00",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             1056,
+             550,
+             1149,
+             552,
+             1149,
+             573,
+             1056,
+             573
+            ]
+           }
+          ],
+          "confidence": 0.949,
+          "spans": [
+           {
+            "offset": 264,
+            "length": 8
+           }
+          ]
+         },
+         "Description": {
+          "type": "string",
+          "valueString": "Single-origin beans 1kg",
+          "content": "Single-origin beans 1kg",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             135,
+             533,
+             356,
+             537,
+             356,
+             563,
+             135,
+             559
+            ]
+           }
+          ],
+          "confidence": 0.938,
+          "spans": [
+           {
+            "offset": 227,
+            "length": 23
+           }
+          ]
+         },
+         "Quantity": {
+          "type": "number",
+          "valueNumber": 1,
+          "content": "1E+1",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             654,
+             543,
+             703,
+             543,
+             703,
+             565,
+             654,
+             565
+            ]
+           }
+          ],
+          "confidence": 0.948,
+          "spans": [
+           {
+            "offset": 251,
+            "length": 4
+           }
+          ]
+         },
+         "UnitPrice": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "A$",
+           "amount": 38.0,
+           "currencyCode": "AUD"
+          },
+          "content": "A$38.00",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             830,
+             546,
+             911,
+             548,
+             911,
+             570,
+             830,
+             569
+            ]
+           }
+          ],
+          "confidence": 0.949,
+          "spans": [
+           {
+            "offset": 256,
+            "length": 7
+           }
+          ]
+         }
+        },
+        "content": "Single-origin beans 1kg\n1E+1\nA$38.00\nA$380.00",
+        "boundingRegions": [
+         {
+          "pageNumber": 1,
+          "polygon": [
+           135,
+           533,
+           1149,
+           551,
+           1149,
+           577,
+           135,
+           559
+          ]
+         }
+        ],
+        "confidence": 0.955,
+        "spans": [
+         {
+          "offset": 227,
+          "length": 45
+         }
+        ]
+       }
+      ]
+     },
+     "SubTotal": {
+      "type": "currency",
+      "valueCurrency": {
+       "currencySymbol": "A$",
+       "amount": 599.99,
+       "currencyCode": "AUD"
+      },
+      "content": "A$599.99",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         1056,
+         621,
+         1147,
+         623,
+         1147,
+         645,
+         1056,
+         644
+        ]
+       }
+      ],
+      "confidence": 0.989,
+      "spans": [
+       {
+        "offset": 282,
+        "length": 8
+       }
+      ]
+     },
+     "TotalTax": {
+      "type": "currency",
+      "valueCurrency": {
+       "currencySymbol": "A$",
+       "amount": 48.0,
+       "currencyCode": "AUD"
+      },
+      "content": "A$48.00",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         1066,
+         659,
+         1146,
+         660,
+         1146,
+         682,
+         1066,
+         681
+        ]
+       }
+      ],
+      "confidence": 0.988,
+      "spans": [
+       {
+        "offset": 300,
+        "length": 7
+       }
+      ]
+     },
+     "VendorAddress": {
+      "type": "address",
+      "content": "12 Pier Road, Sydney NSW 2000\nAU51824753556",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         133,
+         199,
+         595,
+         208,
+         595,
+         234,
+         133,
+         225
+        ]
+       }
+      ],
+      "confidence": 0.684,
+      "spans": [
+       {
+        "offset": 24,
+        "length": 29
+       },
+       {
+        "offset": 56,
+        "length": 13
+       }
+      ],
+      "valueAddress": {
+       "houseNumber": "12",
+       "road": "Pier Road",
+       "postalCode": "2000\nAU51824753556",
+       "city": "Sydney",
+       "state": "NSW",
+       "streetAddress": "12 Pier Road"
+      }
+     },
+     "VendorAddressRecipient": {
+      "type": "string",
+      "valueString": "Harbour Coffee Roasters",
+      "content": "Harbour Coffee Roasters",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         135,
+         139,
+         647,
+         148,
+         646,
+         193,
+         134,
+         183
+        ]
+       }
+      ],
+      "confidence": 0.657,
+      "spans": [
+       {
+        "offset": 0,
+        "length": 23
+       }
+      ]
+     },
+     "VendorName": {
+      "type": "string",
+      "valueString": "Harbour Coffee Roasters",
+      "content": "Harbour Coffee Roasters",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         135,
+         139,
+         647,
+         148,
+         646,
+         193,
+         134,
+         183
+        ]
+       }
+      ],
+      "confidence": 0.657,
+      "spans": [
+       {
+        "offset": 0,
+        "length": 23
+       }
+      ]
+     }
+    },
+    "confidence": 1,
+    "spans": [
+     {
+      "offset": 0,
+      "length": 349
+     }
+    ]
+   }
+  ],
+  "contentFormat": "text"
+ }
+}

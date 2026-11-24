@@ -62,7 +62,7 @@ This file is the human-readable contract the UI is built against. Keep both in s
                    "user_email": "reviewer@example.com", "created_at": "..."}],
   "exports": [ExportRecord],
   "threshold": 0.8,
-  "models": {"ocr": "Azure Document Intelligence prebuilt-invoice", "llm": "gemini-2.5-flash"},
+  "models": {"ocr": "Azure Document Intelligence prebuilt-invoice", "llm": "gemini-3.6-flash"},
   "reject_reason": null
 }
 ```
@@ -109,7 +109,7 @@ This file is the human-readable contract the UI is built against. Keep both in s
   "google_sheet_id": "…", "webhook_url": "https://…",
   "integrations": {"azure": true, "llm": true, "sheets": false, "webhook": true},
   "demo_mode": false, "storage_backend": "local", "worker_mode": "embedded",
-  "retention_days": 2555, "llm_model": "gemini-2.5-flash"
+  "retention_days": 2555, "llm_model": "gemini-3.6-flash"
 }
 ```
 - `PUT /settings` (admin; `403` for reviewers and in demo mode) — partial update of `confidence_threshold` (0.5–0.99), `auto_approve`, `llm_fallback`, `rules`, `google_sheet_id`, `webhook_url`. Returns the full settings. Changing `confidence_threshold` recounts `flagged_fields` for documents in review.

@@ -1,0 +1,4937 @@
+{
+ "latency_s": 20.821,
+ "analyzeResult": {
+  "apiVersion": "2024-11-30",
+  "modelId": "prebuilt-invoice",
+  "stringIndexType": "textElements",
+  "content": "INVOICE\nNorthwind Office Supplies\nNo. INV-7614\n1200 Harbor Way, Seattle, WA 98101\nInvoice date: 2024-11-17\nVAT/Tax No. US-91-4410023\nDue date: 2024-12-17\nPO number: PO-61590\nCustomer: Nexus Corp Finance\nItem\nQuantity\nRate\nLine total\nLawn maintenance visit\n1E+1\nA$95.00\nA$950.00\nLaptop docking station\n2\nA$219.99\nA$439.98\nFuel surcharge & handling\n5\nA$400.00\nA$2,000.00\nBrand identity workshop (half day)\n2\nA$1,250.00\nA$2,500.00\nBusiness cards, 500 pcs\n2\nA$68.00\nA$136.00\nManaged VPS hosting - monthly\n5\nA$189.00\nA$945.00\nSubtotal\nA$6,970.98\nVAT (5%)\nA$348.55\nTotal\nA$7,319.53\nAmount due\nA$7,319.53\nTerms: Net 30. Thank you for your business.",
+  "pages": [
+   {
+    "pageNumber": 1,
+    "angle": 0.8669921159744263,
+    "width": 1283,
+    "height": 1784,
+    "unit": "pixel",
+    "words": [
+     {
+      "content": "INVOICE",
+      "polygon": [
+       531,
+       152,
+       806,
+       156,
+       806,
+       198,
+       531,
+       192
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 0,
+       "length": 7
+      }
+     },
+     {
+      "content": "Northwind",
+      "polygon": [
+       140,
+       253,
+       258,
+       256,
+       257,
+       282,
+       139,
+       279
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 8,
+       "length": 9
+      }
+     },
+     {
+      "content": "Office",
+      "polygon": [
+       265,
+       256,
+       330,
+       257,
+       330,
+       284,
+       264,
+       283
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 18,
+       "length": 6
+      }
+     },
+     {
+      "content": "Supplies",
+      "polygon": [
+       336,
+       258,
+       429,
+       260,
+       429,
+       287,
+       335,
+       285
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 25,
+       "length": 8
+      }
+     },
+     {
+      "content": "No.",
+      "polygon": [
+       1048,
+       278,
+       1080,
+       278,
+       1080,
+       299,
+       1048,
+       299
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 34,
+       "length": 3
+      }
+     },
+     {
+      "content": "INV-7614",
+      "polygon": [
+       1086,
+       278,
+       1179,
+       280,
+       1179,
+       301,
+       1086,
+       299
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 38,
+       "length": 8
+      }
+     },
+     {
+      "content": "1200",
+      "polygon": [
+       142,
+       288,
+       185,
+       289,
+       185,
+       313,
+       141,
+       312
+      ],
+      "confidence": 0.989,
+      "span": {
+       "offset": 47,
+       "length": 4
+      }
+     },
+     {
+      "content": "Harbor",
+      "polygon": [
+       191,
+       289,
+       253,
+       291,
+       252,
+       315,
+       190,
+       314
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 52,
+       "length": 6
+      }
+     },
+     {
+      "content": "Way,",
+      "polygon": [
+       258,
+       291,
+       304,
+       292,
+       304,
+       316,
+       258,
+       315
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 59,
+       "length": 4
+      }
+     },
+     {
+      "content": "Seattle,",
+      "polygon": [
+       310,
+       292,
+       375,
+       293,
+       374,
+       318,
+       310,
+       316
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 64,
+       "length": 8
+      }
+     },
+     {
+      "content": "WA",
+      "polygon": [
+       380,
+       293,
+       417,
+       294,
+       416,
+       318,
+       380,
+       318
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 73,
+       "length": 2
+      }
+     },
+     {
+      "content": "98101",
+      "polygon": [
+       422,
+       294,
+       476,
+       295,
+       476,
+       319,
+       422,
+       318
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 76,
+       "length": 5
+      }
+     },
+     {
+      "content": "Invoice",
+      "polygon": [
+       956,
+       308,
+       1024,
+       309,
+       1024,
+       332,
+       956,
+       331
+      ],
+      "confidence": 0.988,
+      "span": {
+       "offset": 82,
+       "length": 7
+      }
+     },
+     {
+      "content": "date:",
+      "polygon": [
+       1030,
+       309,
+       1071,
+       310,
+       1071,
+       333,
+       1029,
+       332
+      ],
+      "confidence": 0.986,
+      "span": {
+       "offset": 90,
+       "length": 5
+      }
+     },
+     {
+      "content": "2024-11-17",
+      "polygon": [
+       1077,
+       310,
+       1180,
+       312,
+       1180,
+       335,
+       1076,
+       333
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 96,
+       "length": 10
+      }
+     },
+     {
+      "content": "VAT/Tax",
+      "polygon": [
+       139,
+       322,
+       225,
+       324,
+       225,
+       347,
+       139,
+       345
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 107,
+       "length": 7
+      }
+     },
+     {
+      "content": "No.",
+      "polygon": [
+       231,
+       324,
+       262,
+       325,
+       262,
+       348,
+       231,
+       347
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 115,
+       "length": 3
+      }
+     },
+     {
+      "content": "US-91-4410023",
+      "polygon": [
+       268,
+       325,
+       411,
+       328,
+       411,
+       351,
+       268,
+       348
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 119,
+       "length": 13
+      }
+     },
+     {
+      "content": "Due",
+      "polygon": [
+       981,
+       343,
+       1019,
+       344,
+       1019,
+       366,
+       981,
+       365
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 133,
+       "length": 3
+      }
+     },
+     {
+      "content": "date:",
+      "polygon": [
+       1025,
+       344,
+       1067,
+       345,
+       1066,
+       366,
+       1024,
+       366
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 137,
+       "length": 5
+      }
+     },
+     {
+      "content": "2024-12-17",
+      "polygon": [
+       1073,
+       345,
+       1177,
+       346,
+       1177,
+       368,
+       1073,
+       366
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 143,
+       "length": 10
+      }
+     },
+     {
+      "content": "PO",
+      "polygon": [
+       961,
+       375,
+       986,
+       376,
+       985,
+       398,
+       961,
+       398
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 154,
+       "length": 2
+      }
+     },
+     {
+      "content": "number:",
+      "polygon": [
+       993,
+       376,
+       1068,
+       377,
+       1068,
+       400,
+       993,
+       398
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 157,
+       "length": 7
+      }
+     },
+     {
+      "content": "PO-61590",
+      "polygon": [
+       1075,
+       377,
+       1167,
+       379,
+       1167,
+       402,
+       1074,
+       400
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 165,
+       "length": 8
+      }
+     },
+     {
+      "content": "Customer:",
+      "polygon": [
+       137,
+       426,
+       232,
+       428,
+       232,
+       453,
+       136,
+       450
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 174,
+       "length": 9
+      }
+     },
+     {
+      "content": "Nexus",
+      "polygon": [
+       238,
+       428,
+       297,
+       430,
+       296,
+       454,
+       238,
+       453
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 184,
+       "length": 5
+      }
+     },
+     {
+      "content": "Corp",
+      "polygon": [
+       303,
+       430,
+       350,
+       431,
+       349,
+       456,
+       302,
+       455
+      ],
+      "confidence": 0.989,
+      "span": {
+       "offset": 190,
+       "length": 4
+      }
+     },
+     {
+      "content": "Finance",
+      "polygon": [
+       355,
+       431,
+       429,
+       432,
+       429,
+       458,
+       354,
+       456
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 195,
+       "length": 7
+      }
+     },
+     {
+      "content": "Item",
+      "polygon": [
+       143,
+       508,
+       186,
+       510,
+       185,
+       528,
+       142,
+       527
+      ],
+      "confidence": 0.988,
+      "span": {
+       "offset": 203,
+       "length": 4
+      }
+     },
+     {
+      "content": "Quantity",
+      "polygon": [
+       645,
+       520,
+       722,
+       521,
+       722,
+       544,
+       645,
+       542
+      ],
+      "confidence": 0.976,
+      "span": {
+       "offset": 208,
+       "length": 8
+      }
+     },
+     {
+      "content": "Rate",
+      "polygon": [
+       880,
+       526,
+       922,
+       527,
+       922,
+       545,
+       879,
+       544
+      ],
+      "confidence": 0.987,
+      "span": {
+       "offset": 217,
+       "length": 4
+      }
+     },
+     {
+      "content": "Line",
+      "polygon": [
+       1080,
+       529,
+       1119,
+       530,
+       1119,
+       550,
+       1079,
+       550
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 222,
+       "length": 4
+      }
+     },
+     {
+      "content": "total",
+      "polygon": [
+       1124,
+       531,
+       1165,
+       531,
+       1165,
+       551,
+       1124,
+       550
+      ],
+      "confidence": 0.912,
+      "span": {
+       "offset": 227,
+       "length": 5
+      }
+     },
+     {
+      "content": "Lawn",
+      "polygon": [
+       141,
+       552,
+       190,
+       553,
+       190,
+       576,
+       140,
+       575
+      ],
+      "confidence": 0.99,
+      "span": {
+       "offset": 233,
+       "length": 4
+      }
+     },
+     {
+      "content": "maintenance",
+      "polygon": [
+       196,
+       554,
+       301,
+       556,
+       301,
+       578,
+       196,
+       576
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 238,
+       "length": 11
+      }
+     },
+     {
+      "content": "visit",
+      "polygon": [
+       307,
+       556,
+       344,
+       556,
+       344,
+       578,
+       306,
+       578
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 250,
+       "length": 5
+      }
+     },
+     {
+      "content": "1E+1",
+      "polygon": [
+       664,
+       566,
+       708,
+       566,
+       708,
+       586,
+       664,
+       585
+      ],
+      "confidence": 0.948,
+      "span": {
+       "offset": 256,
+       "length": 4
+      }
+     },
+     {
+      "content": "A$95.00",
+      "polygon": [
+       843,
+       570,
+       919,
+       571,
+       919,
+       591,
+       843,
+       590
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 261,
+       "length": 7
+      }
+     },
+     {
+      "content": "A$950.00",
+      "polygon": [
+       1071,
+       575,
+       1156,
+       577,
+       1156,
+       597,
+       1070,
+       596
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 269,
+       "length": 8
+      }
+     },
+     {
+      "content": "Laptop",
+      "polygon": [
+       140,
+       594,
+       202,
+       595,
+       201,
+       619,
+       140,
+       618
+      ],
+      "confidence": 0.997,
+      "span": {
+       "offset": 278,
+       "length": 6
+      }
+     },
+     {
+      "content": "docking",
+      "polygon": [
+       207,
+       595,
+       274,
+       597,
+       273,
+       621,
+       206,
+       619
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 285,
+       "length": 7
+      }
+     },
+     {
+      "content": "station",
+      "polygon": [
+       279,
+       597,
+       336,
+       598,
+       336,
+       621,
+       278,
+       621
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 293,
+       "length": 7
+      }
+     },
+     {
+      "content": "2",
+      "polygon": [
+       695,
+       608,
+       708,
+       608,
+       708,
+       625,
+       695,
+       625
+      ],
+      "confidence": 0.989,
+      "span": {
+       "offset": 301,
+       "length": 1
+      }
+     },
+     {
+      "content": "A$219.99",
+      "polygon": [
+       832,
+       611,
+       917,
+       612,
+       917,
+       632,
+       832,
+       631
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 303,
+       "length": 8
+      }
+     },
+     {
+      "content": "A$439.98",
+      "polygon": [
+       1069,
+       617,
+       1155,
+       618,
+       1155,
+       638,
+       1069,
+       637
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 312,
+       "length": 8
+      }
+     },
+     {
+      "content": "Fuel",
+      "polygon": [
+       140,
+       635,
+       178,
+       636,
+       177,
+       661,
+       139,
+       660
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 321,
+       "length": 4
+      }
+     },
+     {
+      "content": "surcharge",
+      "polygon": [
+       184,
+       636,
+       265,
+       638,
+       264,
+       663,
+       184,
+       661
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 326,
+       "length": 9
+      }
+     },
+     {
+      "content": "&",
+      "polygon": [
+       270,
+       638,
+       285,
+       638,
+       284,
+       663,
+       270,
+       663
+      ],
+      "confidence": 0.989,
+      "span": {
+       "offset": 336,
+       "length": 1
+      }
+     },
+     {
+      "content": "handling",
+      "polygon": [
+       291,
+       639,
+       366,
+       641,
+       366,
+       665,
+       290,
+       663
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 338,
+       "length": 8
+      }
+     },
+     {
+      "content": "5",
+      "polygon": [
+       695,
+       650,
+       706,
+       650,
+       706,
+       668,
+       695,
+       667
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 347,
+       "length": 1
+      }
+     },
+     {
+      "content": "A$400.00",
+      "polygon": [
+       831,
+       653,
+       917,
+       654,
+       916,
+       674,
+       831,
+       673
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 349,
+       "length": 8
+      }
+     },
+     {
+      "content": "A$2,000.00",
+      "polygon": [
+       1053,
+       658,
+       1154,
+       660,
+       1154,
+       680,
+       1053,
+       679
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 358,
+       "length": 10
+      }
+     },
+     {
+      "content": "Brand",
+      "polygon": [
+       139,
+       677,
+       189,
+       678,
+       188,
+       703,
+       139,
+       702
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 369,
+       "length": 5
+      }
+     },
+     {
+      "content": "identity",
+      "polygon": [
+       194,
+       678,
+       260,
+       679,
+       260,
+       705,
+       193,
+       703
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 375,
+       "length": 8
+      }
+     },
+     {
+      "content": "workshop",
+      "polygon": [
+       266,
+       680,
+       348,
+       681,
+       347,
+       707,
+       265,
+       705
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 384,
+       "length": 8
+      }
+     },
+     {
+      "content": "(half",
+      "polygon": [
+       353,
+       682,
+       391,
+       682,
+       391,
+       708,
+       352,
+       707
+      ],
+      "confidence": 0.973,
+      "span": {
+       "offset": 393,
+       "length": 5
+      }
+     },
+     {
+      "content": "day)",
+      "polygon": [
+       396,
+       682,
+       436,
+       683,
+       435,
+       709,
+       396,
+       708
+      ],
+      "confidence": 0.989,
+      "span": {
+       "offset": 399,
+       "length": 4
+      }
+     },
+     {
+      "content": "2",
+      "polygon": [
+       693,
+       691,
+       706,
+       692,
+       706,
+       710,
+       693,
+       709
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 404,
+       "length": 1
+      }
+     },
+     {
+      "content": "A$1,250.00",
+      "polygon": [
+       814,
+       694,
+       916,
+       696,
+       915,
+       717,
+       814,
+       715
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 406,
+       "length": 10
+      }
+     },
+     {
+      "content": "A$2,500.00",
+      "polygon": [
+       1052,
+       701,
+       1154,
+       702,
+       1153,
+       722,
+       1052,
+       721
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 417,
+       "length": 10
+      }
+     },
+     {
+      "content": "Business",
+      "polygon": [
+       138,
+       718,
+       214,
+       720,
+       213,
+       744,
+       137,
+       742
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 428,
+       "length": 8
+      }
+     },
+     {
+      "content": "cards,",
+      "polygon": [
+       219,
+       720,
+       268,
+       722,
+       267,
+       745,
+       218,
+       744
+      ],
+      "confidence": 0.983,
+      "span": {
+       "offset": 437,
+       "length": 6
+      }
+     },
+     {
+      "content": "500",
+      "polygon": [
+       273,
+       722,
+       302,
+       722,
+       302,
+       746,
+       273,
+       745
+      ],
+      "confidence": 0.997,
+      "span": {
+       "offset": 444,
+       "length": 3
+      }
+     },
+     {
+      "content": "pcs",
+      "polygon": [
+       307,
+       722,
+       339,
+       723,
+       339,
+       747,
+       306,
+       746
+      ],
+      "confidence": 0.963,
+      "span": {
+       "offset": 448,
+       "length": 3
+      }
+     },
+     {
+      "content": "2",
+      "polygon": [
+       692,
+       733,
+       705,
+       733,
+       705,
+       751,
+       692,
+       750
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 452,
+       "length": 1
+      }
+     },
+     {
+      "content": "A$68.00",
+      "polygon": [
+       839,
+       736,
+       915,
+       737,
+       915,
+       757,
+       839,
+       757
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 454,
+       "length": 7
+      }
+     },
+     {
+      "content": "A$136.00",
+      "polygon": [
+       1066,
+       742,
+       1153,
+       743,
+       1153,
+       763,
+       1066,
+       762
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 462,
+       "length": 8
+      }
+     },
+     {
+      "content": "Managed",
+      "polygon": [
+       136,
+       760,
+       216,
+       762,
+       215,
+       787,
+       136,
+       785
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 471,
+       "length": 7
+      }
+     },
+     {
+      "content": "VPS",
+      "polygon": [
+       221,
+       762,
+       257,
+       763,
+       256,
+       788,
+       221,
+       787
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 479,
+       "length": 3
+      }
+     },
+     {
+      "content": "hosting",
+      "polygon": [
+       261,
+       763,
+       326,
+       765,
+       325,
+       789,
+       261,
+       788
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 483,
+       "length": 7
+      }
+     },
+     {
+      "content": "-",
+      "polygon": [
+       331,
+       765,
+       338,
+       765,
+       338,
+       789,
+       331,
+       789
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 491,
+       "length": 1
+      }
+     },
+     {
+      "content": "monthly",
+      "polygon": [
+       344,
+       765,
+       414,
+       766,
+       414,
+       791,
+       343,
+       790
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 493,
+       "length": 7
+      }
+     },
+     {
+      "content": "5",
+      "polygon": [
+       691,
+       775,
+       704,
+       775,
+       704,
+       793,
+       691,
+       792
+      ],
+      "confidence": 0.989,
+      "span": {
+       "offset": 501,
+       "length": 1
+      }
+     },
+     {
+      "content": "A$189.00",
+      "polygon": [
+       828,
+       778,
+       914,
+       779,
+       914,
+       799,
+       828,
+       798
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 503,
+       "length": 8
+      }
+     },
+     {
+      "content": "A$945.00",
+      "polygon": [
+       1065,
+       784,
+       1152,
+       785,
+       1152,
+       805,
+       1065,
+       804
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 512,
+       "length": 8
+      }
+     },
+     {
+      "content": "Subtotal",
+      "polygon": [
+       729,
+       846,
+       801,
+       847,
+       801,
+       868,
+       729,
+       867
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 521,
+       "length": 8
+      }
+     },
+     {
+      "content": "A$6,970.98",
+      "polygon": [
+       1049,
+       854,
+       1150,
+       855,
+       1150,
+       876,
+       1049,
+       875
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 530,
+       "length": 10
+      }
+     },
+     {
+      "content": "VAT",
+      "polygon": [
+       729,
+       882,
+       773,
+       884,
+       772,
+       905,
+       729,
+       904
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 541,
+       "length": 3
+      }
+     },
+     {
+      "content": "(5%)",
+      "polygon": [
+       777,
+       884,
+       820,
+       885,
+       820,
+       907,
+       777,
+       906
+      ],
+      "confidence": 0.977,
+      "span": {
+       "offset": 545,
+       "length": 4
+      }
+     },
+     {
+      "content": "A$348.55",
+      "polygon": [
+       1063,
+       891,
+       1149,
+       893,
+       1149,
+       913,
+       1063,
+       912
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 550,
+       "length": 8
+      }
+     },
+     {
+      "content": "Total",
+      "polygon": [
+       727,
+       937,
+       783,
+       937,
+       783,
+       959,
+       727,
+       958
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 559,
+       "length": 5
+      }
+     },
+     {
+      "content": "A$7,319.53",
+      "polygon": [
+       1036,
+       944,
+       1148,
+       946,
+       1148,
+       968,
+       1036,
+       967
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 565,
+       "length": 10
+      }
+     },
+     {
+      "content": "Amount",
+      "polygon": [
+       727,
+       976,
+       796,
+       977,
+       796,
+       997,
+       727,
+       996
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 576,
+       "length": 6
+      }
+     },
+     {
+      "content": "due",
+      "polygon": [
+       801,
+       977,
+       833,
+       977,
+       833,
+       997,
+       801,
+       997
+      ],
+      "confidence": 0.997,
+      "span": {
+       "offset": 583,
+       "length": 3
+      }
+     },
+     {
+      "content": "A$7,319.53",
+      "polygon": [
+       1046,
+       983,
+       1146,
+       985,
+       1146,
+       1006,
+       1046,
+       1004
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 587,
+       "length": 10
+      }
+     },
+     {
+      "content": "Terms:",
+      "polygon": [
+       121,
+       1051,
+       184,
+       1052,
+       183,
+       1077,
+       121,
+       1075
+      ],
+      "confidence": 0.991,
+      "span": {
+       "offset": 598,
+       "length": 6
+      }
+     },
+     {
+      "content": "Net",
+      "polygon": [
+       190,
+       1052,
+       222,
+       1053,
+       222,
+       1078,
+       190,
+       1077
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 605,
+       "length": 3
+      }
+     },
+     {
+      "content": "30.",
+      "polygon": [
+       228,
+       1053,
+       254,
+       1054,
+       254,
+       1079,
+       228,
+       1078
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 609,
+       "length": 3
+      }
+     },
+     {
+      "content": "Thank",
+      "polygon": [
+       260,
+       1054,
+       317,
+       1056,
+       316,
+       1081,
+       259,
+       1079
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 613,
+       "length": 5
+      }
+     },
+     {
+      "content": "you",
+      "polygon": [
+       322,
+       1056,
+       354,
+       1057,
+       354,
+       1082,
+       321,
+       1081
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 619,
+       "length": 3
+      }
+     },
+     {
+      "content": "for",
+      "polygon": [
+       360,
+       1057,
+       384,
+       1057,
+       384,
+       1082,
+       360,
+       1082
+      ],
+      "confidence": 0.999,
+      "span": {
+       "offset": 623,
+       "length": 3
+      }
+     },
+     {
+      "content": "your",
+      "polygon": [
+       389,
+       1057,
+       432,
+       1058,
+       432,
+       1083,
+       388,
+       1082
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 627,
+       "length": 4
+      }
+     },
+     {
+      "content": "business.",
+      "polygon": [
+       437,
+       1059,
+       517,
+       1060,
+       517,
+       1085,
+       436,
+       1083
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 632,
+       "length": 9
+      }
+     }
+    ],
+    "lines": [
+     {
+      "content": "INVOICE",
+      "polygon": [
+       531,
+       152,
+       806,
+       156,
+       806,
+       198,
+       531,
+       193
+      ],
+      "spans": [
+       {
+        "offset": 0,
+        "length": 7
+       }
+      ]
+     },
+     {
+      "content": "Northwind Office Supplies",
+      "polygon": [
+       140,
+       253,
+       428,
+       260,
+       428,
+       287,
+       139,
+       279
+      ],
+      "spans": [
+       {
+        "offset": 8,
+        "length": 25
+       }
+      ]
+     },
+     {
+      "content": "No. INV-7614",
+      "polygon": [
+       1048,
+       278,
+       1178,
+       280,
+       1178,
+       301,
+       1047,
+       299
+      ],
+      "spans": [
+       {
+        "offset": 34,
+        "length": 12
+       }
+      ]
+     },
+     {
+      "content": "1200 Harbor Way, Seattle, WA 98101",
+      "polygon": [
+       142,
+       288,
+       476,
+       295,
+       476,
+       319,
+       141,
+       313
+      ],
+      "spans": [
+       {
+        "offset": 47,
+        "length": 34
+       }
+      ]
+     },
+     {
+      "content": "Invoice date: 2024-11-17",
+      "polygon": [
+       956,
+       308,
+       1180,
+       312,
+       1180,
+       334,
+       956,
+       330
+      ],
+      "spans": [
+       {
+        "offset": 82,
+        "length": 24
+       }
+      ]
+     },
+     {
+      "content": "VAT/Tax No. US-91-4410023",
+      "polygon": [
+       139,
+       322,
+       411,
+       328,
+       410,
+       351,
+       138,
+       345
+      ],
+      "spans": [
+       {
+        "offset": 107,
+        "length": 25
+       }
+      ]
+     },
+     {
+      "content": "Due date: 2024-12-17",
+      "polygon": [
+       981,
+       343,
+       1176,
+       346,
+       1176,
+       368,
+       981,
+       365
+      ],
+      "spans": [
+       {
+        "offset": 133,
+        "length": 20
+       }
+      ]
+     },
+     {
+      "content": "PO number: PO-61590",
+      "polygon": [
+       961,
+       375,
+       1167,
+       379,
+       1166,
+       401,
+       961,
+       398
+      ],
+      "spans": [
+       {
+        "offset": 154,
+        "length": 19
+       }
+      ]
+     },
+     {
+      "content": "Customer: Nexus Corp Finance",
+      "polygon": [
+       137,
+       426,
+       429,
+       432,
+       428,
+       457,
+       136,
+       451
+      ],
+      "spans": [
+       {
+        "offset": 174,
+        "length": 28
+       }
+      ]
+     },
+     {
+      "content": "Item",
+      "polygon": [
+       143,
+       508,
+       185,
+       510,
+       185,
+       528,
+       142,
+       526
+      ],
+      "spans": [
+       {
+        "offset": 203,
+        "length": 4
+       }
+      ]
+     },
+     {
+      "content": "Quantity",
+      "polygon": [
+       645,
+       519,
+       722,
+       521,
+       721,
+       543,
+       644,
+       541
+      ],
+      "spans": [
+       {
+        "offset": 208,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "content": "Rate",
+      "polygon": [
+       880,
+       526,
+       921,
+       527,
+       921,
+       545,
+       879,
+       544
+      ],
+      "spans": [
+       {
+        "offset": 217,
+        "length": 4
+       }
+      ]
+     },
+     {
+      "content": "Line total",
+      "polygon": [
+       1080,
+       529,
+       1165,
+       531,
+       1165,
+       551,
+       1079,
+       549
+      ],
+      "spans": [
+       {
+        "offset": 222,
+        "length": 10
+       }
+      ]
+     },
+     {
+      "content": "Lawn maintenance visit",
+      "polygon": [
+       141,
+       552,
+       344,
+       556,
+       343,
+       578,
+       140,
+       574
+      ],
+      "spans": [
+       {
+        "offset": 233,
+        "length": 22
+       }
+      ]
+     },
+     {
+      "content": "1E+1",
+      "polygon": [
+       664,
+       566,
+       708,
+       566,
+       708,
+       586,
+       664,
+       585
+      ],
+      "spans": [
+       {
+        "offset": 256,
+        "length": 4
+       }
+      ]
+     },
+     {
+      "content": "A$95.00",
+      "polygon": [
+       843,
+       570,
+       918,
+       571,
+       918,
+       591,
+       843,
+       590
+      ],
+      "spans": [
+       {
+        "offset": 261,
+        "length": 7
+       }
+      ]
+     },
+     {
+      "content": "A$950.00",
+      "polygon": [
+       1071,
+       575,
+       1156,
+       576,
+       1155,
+       597,
+       1070,
+       595
+      ],
+      "spans": [
+       {
+        "offset": 269,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "content": "Laptop docking station",
+      "polygon": [
+       140,
+       594,
+       335,
+       598,
+       335,
+       621,
+       140,
+       618
+      ],
+      "spans": [
+       {
+        "offset": 278,
+        "length": 22
+       }
+      ]
+     },
+     {
+      "content": "2",
+      "polygon": [
+       695,
+       608,
+       707,
+       608,
+       707,
+       625,
+       695,
+       625
+      ],
+      "spans": [
+       {
+        "offset": 301,
+        "length": 1
+       }
+      ]
+     },
+     {
+      "content": "A$219.99",
+      "polygon": [
+       832,
+       611,
+       917,
+       612,
+       917,
+       632,
+       832,
+       631
+      ],
+      "spans": [
+       {
+        "offset": 303,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "content": "A$439.98",
+      "polygon": [
+       1069,
+       617,
+       1155,
+       618,
+       1155,
+       638,
+       1069,
+       637
+      ],
+      "spans": [
+       {
+        "offset": 312,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "content": "Fuel surcharge & handling",
+      "polygon": [
+       140,
+       635,
+       365,
+       640,
+       365,
+       665,
+       139,
+       659
+      ],
+      "spans": [
+       {
+        "offset": 321,
+        "length": 25
+       }
+      ]
+     },
+     {
+      "content": "5",
+      "polygon": [
+       695,
+       650,
+       706,
+       650,
+       706,
+       667,
+       695,
+       667
+      ],
+      "spans": [
+       {
+        "offset": 347,
+        "length": 1
+       }
+      ]
+     },
+     {
+      "content": "A$400.00",
+      "polygon": [
+       831,
+       653,
+       916,
+       654,
+       916,
+       674,
+       831,
+       673
+      ],
+      "spans": [
+       {
+        "offset": 349,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "content": "A$2,000.00",
+      "polygon": [
+       1053,
+       658,
+       1154,
+       660,
+       1154,
+       680,
+       1053,
+       679
+      ],
+      "spans": [
+       {
+        "offset": 358,
+        "length": 10
+       }
+      ]
+     },
+     {
+      "content": "Brand identity workshop (half day)",
+      "polygon": [
+       139,
+       677,
+       436,
+       683,
+       435,
+       709,
+       138,
+       702
+      ],
+      "spans": [
+       {
+        "offset": 369,
+        "length": 34
+       }
+      ]
+     },
+     {
+      "content": "2",
+      "polygon": [
+       693,
+       691,
+       705,
+       691,
+       705,
+       709,
+       693,
+       709
+      ],
+      "spans": [
+       {
+        "offset": 404,
+        "length": 1
+       }
+      ]
+     },
+     {
+      "content": "A$1,250.00",
+      "polygon": [
+       814,
+       694,
+       915,
+       696,
+       915,
+       716,
+       814,
+       715
+      ],
+      "spans": [
+       {
+        "offset": 406,
+        "length": 10
+       }
+      ]
+     },
+     {
+      "content": "A$2,500.00",
+      "polygon": [
+       1052,
+       701,
+       1153,
+       702,
+       1153,
+       722,
+       1052,
+       720
+      ],
+      "spans": [
+       {
+        "offset": 417,
+        "length": 10
+       }
+      ]
+     },
+     {
+      "content": "Business cards, 500 pcs",
+      "polygon": [
+       138,
+       718,
+       338,
+       723,
+       338,
+       747,
+       137,
+       742
+      ],
+      "spans": [
+       {
+        "offset": 428,
+        "length": 23
+       }
+      ]
+     },
+     {
+      "content": "2",
+      "polygon": [
+       692,
+       733,
+       705,
+       733,
+       704,
+       750,
+       692,
+       750
+      ],
+      "spans": [
+       {
+        "offset": 452,
+        "length": 1
+       }
+      ]
+     },
+     {
+      "content": "A$68.00",
+      "polygon": [
+       839,
+       736,
+       914,
+       737,
+       914,
+       757,
+       839,
+       756
+      ],
+      "spans": [
+       {
+        "offset": 454,
+        "length": 7
+       }
+      ]
+     },
+     {
+      "content": "A$136.00",
+      "polygon": [
+       1066,
+       742,
+       1152,
+       743,
+       1152,
+       762,
+       1066,
+       761
+      ],
+      "spans": [
+       {
+        "offset": 462,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "content": "Managed VPS hosting - monthly",
+      "polygon": [
+       137,
+       760,
+       413,
+       766,
+       413,
+       791,
+       136,
+       785
+      ],
+      "spans": [
+       {
+        "offset": 471,
+        "length": 29
+       }
+      ]
+     },
+     {
+      "content": "5",
+      "polygon": [
+       691,
+       775,
+       704,
+       775,
+       704,
+       792,
+       691,
+       792
+      ],
+      "spans": [
+       {
+        "offset": 501,
+        "length": 1
+       }
+      ]
+     },
+     {
+      "content": "A$189.00",
+      "polygon": [
+       828,
+       778,
+       914,
+       779,
+       913,
+       799,
+       828,
+       798
+      ],
+      "spans": [
+       {
+        "offset": 503,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "content": "A$945.00",
+      "polygon": [
+       1065,
+       784,
+       1151,
+       784,
+       1151,
+       805,
+       1065,
+       804
+      ],
+      "spans": [
+       {
+        "offset": 512,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "content": "Subtotal",
+      "polygon": [
+       729,
+       846,
+       801,
+       847,
+       801,
+       868,
+       729,
+       866
+      ],
+      "spans": [
+       {
+        "offset": 521,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "content": "A$6,970.98",
+      "polygon": [
+       1049,
+       854,
+       1149,
+       855,
+       1149,
+       876,
+       1049,
+       875
+      ],
+      "spans": [
+       {
+        "offset": 530,
+        "length": 10
+       }
+      ]
+     },
+     {
+      "content": "VAT (5%)",
+      "polygon": [
+       729,
+       882,
+       820,
+       885,
+       820,
+       907,
+       728,
+       904
+      ],
+      "spans": [
+       {
+        "offset": 541,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "content": "A$348.55",
+      "polygon": [
+       1063,
+       891,
+       1148,
+       893,
+       1148,
+       913,
+       1063,
+       911
+      ],
+      "spans": [
+       {
+        "offset": 550,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "content": "Total",
+      "polygon": [
+       727,
+       936,
+       783,
+       937,
+       782,
+       959,
+       727,
+       958
+      ],
+      "spans": [
+       {
+        "offset": 559,
+        "length": 5
+       }
+      ]
+     },
+     {
+      "content": "A$7,319.53",
+      "polygon": [
+       1036,
+       944,
+       1147,
+       946,
+       1147,
+       968,
+       1036,
+       967
+      ],
+      "spans": [
+       {
+        "offset": 565,
+        "length": 10
+       }
+      ]
+     },
+     {
+      "content": "Amount due",
+      "polygon": [
+       727,
+       976,
+       832,
+       977,
+       832,
+       997,
+       726,
+       996
+      ],
+      "spans": [
+       {
+        "offset": 576,
+        "length": 10
+       }
+      ]
+     },
+     {
+      "content": "A$7,319.53",
+      "polygon": [
+       1046,
+       983,
+       1146,
+       984,
+       1146,
+       1005,
+       1046,
+       1004
+      ],
+      "spans": [
+       {
+        "offset": 587,
+        "length": 10
+       }
+      ]
+     },
+     {
+      "content": "Terms: Net 30. Thank you for your business.",
+      "polygon": [
+       121,
+       1051,
+       517,
+       1060,
+       516,
+       1085,
+       120,
+       1076
+      ],
+      "spans": [
+       {
+        "offset": 598,
+        "length": 43
+       }
+      ]
+     }
+    ],
+    "spans": [
+     {
+      "offset": 0,
+      "length": 641
+     }
+    ]
+   }
+  ],
+  "tables": [
+   {
+    "rowCount": 7,
+    "columnCount": 4,
+    "cells": [
+     {
+      "kind": "columnHeader",
+      "rowIndex": 0,
+      "columnIndex": 0,
+      "content": "Item",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         129,
+         498,
+         540,
+         506,
+         540,
+         545,
+         128,
+         535
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 203,
+        "length": 4
+       }
+      ]
+     },
+     {
+      "kind": "columnHeader",
+      "rowIndex": 0,
+      "columnIndex": 1,
+      "content": "Quantity",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         540,
+         506,
+         768,
+         511,
+         768,
+         552,
+         540,
+         545
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 208,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "kind": "columnHeader",
+      "rowIndex": 0,
+      "columnIndex": 2,
+      "content": "Rate",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         768,
+         511,
+         986,
+         516,
+         986,
+         556,
+         768,
+         552
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 217,
+        "length": 4
+       }
+      ]
+     },
+     {
+      "kind": "columnHeader",
+      "rowIndex": 0,
+      "columnIndex": 3,
+      "content": "Line total",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         986,
+         516,
+         1173,
+         519,
+         1171,
+         559,
+         986,
+         556
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 222,
+        "length": 10
+       }
+      ]
+     },
+     {
+      "rowIndex": 1,
+      "columnIndex": 0,
+      "content": "Lawn maintenance visit",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         128,
+         535,
+         540,
+         545,
+         539,
+         593,
+         127,
+         584
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 233,
+        "length": 22
+       }
+      ]
+     },
+     {
+      "rowIndex": 1,
+      "columnIndex": 1,
+      "content": "1E+1",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         540,
+         545,
+         768,
+         552,
+         768,
+         599,
+         539,
+         593
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 256,
+        "length": 4
+       }
+      ]
+     },
+     {
+      "rowIndex": 1,
+      "columnIndex": 2,
+      "content": "A$95.00",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         768,
+         552,
+         986,
+         556,
+         985,
+         603,
+         768,
+         599
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 261,
+        "length": 7
+       }
+      ]
+     },
+     {
+      "rowIndex": 1,
+      "columnIndex": 3,
+      "content": "A$950.00",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         986,
+         556,
+         1171,
+         559,
+         1170,
+         607,
+         985,
+         603
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 269,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "rowIndex": 2,
+      "columnIndex": 0,
+      "content": "Laptop docking station",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         127,
+         584,
+         539,
+         593,
+         539,
+         637,
+         127,
+         627
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 278,
+        "length": 22
+       }
+      ]
+     },
+     {
+      "rowIndex": 2,
+      "columnIndex": 1,
+      "content": "2",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         539,
+         593,
+         768,
+         599,
+         767,
+         642,
+         539,
+         637
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 301,
+        "length": 1
+       }
+      ]
+     },
+     {
+      "rowIndex": 2,
+      "columnIndex": 2,
+      "content": "A$219.99",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         768,
+         599,
+         985,
+         603,
+         985,
+         647,
+         767,
+         642
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 303,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "rowIndex": 2,
+      "columnIndex": 3,
+      "content": "A$439.98",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         985,
+         603,
+         1170,
+         607,
+         1170,
+         650,
+         985,
+         647
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 312,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "rowIndex": 3,
+      "columnIndex": 0,
+      "content": "Fuel surcharge & handling",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         127,
+         627,
+         539,
+         637,
+         539,
+         677,
+         126,
+         666
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 321,
+        "length": 25
+       }
+      ]
+     },
+     {
+      "rowIndex": 3,
+      "columnIndex": 1,
+      "content": "5",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         539,
+         637,
+         767,
+         642,
+         767,
+         681,
+         539,
+         677
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 347,
+        "length": 1
+       }
+      ]
+     },
+     {
+      "rowIndex": 3,
+      "columnIndex": 2,
+      "content": "A$400.00",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         767,
+         642,
+         985,
+         647,
+         985,
+         687,
+         767,
+         681
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 349,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "rowIndex": 3,
+      "columnIndex": 3,
+      "content": "A$2,000.00",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         985,
+         647,
+         1170,
+         650,
+         1169,
+         691,
+         985,
+         687
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 358,
+        "length": 10
+       }
+      ]
+     },
+     {
+      "rowIndex": 4,
+      "columnIndex": 0,
+      "content": "Brand identity workshop (half day)",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         126,
+         666,
+         539,
+         677,
+         538,
+         718,
+         125,
+         709
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 369,
+        "length": 34
+       }
+      ]
+     },
+     {
+      "rowIndex": 4,
+      "columnIndex": 1,
+      "content": "2",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         539,
+         677,
+         767,
+         681,
+         767,
+         723,
+         538,
+         718
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 404,
+        "length": 1
+       }
+      ]
+     },
+     {
+      "rowIndex": 4,
+      "columnIndex": 2,
+      "content": "A$1,250.00",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         767,
+         681,
+         985,
+         687,
+         984,
+         728,
+         767,
+         723
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 406,
+        "length": 10
+       }
+      ]
+     },
+     {
+      "rowIndex": 4,
+      "columnIndex": 3,
+      "content": "A$2,500.00",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         985,
+         687,
+         1169,
+         691,
+         1169,
+         732,
+         984,
+         728
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 417,
+        "length": 10
+       }
+      ]
+     },
+     {
+      "rowIndex": 5,
+      "columnIndex": 0,
+      "content": "Business cards, 500 pcs",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         125,
+         709,
+         538,
+         718,
+         538,
+         760,
+         125,
+         750
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 428,
+        "length": 23
+       }
+      ]
+     },
+     {
+      "rowIndex": 5,
+      "columnIndex": 1,
+      "content": "2",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         538,
+         718,
+         767,
+         723,
+         766,
+         765,
+         538,
+         760
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 452,
+        "length": 1
+       }
+      ]
+     },
+     {
+      "rowIndex": 5,
+      "columnIndex": 2,
+      "content": "A$68.00",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         767,
+         723,
+         984,
+         728,
+         984,
+         771,
+         766,
+         765
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 454,
+        "length": 7
+       }
+      ]
+     },
+     {
+      "rowIndex": 5,
+      "columnIndex": 3,
+      "content": "A$136.00",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         984,
+         728,
+         1169,
+         732,
+         1168,
+         775,
+         984,
+         771
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 462,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "rowIndex": 6,
+      "columnIndex": 0,
+      "content": "Managed VPS hosting - monthly",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         125,
+         750,
+         538,
+         760,
+         538,
+         801,
+         124,
+         791
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 471,
+        "length": 29
+       }
+      ]
+     },
+     {
+      "rowIndex": 6,
+      "columnIndex": 1,
+      "content": "5",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         538,
+         760,
+         766,
+         765,
+         766,
+         806,
+         538,
+         801
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 501,
+        "length": 1
+       }
+      ]
+     },
+     {
+      "rowIndex": 6,
+      "columnIndex": 2,
+      "content": "A$189.00",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         766,
+         765,
+         984,
+         771,
+         984,
+         812,
+         766,
+         806
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 503,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "rowIndex": 6,
+      "columnIndex": 3,
+      "content": "A$945.00",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         984,
+         771,
+         1168,
+         775,
+         1168,
+         816,
+         984,
+         812
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 512,
+        "length": 8
+       }
+      ]
+     }
+    ],
+    "boundingRegions": [
+     {
+      "pageNumber": 1,
+      "polygon": [
+       133,
+       504,
+       1169,
+       522,
+       1164,
+       818,
+       127,
+       799
+      ]
+     }
+    ],
+    "spans": [
+     {
+      "offset": 203,
+      "length": 317
+     }
+    ]
+   },
+   {
+    "rowCount": 4,
+    "columnCount": 2,
+    "cells": [
+     {
+      "rowIndex": 0,
+      "columnIndex": 0,
+      "content": "Subtotal",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         715,
+         835,
+         932,
+         840,
+         931,
+         878,
+         715,
+         873
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 521,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "rowIndex": 0,
+      "columnIndex": 1,
+      "content": "A$6,970.98",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         932,
+         840,
+         1160,
+         846,
+         1160,
+         884,
+         931,
+         878
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 530,
+        "length": 10
+       }
+      ]
+     },
+     {
+      "rowIndex": 1,
+      "columnIndex": 0,
+      "content": "VAT (5%)",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         715,
+         873,
+         931,
+         878,
+         931,
+         924,
+         714,
+         919
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 541,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "rowIndex": 1,
+      "columnIndex": 1,
+      "content": "A$348.55",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         931,
+         878,
+         1160,
+         884,
+         1160,
+         930,
+         931,
+         924
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 550,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "rowIndex": 2,
+      "columnIndex": 0,
+      "content": "Total",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         714,
+         919,
+         931,
+         924,
+         931,
+         971,
+         713,
+         966
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 559,
+        "length": 5
+       }
+      ]
+     },
+     {
+      "rowIndex": 2,
+      "columnIndex": 1,
+      "content": "A$7,319.53",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         931,
+         924,
+         1160,
+         930,
+         1160,
+         976,
+         931,
+         971
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 565,
+        "length": 10
+       }
+      ]
+     },
+     {
+      "rowIndex": 3,
+      "columnIndex": 0,
+      "content": "Amount due",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         713,
+         966,
+         931,
+         971,
+         931,
+         1010,
+         713,
+         1006
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 576,
+        "length": 10
+       }
+      ]
+     },
+     {
+      "rowIndex": 3,
+      "columnIndex": 1,
+      "content": "A$7,319.53",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         931,
+         971,
+         1160,
+         976,
+         1160,
+         1014,
+         931,
+         1010
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 587,
+        "length": 10
+       }
+      ]
+     }
+    ],
+    "boundingRegions": [
+     {
+      "pageNumber": 1,
+      "polygon": [
+       719,
+       842,
+       1161,
+       844,
+       1160,
+       1008,
+       718,
+       1005
+      ]
+     }
+    ],
+    "spans": [
+     {
+      "offset": 521,
+      "length": 76
+     }
+    ]
+   }
+  ],
+  "styles": [],
+  "documents": [
+   {
+    "docType": "invoice",
+    "boundingRegions": [
+     {
+      "pageNumber": 1,
+      "polygon": [
+       0,
+       0,
+       1283,
+       0,
+       1283,
+       1784,
+       0,
+       1784
+      ]
+     }
+    ],
+    "fields": {
+     "AmountDue": {
+      "type": "currency",
+      "valueCurrency": {
+       "currencySymbol": "A$",
+       "amount": 7319.53,
+       "currencyCode": "AUD"
+      },
+      "content": "A$7,319.53",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         1046,
+         983,
+         1146,
+         985,
+         1146,
+         1006,
+         1046,
+         1004
+        ]
+       }
+      ],
+      "confidence": 0.984,
+      "spans": [
+       {
+        "offset": 587,
+        "length": 10
+       }
+      ]
+     },
+     "CustomerName": {
+      "type": "string",
+      "valueString": "Nexus Corp Finance",
+      "content": "Nexus Corp Finance",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         238,
+         428,
+         430,
+         432,
+         429,
+         458,
+         237,
+         454
+        ]
+       }
+      ],
+      "confidence": 0.723,
+      "spans": [
+       {
+        "offset": 184,
+        "length": 18
+       }
+      ]
+     },
+     "DueDate": {
+      "type": "date",
+      "valueDate": "2024-12-17",
+      "content": "2024-12-17",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         1073,
+         345,
+         1177,
+         346,
+         1177,
+         368,
+         1073,
+         366
+        ]
+       }
+      ],
+      "confidence": 0.985,
+      "spans": [
+       {
+        "offset": 143,
+        "length": 10
+       }
+      ]
+     },
+     "InvoiceDate": {
+      "type": "date",
+      "valueDate": "2024-11-17",
+      "content": "2024-11-17",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         1077,
+         310,
+         1180,
+         312,
+         1180,
+         335,
+         1076,
+         333
+        ]
+       }
+      ],
+      "confidence": 0.985,
+      "spans": [
+       {
+        "offset": 96,
+        "length": 10
+       }
+      ]
+     },
+     "InvoiceId": {
+      "type": "string",
+      "valueString": "INV-7614",
+      "content": "INV-7614",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         1086,
+         278,
+         1179,
+         280,
+         1179,
+         301,
+         1086,
+         299
+        ]
+       }
+      ],
+      "confidence": 0.985,
+      "spans": [
+       {
+        "offset": 38,
+        "length": 8
+       }
+      ]
+     },
+     "InvoiceTotal": {
+      "type": "currency",
+      "valueCurrency": {
+       "currencySymbol": "A$",
+       "amount": 7319.53,
+       "currencyCode": "AUD"
+      },
+      "content": "A$7,319.53",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         1036,
+         944,
+         1148,
+         946,
+         1148,
+         968,
+         1036,
+         967
+        ]
+       }
+      ],
+      "confidence": 0.984,
+      "spans": [
+       {
+        "offset": 565,
+        "length": 10
+       }
+      ]
+     },
+     "Items": {
+      "type": "array",
+      "valueArray": [
+       {
+        "type": "object",
+        "valueObject": {
+         "Amount": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "A$",
+           "amount": 950.0,
+           "currencyCode": "AUD"
+          },
+          "content": "A$950.00",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             1071,
+             575,
+             1156,
+             577,
+             1156,
+             597,
+             1070,
+             596
+            ]
+           }
+          ],
+          "confidence": 0.956,
+          "spans": [
+           {
+            "offset": 269,
+            "length": 8
+           }
+          ]
+         },
+         "Description": {
+          "type": "string",
+          "valueString": "Lawn maintenance visit",
+          "content": "Lawn maintenance visit",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             140,
+             552,
+             344,
+             556,
+             344,
+             579,
+             140,
+             575
+            ]
+           }
+          ],
+          "confidence": 0.937,
+          "spans": [
+           {
+            "offset": 233,
+            "length": 22
+           }
+          ]
+         },
+         "Quantity": {
+          "type": "number",
+          "valueNumber": 1,
+          "content": "1E+1",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             664,
+             566,
+             708,
+             566,
+             708,
+             586,
+             664,
+             585
+            ]
+           }
+          ],
+          "confidence": 0.957,
+          "spans": [
+           {
+            "offset": 256,
+            "length": 4
+           }
+          ]
+         },
+         "UnitPrice": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "A$",
+           "amount": 95.0,
+           "currencyCode": "AUD"
+          },
+          "content": "A$95.00",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             843,
+             570,
+             919,
+             571,
+             919,
+             591,
+             843,
+             590
+            ]
+           }
+          ],
+          "confidence": 0.956,
+          "spans": [
+           {
+            "offset": 261,
+            "length": 7
+           }
+          ]
+         }
+        },
+        "content": "Lawn maintenance visit\n1E+1\nA$95.00\nA$950.00",
+        "boundingRegions": [
+         {
+          "pageNumber": 1,
+          "polygon": [
+           140,
+           552,
+           1156,
+           570,
+           1156,
+           598,
+           140,
+           580
+          ]
+         }
+        ],
+        "confidence": 0.923,
+        "spans": [
+         {
+          "offset": 233,
+          "length": 44
+         }
+        ]
+       },
+       {
+        "type": "object",
+        "valueObject": {
+         "Amount": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "A$",
+           "amount": 439.98,
+           "currencyCode": "AUD"
+          },
+          "content": "A$439.98",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             1069,
+             617,
+             1155,
+             618,
+             1155,
+             638,
+             1069,
+             637
+            ]
+           }
+          ],
+          "confidence": 0.956,
+          "spans": [
+           {
+            "offset": 312,
+            "length": 8
+           }
+          ]
+         },
+         "Description": {
+          "type": "string",
+          "valueString": "Laptop docking station",
+          "content": "Laptop docking station",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             140,
+             594,
+             336,
+             597,
+             336,
+             622,
+             140,
+             619
+            ]
+           }
+          ],
+          "confidence": 0.937,
+          "spans": [
+           {
+            "offset": 278,
+            "length": 22
+           }
+          ]
+         },
+         "Quantity": {
+          "type": "number",
+          "valueNumber": 2,
+          "content": "2",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             695,
+             608,
+             708,
+             608,
+             708,
+             625,
+             695,
+             625
+            ]
+           }
+          ],
+          "confidence": 0.956,
+          "spans": [
+           {
+            "offset": 301,
+            "length": 1
+           }
+          ]
+         },
+         "UnitPrice": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "A$",
+           "amount": 219.99,
+           "currencyCode": "AUD"
+          },
+          "content": "A$219.99",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             832,
+             611,
+             917,
+             612,
+             917,
+             632,
+             832,
+             631
+            ]
+           }
+          ],
+          "confidence": 0.956,
+          "spans": [
+           {
+            "offset": 303,
+            "length": 8
+           }
+          ]
+         }
+        },
+        "content": "Laptop docking station\n2\nA$219.99\nA$439.98",
+        "boundingRegions": [
+         {
+          "pageNumber": 1,
+          "polygon": [
+           140,
+           594,
+           1155,
+           606,
+           1155,
+           638,
+           140,
+           626
+          ]
+         }
+        ],
+        "confidence": 0.923,
+        "spans": [
+         {
+          "offset": 278,
+          "length": 42
+         }
+        ]
+       },
+       {
+        "type": "object",
+        "valueObject": {
+         "Amount": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "A$",
+           "amount": 2000.0,
+           "currencyCode": "AUD"
+          },
+          "content": "A$2,000.00",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             1053,
+             658,
+             1154,
+             660,
+             1154,
+             680,
+             1053,
+             679
+            ]
+           }
+          ],
+          "confidence": 0.956,
+          "spans": [
+           {
+            "offset": 358,
+            "length": 10
+           }
+          ]
+         },
+         "Description": {
+          "type": "string",
+          "valueString": "Fuel surcharge & handling",
+          "content": "Fuel surcharge & handling",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             140,
+             634,
+             367,
+             640,
+             366,
+             666,
+             139,
+             660
+            ]
+           }
+          ],
+          "confidence": 0.937,
+          "spans": [
+           {
+            "offset": 321,
+            "length": 25
+           }
+          ]
+         },
+         "Quantity": {
+          "type": "number",
+          "valueNumber": 5,
+          "content": "5",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             695,
+             650,
+             706,
+             650,
+             706,
+             668,
+             695,
+             667
+            ]
+           }
+          ],
+          "confidence": 0.955,
+          "spans": [
+           {
+            "offset": 347,
+            "length": 1
+           }
+          ]
+         },
+         "UnitPrice": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "A$",
+           "amount": 400.0,
+           "currencyCode": "AUD"
+          },
+          "content": "A$400.00",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             831,
+             653,
+             917,
+             654,
+             916,
+             674,
+             831,
+             673
+            ]
+           }
+          ],
+          "confidence": 0.956,
+          "spans": [
+           {
+            "offset": 349,
+            "length": 8
+           }
+          ]
+         }
+        },
+        "content": "Fuel surcharge & handling\n5\nA$400.00\nA$2,000.00",
+        "boundingRegions": [
+         {
+          "pageNumber": 1,
+          "polygon": [
+           140,
+           634,
+           1155,
+           660,
+           1154,
+           685,
+           139,
+           660
+          ]
+         }
+        ],
+        "confidence": 0.924,
+        "spans": [
+         {
+          "offset": 321,
+          "length": 47
+         }
+        ]
+       },
+       {
+        "type": "object",
+        "valueObject": {
+         "Amount": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "A$",
+           "amount": 2500.0,
+           "currencyCode": "AUD"
+          },
+          "content": "A$2,500.00",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             1052,
+             701,
+             1154,
+             702,
+             1153,
+             722,
+             1052,
+             721
+            ]
+           }
+          ],
+          "confidence": 0.956,
+          "spans": [
+           {
+            "offset": 417,
+            "length": 10
+           }
+          ]
+         },
+         "Description": {
+          "type": "string",
+          "valueString": "Brand identity workshop (half day)",
+          "content": "Brand identity workshop (half day)",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             139,
+             677,
+             436,
+             683,
+             435,
+             709,
+             138,
+             703
+            ]
+           }
+          ],
+          "confidence": 0.937,
+          "spans": [
+           {
+            "offset": 369,
+            "length": 34
+           }
+          ]
+         },
+         "Quantity": {
+          "type": "number",
+          "valueNumber": 2,
+          "content": "2",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             693,
+             691,
+             706,
+             692,
+             706,
+             710,
+             693,
+             709
+            ]
+           }
+          ],
+          "confidence": 0.955,
+          "spans": [
+           {
+            "offset": 404,
+            "length": 1
+           }
+          ]
+         },
+         "UnitPrice": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "A$",
+           "amount": 1250.0,
+           "currencyCode": "AUD"
+          },
+          "content": "A$1,250.00",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             814,
+             694,
+             916,
+             696,
+             915,
+             717,
+             814,
+             715
+            ]
+           }
+          ],
+          "confidence": 0.956,
+          "spans": [
+           {
+            "offset": 406,
+            "length": 10
+           }
+          ]
+         }
+        },
+        "content": "Brand identity workshop (half day)\n2\nA$1,250.00\nA$2,500.00",
+        "boundingRegions": [
+         {
+          "pageNumber": 1,
+          "polygon": [
+           139,
+           677,
+           1154,
+           697,
+           1154,
+           724,
+           138,
+           703
+          ]
+         }
+        ],
+        "confidence": 0.926,
+        "spans": [
+         {
+          "offset": 369,
+          "length": 58
+         }
+        ]
+       },
+       {
+        "type": "object",
+        "valueObject": {
+         "Amount": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "A$",
+           "amount": 136.0,
+           "currencyCode": "AUD"
+          },
+          "content": "A$136.00",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             1066,
+             742,
+             1153,
+             743,
+             1153,
+             763,
+             1066,
+             762
+            ]
+           }
+          ],
+          "confidence": 0.956,
+          "spans": [
+           {
+            "offset": 462,
+            "length": 8
+           }
+          ]
+         },
+         "Description": {
+          "type": "string",
+          "valueString": "Business cards, 500 pcs",
+          "content": "Business cards, 500 pcs",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             138,
+             717,
+             340,
+             723,
+             339,
+             748,
+             137,
+             742
+            ]
+           }
+          ],
+          "confidence": 0.938,
+          "spans": [
+           {
+            "offset": 428,
+            "length": 23
+           }
+          ]
+         },
+         "Quantity": {
+          "type": "number",
+          "valueNumber": 2,
+          "content": "2",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             692,
+             733,
+             705,
+             733,
+             705,
+             751,
+             692,
+             750
+            ]
+           }
+          ],
+          "confidence": 0.955,
+          "spans": [
+           {
+            "offset": 452,
+            "length": 1
+           }
+          ]
+         },
+         "UnitPrice": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "A$",
+           "amount": 68.0,
+           "currencyCode": "AUD"
+          },
+          "content": "A$68.00",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             839,
+             736,
+             915,
+             737,
+             915,
+             757,
+             839,
+             757
+            ]
+           }
+          ],
+          "confidence": 0.956,
+          "spans": [
+           {
+            "offset": 454,
+            "length": 7
+           }
+          ]
+         }
+        },
+        "content": "Business cards, 500 pcs\n2\nA$68.00\nA$136.00",
+        "boundingRegions": [
+         {
+          "pageNumber": 1,
+          "polygon": [
+           138,
+           716,
+           1154,
+           743,
+           1153,
+           769,
+           137,
+           742
+          ]
+         }
+        ],
+        "confidence": 0.923,
+        "spans": [
+         {
+          "offset": 428,
+          "length": 42
+         }
+        ]
+       },
+       {
+        "type": "object",
+        "valueObject": {
+         "Amount": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "A$",
+           "amount": 945.0,
+           "currencyCode": "AUD"
+          },
+          "content": "A$945.00",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             1065,
+             784,
+             1152,
+             785,
+             1152,
+             805,
+             1065,
+             804
+            ]
+           }
+          ],
+          "confidence": 0.956,
+          "spans": [
+           {
+            "offset": 512,
+            "length": 8
+           }
+          ]
+         },
+         "Description": {
+          "type": "string",
+          "valueString": "Managed VPS hosting - monthly",
+          "content": "Managed VPS hosting - monthly",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             136,
+             760,
+             415,
+             766,
+             414,
+             792,
+             135,
+             785
+            ]
+           }
+          ],
+          "confidence": 0.932,
+          "spans": [
+           {
+            "offset": 471,
+            "length": 29
+           }
+          ]
+         },
+         "Quantity": {
+          "type": "number",
+          "valueNumber": 5,
+          "content": "5",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             691,
+             775,
+             704,
+             775,
+             704,
+             793,
+             691,
+             792
+            ]
+           }
+          ],
+          "confidence": 0.955,
+          "spans": [
+           {
+            "offset": 501,
+            "length": 1
+           }
+          ]
+         },
+         "UnitPrice": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "A$",
+           "amount": 189.0,
+           "currencyCode": "AUD"
+          },
+          "content": "A$189.00",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             828,
+             778,
+             914,
+             779,
+             914,
+             799,
+             828,
+             798
+            ]
+           }
+          ],
+          "confidence": 0.956,
+          "spans": [
+           {
+            "offset": 503,
+            "length": 8
+           }
+          ]
+         }
+        },
+        "content": "Managed VPS hosting - monthly\n5\nA$189.00\nA$945.00",
+        "boundingRegions": [
+         {
+          "pageNumber": 1,
+          "polygon": [
+           136,
+           760,
+           1153,
+           783,
+           1152,
+           809,
+           135,
+           785
+          ]
+         }
+        ],
+        "confidence": 0.925,
+        "spans": [
+         {
+          "offset": 471,
+          "length": 49
+         }
+        ]
+       }
+      ]
+     },
+     "PaymentTerm": {
+      "type": "string",
+      "valueString": "Net 30. Thank you for your business.",
+      "content": "Net 30. Thank you for your business.",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         190,
+         1050,
+         518,
+         1060,
+         517,
+         1087,
+         189,
+         1077
+        ]
+       }
+      ],
+      "confidence": 0.886,
+      "spans": [
+       {
+        "offset": 605,
+        "length": 36
+       }
+      ]
+     },
+     "PurchaseOrder": {
+      "type": "string",
+      "valueString": "PO-61590",
+      "content": "PO-61590",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         1075,
+         377,
+         1167,
+         379,
+         1167,
+         402,
+         1074,
+         400
+        ]
+       }
+      ],
+      "confidence": 0.984,
+      "spans": [
+       {
+        "offset": 165,
+        "length": 8
+       }
+      ]
+     },
+     "SubTotal": {
+      "type": "currency",
+      "valueCurrency": {
+       "currencySymbol": "A$",
+       "amount": 6970.98,
+       "currencyCode": "AUD"
+      },
+      "content": "A$6,970.98",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         1049,
+         854,
+         1150,
+         855,
+         1150,
+         876,
+         1049,
+         875
+        ]
+       }
+      ],
+      "confidence": 0.985,
+      "spans": [
+       {
+        "offset": 530,
+        "length": 10
+       }
+      ]
+     },
+     "TaxDetails": {
+      "type": "array",
+      "valueArray": [
+       {
+        "type": "object",
+        "valueObject": {
+         "Amount": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "A$",
+           "amount": 348.55,
+           "currencyCode": "AUD"
+          },
+          "content": "A$348.55",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             1063,
+             891,
+             1149,
+             893,
+             1149,
+             913,
+             1063,
+             912
+            ]
+           }
+          ],
+          "confidence": 0.955,
+          "spans": [
+           {
+            "offset": 550,
+            "length": 8
+           }
+          ]
+         },
+         "Rate": {
+          "type": "string",
+          "valueString": "(5%)",
+          "content": "(5%)",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             777,
+             884,
+             820,
+             885,
+             820,
+             907,
+             777,
+             906
+            ]
+           }
+          ],
+          "confidence": 0.952,
+          "spans": [
+           {
+            "offset": 545,
+            "length": 4
+           }
+          ]
+         }
+        },
+        "content": "VAT (5%)\nA$348.55",
+        "boundingRegions": [
+         {
+          "pageNumber": 1,
+          "polygon": [
+           729,
+           882,
+           1149,
+           892,
+           1149,
+           915,
+           728,
+           905
+          ]
+         }
+        ],
+        "confidence": 0.887,
+        "spans": [
+         {
+          "offset": 541,
+          "length": 17
+         }
+        ]
+       }
+      ]
+     },
+     "TotalTax": {
+      "type": "currency",
+      "valueCurrency": {
+       "currencySymbol": "A$",
+       "amount": 348.55,
+       "currencyCode": "AUD"
+      },
+      "content": "A$348.55",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         1063,
+         891,
+         1149,
+         893,
+         1149,
+         913,
+         1063,
+         912
+        ]
+       }
+      ],
+      "confidence": 0.984,
+      "spans": [
+       {
+        "offset": 550,
+        "length": 8
+       }
+      ]
+     },
+     "VendorAddress": {
+      "type": "address",
+      "content": "1200 Harbor Way, Seattle, WA 98101",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         142,
+         287,
+         477,
+         295,
+         476,
+         321,
+         141,
+         313
+        ]
+       }
+      ],
+      "confidence": 0.891,
+      "spans": [
+       {
+        "offset": 47,
+        "length": 34
+       }
+      ],
+      "valueAddress": {
+       "houseNumber": "1200",
+       "road": "Harbor Way",
+       "postalCode": "98101",
+       "city": "Seattle",
+       "state": "WA",
+       "streetAddress": "1200 Harbor Way"
+      }
+     },
+     "VendorAddressRecipient": {
+      "type": "string",
+      "valueString": "Northwind Office Supplies",
+      "content": "Northwind Office Supplies",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         140,
+         253,
+         430,
+         259,
+         429,
+         287,
+         139,
+         281
+        ]
+       }
+      ],
+      "confidence": 0.927,
+      "spans": [
+       {
+        "offset": 8,
+        "length": 25
+       }
+      ]
+     },
+     "VendorName": {
+      "type": "string",
+      "valueString": "Northwind Office Supplies",
+      "content": "Northwind Office Supplies",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         140,
+         253,
+         430,
+         259,
+         429,
+         287,
+         139,
+         281
+        ]
+       }
+      ],
+      "confidence": 0.927,
+      "spans": [
+       {
+        "offset": 8,
+        "length": 25
+       }
+      ]
+     }
+    },
+    "confidence": 1,
+    "spans": [
+     {
+      "offset": 0,
+      "length": 641
+     }
+    ]
+   }
+  ],
+  "contentFormat": "text"
+ }
+}

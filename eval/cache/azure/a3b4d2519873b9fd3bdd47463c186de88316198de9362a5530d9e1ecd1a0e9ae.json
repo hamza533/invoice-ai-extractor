@@ -1,0 +1,4486 @@
+{
+ "latency_s": 30.616,
+ "analyzeResult": {
+  "apiVersion": "2024-11-30",
+  "modelId": "prebuilt-invoice",
+  "stringIndexType": "textElements",
+  "content": "Bluebird Café\n88 Rue de Rivoli, 75004 Paris · FR40123456789\nInvoice 61511\nInvoice date: 2024-06-02\nFor: Summit Outdoor Gear\nDue date: 2024-07-02\nDescription\nQty\nPrice\nAmount\nBusiness cards, 500 pcs\n2\n€68.00\n€136.00\nSingle-origin beans 1kg\n5\n€38.00\n€190.00\nAlmond croissant\n1E+1\n€3.80\n€38.00\nLaptop docking station\n5\n€219.99\n€1,099.95\nCopper pipe 15mm (per metre)\n1\n€7.35\n€7.35\nManaged VPS hosting - monthly\n2\n€189.00\n€378.00\nSubtotal\n€1,849.30\nTax (20%)\n€369.86\nTotal\n€2,219.16\nAmount due\n€2,219.16\n2/10 Net 30",
+  "pages": [
+   {
+    "pageNumber": 1,
+    "angle": 1.4033310413360596,
+    "width": 1297,
+    "height": 1794,
+    "unit": "pixel",
+    "words": [
+     {
+      "content": "Bluebird",
+      "polygon": [
+       158,
+       143,
+       323,
+       147,
+       323,
+       189,
+       157,
+       184
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 0,
+       "length": 8
+      }
+     },
+     {
+      "content": "Café",
+      "polygon": [
+       340,
+       148,
+       435,
+       151,
+       435,
+       192,
+       339,
+       189
+      ],
+      "confidence": 0.984,
+      "span": {
+       "offset": 9,
+       "length": 4
+      }
+     },
+     {
+      "content": "88",
+      "polygon": [
+       155,
+       204,
+       177,
+       205,
+       176,
+       225,
+       154,
+       225
+      ],
+      "confidence": 0.998,
+      "span": {
+       "offset": 14,
+       "length": 2
+      }
+     },
+     {
+      "content": "Rue",
+      "polygon": [
+       184,
+       205,
+       218,
+       206,
+       218,
+       227,
+       183,
+       226
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 17,
+       "length": 3
+      }
+     },
+     {
+      "content": "de",
+      "polygon": [
+       225,
+       206,
+       246,
+       207,
+       246,
+       228,
+       224,
+       227
+      ],
+      "confidence": 0.998,
+      "span": {
+       "offset": 21,
+       "length": 2
+      }
+     },
+     {
+      "content": "Rivoli,",
+      "polygon": [
+       253,
+       207,
+       305,
+       209,
+       305,
+       230,
+       253,
+       228
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 24,
+       "length": 7
+      }
+     },
+     {
+      "content": "75004",
+      "polygon": [
+       311,
+       209,
+       366,
+       210,
+       366,
+       231,
+       311,
+       230
+      ],
+      "confidence": 0.997,
+      "span": {
+       "offset": 32,
+       "length": 5
+      }
+     },
+     {
+      "content": "Paris",
+      "polygon": [
+       373,
+       211,
+       417,
+       212,
+       417,
+       233,
+       372,
+       231
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 38,
+       "length": 5
+      }
+     },
+     {
+      "content": "·",
+      "polygon": [
+       423,
+       212,
+       427,
+       212,
+       427,
+       233,
+       423,
+       233
+      ],
+      "confidence": 0.406,
+      "span": {
+       "offset": 44,
+       "length": 1
+      }
+     },
+     {
+      "content": "FR40123456789",
+      "polygon": [
+       434,
+       213,
+       583,
+       217,
+       583,
+       238,
+       434,
+       233
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 46,
+       "length": 13
+      }
+     },
+     {
+      "content": "Invoice",
+      "polygon": [
+       153,
+       283,
+       219,
+       285,
+       218,
+       305,
+       152,
+       303
+      ],
+      "confidence": 0.974,
+      "span": {
+       "offset": 60,
+       "length": 7
+      }
+     },
+     {
+      "content": "61511",
+      "polygon": [
+       225,
+       286,
+       282,
+       287,
+       281,
+       307,
+       225,
+       305
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 68,
+       "length": 5
+      }
+     },
+     {
+      "content": "Invoice",
+      "polygon": [
+       957,
+       309,
+       1023,
+       311,
+       1023,
+       331,
+       957,
+       329
+      ],
+      "confidence": 0.824,
+      "span": {
+       "offset": 74,
+       "length": 7
+      }
+     },
+     {
+      "content": "date:",
+      "polygon": [
+       1030,
+       311,
+       1075,
+       312,
+       1074,
+       332,
+       1029,
+       331
+      ],
+      "confidence": 0.989,
+      "span": {
+       "offset": 82,
+       "length": 5
+      }
+     },
+     {
+      "content": "2024-06-02",
+      "polygon": [
+       1081,
+       312,
+       1189,
+       315,
+       1189,
+       335,
+       1081,
+       332
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 88,
+       "length": 10
+      }
+     },
+     {
+      "content": "For:",
+      "polygon": [
+       152,
+       316,
+       188,
+       316,
+       187,
+       337,
+       151,
+       336
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 99,
+       "length": 4
+      }
+     },
+     {
+      "content": "Summit",
+      "polygon": [
+       196,
+       317,
+       266,
+       319,
+       265,
+       340,
+       195,
+       338
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 104,
+       "length": 6
+      }
+     },
+     {
+      "content": "Outdoor",
+      "polygon": [
+       271,
+       319,
+       347,
+       322,
+       347,
+       343,
+       271,
+       340
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 111,
+       "length": 7
+      }
+     },
+     {
+      "content": "Gear",
+      "polygon": [
+       353,
+       322,
+       400,
+       324,
+       400,
+       345,
+       352,
+       343
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 119,
+       "length": 4
+      }
+     },
+     {
+      "content": "Due",
+      "polygon": [
+       985,
+       340,
+       1023,
+       341,
+       1023,
+       362,
+       985,
+       361
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 124,
+       "length": 3
+      }
+     },
+     {
+      "content": "date:",
+      "polygon": [
+       1029,
+       342,
+       1074,
+       343,
+       1074,
+       363,
+       1029,
+       362
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 128,
+       "length": 5
+      }
+     },
+     {
+      "content": "2024-07-02",
+      "polygon": [
+       1081,
+       343,
+       1189,
+       346,
+       1189,
+       367,
+       1081,
+       363
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 134,
+       "length": 10
+      }
+     },
+     {
+      "content": "Description",
+      "polygon": [
+       156,
+       451,
+       256,
+       454,
+       256,
+       475,
+       155,
+       471
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 145,
+       "length": 11
+      }
+     },
+     {
+      "content": "Qty",
+      "polygon": [
+       692,
+       468,
+       723,
+       470,
+       723,
+       490,
+       692,
+       488
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 157,
+       "length": 3
+      }
+     },
+     {
+      "content": "Price",
+      "polygon": [
+       880,
+       474,
+       926,
+       476,
+       926,
+       493,
+       880,
+       492
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 161,
+       "length": 5
+      }
+     },
+     {
+      "content": "Amount",
+      "polygon": [
+       1102,
+       482,
+       1171,
+       484,
+       1171,
+       502,
+       1101,
+       500
+      ],
+      "confidence": 0.997,
+      "span": {
+       "offset": 167,
+       "length": 6
+      }
+     },
+     {
+      "content": "Business",
+      "polygon": [
+       155,
+       495,
+       239,
+       497,
+       238,
+       520,
+       154,
+       517
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 174,
+       "length": 8
+      }
+     },
+     {
+      "content": "cards,",
+      "polygon": [
+       245,
+       498,
+       301,
+       499,
+       300,
+       522,
+       244,
+       520
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 183,
+       "length": 6
+      }
+     },
+     {
+      "content": "500",
+      "polygon": [
+       308,
+       500,
+       342,
+       501,
+       341,
+       524,
+       307,
+       522
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 190,
+       "length": 3
+      }
+     },
+     {
+      "content": "pcs",
+      "polygon": [
+       349,
+       501,
+       382,
+       502,
+       381,
+       525,
+       348,
+       524
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 194,
+       "length": 3
+      }
+     },
+     {
+      "content": "2",
+      "polygon": [
+       707,
+       514,
+       720,
+       514,
+       720,
+       532,
+       707,
+       531
+      ],
+      "confidence": 0.989,
+      "span": {
+       "offset": 198,
+       "length": 1
+      }
+     },
+     {
+      "content": "€68.00",
+      "polygon": [
+       865,
+       518,
+       931,
+       520,
+       931,
+       539,
+       864,
+       537
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 200,
+       "length": 6
+      }
+     },
+     {
+      "content": "€136.00",
+      "polygon": [
+       1090,
+       525,
+       1169,
+       528,
+       1169,
+       547,
+       1090,
+       545
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 207,
+       "length": 7
+      }
+     },
+     {
+      "content": "Single-origin",
+      "polygon": [
+       154,
+       537,
+       268,
+       540,
+       268,
+       564,
+       153,
+       561
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 215,
+       "length": 13
+      }
+     },
+     {
+      "content": "beans",
+      "polygon": [
+       275,
+       540,
+       332,
+       542,
+       331,
+       566,
+       274,
+       565
+      ],
+      "confidence": 0.997,
+      "span": {
+       "offset": 229,
+       "length": 5
+      }
+     },
+     {
+      "content": "1kg",
+      "polygon": [
+       339,
+       543,
+       373,
+       544,
+       373,
+       568,
+       338,
+       567
+      ],
+      "confidence": 0.998,
+      "span": {
+       "offset": 235,
+       "length": 3
+      }
+     },
+     {
+      "content": "5",
+      "polygon": [
+       706,
+       556,
+       718,
+       556,
+       718,
+       574,
+       706,
+       573
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 239,
+       "length": 1
+      }
+     },
+     {
+      "content": "€38.00",
+      "polygon": [
+       862,
+       560,
+       929,
+       562,
+       929,
+       581,
+       862,
+       579
+      ],
+      "confidence": 0.997,
+      "span": {
+       "offset": 241,
+       "length": 6
+      }
+     },
+     {
+      "content": "€190.00",
+      "polygon": [
+       1089,
+       567,
+       1167,
+       569,
+       1167,
+       589,
+       1089,
+       587
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 248,
+       "length": 7
+      }
+     },
+     {
+      "content": "Almond",
+      "polygon": [
+       151,
+       579,
+       223,
+       581,
+       222,
+       602,
+       151,
+       600
+      ],
+      "confidence": 0.977,
+      "span": {
+       "offset": 256,
+       "length": 6
+      }
+     },
+     {
+      "content": "croissant",
+      "polygon": [
+       228,
+       581,
+       313,
+       584,
+       313,
+       605,
+       228,
+       602
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 263,
+       "length": 9
+      }
+     },
+     {
+      "content": "1E+1",
+      "polygon": [
+       670,
+       596,
+       717,
+       597,
+       717,
+       616,
+       670,
+       615
+      ],
+      "confidence": 0.989,
+      "span": {
+       "offset": 273,
+       "length": 4
+      }
+     },
+     {
+      "content": "€3.80",
+      "polygon": [
+       873,
+       603,
+       928,
+       604,
+       928,
+       623,
+       873,
+       622
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 278,
+       "length": 5
+      }
+     },
+     {
+      "content": "€38.00",
+      "polygon": [
+       1099,
+       610,
+       1166,
+       611,
+       1166,
+       631,
+       1099,
+       629
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 284,
+       "length": 6
+      }
+     },
+     {
+      "content": "Laptop",
+      "polygon": [
+       150,
+       620,
+       214,
+       622,
+       214,
+       646,
+       150,
+       644
+      ],
+      "confidence": 0.998,
+      "span": {
+       "offset": 291,
+       "length": 6
+      }
+     },
+     {
+      "content": "docking",
+      "polygon": [
+       220,
+       622,
+       291,
+       624,
+       291,
+       648,
+       219,
+       646
+      ],
+      "confidence": 0.997,
+      "span": {
+       "offset": 298,
+       "length": 7
+      }
+     },
+     {
+      "content": "station",
+      "polygon": [
+       298,
+       624,
+       360,
+       627,
+       360,
+       650,
+       297,
+       648
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 306,
+       "length": 7
+      }
+     },
+     {
+      "content": "5",
+      "polygon": [
+       704,
+       639,
+       716,
+       639,
+       716,
+       656,
+       704,
+       656
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 314,
+       "length": 1
+      }
+     },
+     {
+      "content": "€219.99",
+      "polygon": [
+       849,
+       643,
+       927,
+       644,
+       926,
+       664,
+       849,
+       662
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 316,
+       "length": 7
+      }
+     },
+     {
+      "content": "€1,099.95",
+      "polygon": [
+       1069,
+       650,
+       1165,
+       652,
+       1165,
+       672,
+       1069,
+       671
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 324,
+       "length": 9
+      }
+     },
+     {
+      "content": "Copper",
+      "polygon": [
+       150,
+       662,
+       218,
+       664,
+       218,
+       688,
+       149,
+       686
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 334,
+       "length": 6
+      }
+     },
+     {
+      "content": "pipe",
+      "polygon": [
+       223,
+       664,
+       263,
+       665,
+       262,
+       690,
+       223,
+       688
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 341,
+       "length": 4
+      }
+     },
+     {
+      "content": "15mm",
+      "polygon": [
+       270,
+       665,
+       326,
+       667,
+       326,
+       691,
+       270,
+       690
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 346,
+       "length": 4
+      }
+     },
+     {
+      "content": "(per",
+      "polygon": [
+       334,
+       667,
+       370,
+       668,
+       369,
+       693,
+       333,
+       692
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 351,
+       "length": 4
+      }
+     },
+     {
+      "content": "metre)",
+      "polygon": [
+       376,
+       668,
+       436,
+       670,
+       436,
+       694,
+       375,
+       693
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 356,
+       "length": 6
+      }
+     },
+     {
+      "content": "1",
+      "polygon": [
+       704,
+       681,
+       713,
+       681,
+       713,
+       698,
+       704,
+       697
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 363,
+       "length": 1
+      }
+     },
+     {
+      "content": "€7.35",
+      "polygon": [
+       870,
+       685,
+       926,
+       687,
+       925,
+       705,
+       870,
+       704
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 365,
+       "length": 5
+      }
+     },
+     {
+      "content": "€7.35",
+      "polygon": [
+       1108,
+       693,
+       1163,
+       694,
+       1163,
+       713,
+       1107,
+       712
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 371,
+       "length": 5
+      }
+     },
+     {
+      "content": "Managed",
+      "polygon": [
+       147,
+       703,
+       235,
+       706,
+       234,
+       731,
+       147,
+       727
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 377,
+       "length": 7
+      }
+     },
+     {
+      "content": "VPS",
+      "polygon": [
+       241,
+       706,
+       279,
+       707,
+       279,
+       732,
+       241,
+       731
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 385,
+       "length": 3
+      }
+     },
+     {
+      "content": "hosting",
+      "polygon": [
+       284,
+       707,
+       355,
+       710,
+       354,
+       734,
+       283,
+       732
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 389,
+       "length": 7
+      }
+     },
+     {
+      "content": "-",
+      "polygon": [
+       361,
+       710,
+       368,
+       710,
+       367,
+       735,
+       360,
+       735
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 397,
+       "length": 1
+      }
+     },
+     {
+      "content": "monthly",
+      "polygon": [
+       374,
+       710,
+       448,
+       712,
+       447,
+       737,
+       373,
+       735
+      ],
+      "confidence": 0.889,
+      "span": {
+       "offset": 399,
+       "length": 7
+      }
+     },
+     {
+      "content": "2",
+      "polygon": [
+       700,
+       723,
+       713,
+       723,
+       713,
+       741,
+       700,
+       740
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 407,
+       "length": 1
+      }
+     },
+     {
+      "content": "€189.00",
+      "polygon": [
+       846,
+       726,
+       924,
+       729,
+       924,
+       748,
+       846,
+       746
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 409,
+       "length": 7
+      }
+     },
+     {
+      "content": "€378.00",
+      "polygon": [
+       1083,
+       734,
+       1162,
+       736,
+       1161,
+       756,
+       1083,
+       754
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 417,
+       "length": 7
+      }
+     },
+     {
+      "content": "Subtotal",
+      "polygon": [
+       740,
+       794,
+       818,
+       795,
+       818,
+       816,
+       740,
+       814
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 425,
+       "length": 8
+      }
+     },
+     {
+      "content": "€1,849.30",
+      "polygon": [
+       1064,
+       805,
+       1160,
+       807,
+       1159,
+       827,
+       1064,
+       825
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 434,
+       "length": 9
+      }
+     },
+     {
+      "content": "Tax",
+      "polygon": [
+       739,
+       831,
+       773,
+       831,
+       773,
+       854,
+       738,
+       853
+      ],
+      "confidence": 0.997,
+      "span": {
+       "offset": 444,
+       "length": 3
+      }
+     },
+     {
+      "content": "(20%)",
+      "polygon": [
+       780,
+       832,
+       835,
+       833,
+       835,
+       856,
+       779,
+       854
+      ],
+      "confidence": 0.977,
+      "span": {
+       "offset": 448,
+       "length": 5
+      }
+     },
+     {
+      "content": "€369.86",
+      "polygon": [
+       1081,
+       843,
+       1159,
+       844,
+       1158,
+       863,
+       1080,
+       862
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 454,
+       "length": 7
+      }
+     },
+     {
+      "content": "Total",
+      "polygon": [
+       736,
+       883,
+       792,
+       885,
+       792,
+       906,
+       736,
+       904
+      ],
+      "confidence": 0.997,
+      "span": {
+       "offset": 462,
+       "length": 5
+      }
+     },
+     {
+      "content": "€2,219.16",
+      "polygon": [
+       1052,
+       894,
+       1158,
+       896,
+       1158,
+       918,
+       1052,
+       916
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 468,
+       "length": 9
+      }
+     },
+     {
+      "content": "Amount",
+      "polygon": [
+       735,
+       924,
+       807,
+       926,
+       807,
+       945,
+       735,
+       943
+      ],
+      "confidence": 0.997,
+      "span": {
+       "offset": 478,
+       "length": 6
+      }
+     },
+     {
+      "content": "due",
+      "polygon": [
+       813,
+       926,
+       849,
+       926,
+       849,
+       946,
+       813,
+       945
+      ],
+      "confidence": 0.998,
+      "span": {
+       "offset": 485,
+       "length": 3
+      }
+     },
+     {
+      "content": "€2,219.16",
+      "polygon": [
+       1060,
+       933,
+       1156,
+       936,
+       1156,
+       956,
+       1060,
+       955
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 489,
+       "length": 9
+      }
+     },
+     {
+      "content": "2/10",
+      "polygon": [
+       130,
+       987,
+       169,
+       988,
+       169,
+       1008,
+       130,
+       1007
+      ],
+      "confidence": 0.991,
+      "span": {
+       "offset": 499,
+       "length": 4
+      }
+     },
+     {
+      "content": "Net",
+      "polygon": [
+       175,
+       989,
+       206,
+       990,
+       205,
+       1009,
+       175,
+       1008
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 504,
+       "length": 3
+      }
+     },
+     {
+      "content": "30",
+      "polygon": [
+       211,
+       990,
+       235,
+       990,
+       234,
+       1010,
+       210,
+       1010
+      ],
+      "confidence": 0.998,
+      "span": {
+       "offset": 508,
+       "length": 2
+      }
+     }
+    ],
+    "lines": [
+     {
+      "content": "Bluebird Café",
+      "polygon": [
+       158,
+       143,
+       435,
+       151,
+       434,
+       192,
+       157,
+       183
+      ],
+      "spans": [
+       {
+        "offset": 0,
+        "length": 13
+       }
+      ]
+     },
+     {
+      "content": "88 Rue de Rivoli, 75004 Paris · FR40123456789",
+      "polygon": [
+       155,
+       204,
+       583,
+       217,
+       582,
+       237,
+       154,
+       225
+      ],
+      "spans": [
+       {
+        "offset": 14,
+        "length": 45
+       }
+      ]
+     },
+     {
+      "content": "Invoice 61511",
+      "polygon": [
+       153,
+       283,
+       281,
+       287,
+       281,
+       307,
+       152,
+       303
+      ],
+      "spans": [
+       {
+        "offset": 60,
+        "length": 13
+       }
+      ]
+     },
+     {
+      "content": "Invoice date: 2024-06-02",
+      "polygon": [
+       957,
+       309,
+       1189,
+       315,
+       1188,
+       335,
+       957,
+       329
+      ],
+      "spans": [
+       {
+        "offset": 74,
+        "length": 24
+       }
+      ]
+     },
+     {
+      "content": "For: Summit Outdoor Gear",
+      "polygon": [
+       152,
+       315,
+       400,
+       323,
+       399,
+       344,
+       151,
+       336
+      ],
+      "spans": [
+       {
+        "offset": 99,
+        "length": 24
+       }
+      ]
+     },
+     {
+      "content": "Due date: 2024-07-02",
+      "polygon": [
+       985,
+       340,
+       1189,
+       346,
+       1188,
+       367,
+       985,
+       361
+      ],
+      "spans": [
+       {
+        "offset": 124,
+        "length": 20
+       }
+      ]
+     },
+     {
+      "content": "Description",
+      "polygon": [
+       156,
+       451,
+       256,
+       454,
+       255,
+       475,
+       155,
+       471
+      ],
+      "spans": [
+       {
+        "offset": 145,
+        "length": 11
+       }
+      ]
+     },
+     {
+      "content": "Qty",
+      "polygon": [
+       692,
+       468,
+       723,
+       470,
+       722,
+       490,
+       691,
+       488
+      ],
+      "spans": [
+       {
+        "offset": 157,
+        "length": 3
+       }
+      ]
+     },
+     {
+      "content": "Price",
+      "polygon": [
+       880,
+       474,
+       926,
+       475,
+       926,
+       493,
+       880,
+       492
+      ],
+      "spans": [
+       {
+        "offset": 161,
+        "length": 5
+       }
+      ]
+     },
+     {
+      "content": "Amount",
+      "polygon": [
+       1102,
+       482,
+       1170,
+       484,
+       1170,
+       501,
+       1101,
+       499
+      ],
+      "spans": [
+       {
+        "offset": 167,
+        "length": 6
+       }
+      ]
+     },
+     {
+      "content": "Business cards, 500 pcs",
+      "polygon": [
+       155,
+       494,
+       381,
+       502,
+       381,
+       525,
+       154,
+       517
+      ],
+      "spans": [
+       {
+        "offset": 174,
+        "length": 23
+       }
+      ]
+     },
+     {
+      "content": "2",
+      "polygon": [
+       707,
+       514,
+       720,
+       514,
+       720,
+       532,
+       707,
+       532
+      ],
+      "spans": [
+       {
+        "offset": 198,
+        "length": 1
+       }
+      ]
+     },
+     {
+      "content": "€68.00",
+      "polygon": [
+       865,
+       518,
+       931,
+       520,
+       930,
+       539,
+       864,
+       537
+      ],
+      "spans": [
+       {
+        "offset": 200,
+        "length": 6
+       }
+      ]
+     },
+     {
+      "content": "€136.00",
+      "polygon": [
+       1090,
+       525,
+       1168,
+       527,
+       1168,
+       546,
+       1090,
+       544
+      ],
+      "spans": [
+       {
+        "offset": 207,
+        "length": 7
+       }
+      ]
+     },
+     {
+      "content": "Single-origin beans 1kg",
+      "polygon": [
+       154,
+       536,
+       372,
+       544,
+       371,
+       567,
+       153,
+       560
+      ],
+      "spans": [
+       {
+        "offset": 215,
+        "length": 23
+       }
+      ]
+     },
+     {
+      "content": "5",
+      "polygon": [
+       706,
+       556,
+       718,
+       556,
+       718,
+       573,
+       706,
+       573
+      ],
+      "spans": [
+       {
+        "offset": 239,
+        "length": 1
+       }
+      ]
+     },
+     {
+      "content": "€38.00",
+      "polygon": [
+       862,
+       560,
+       929,
+       562,
+       928,
+       581,
+       862,
+       579
+      ],
+      "spans": [
+       {
+        "offset": 241,
+        "length": 6
+       }
+      ]
+     },
+     {
+      "content": "€190.00",
+      "polygon": [
+       1089,
+       567,
+       1166,
+       569,
+       1166,
+       588,
+       1088,
+       587
+      ],
+      "spans": [
+       {
+        "offset": 248,
+        "length": 7
+       }
+      ]
+     },
+     {
+      "content": "Almond croissant",
+      "polygon": [
+       151,
+       579,
+       313,
+       584,
+       312,
+       605,
+       151,
+       600
+      ],
+      "spans": [
+       {
+        "offset": 256,
+        "length": 16
+       }
+      ]
+     },
+     {
+      "content": "1E+1",
+      "polygon": [
+       670,
+       596,
+       717,
+       596,
+       716,
+       615,
+       670,
+       615
+      ],
+      "spans": [
+       {
+        "offset": 273,
+        "length": 4
+       }
+      ]
+     },
+     {
+      "content": "€3.80",
+      "polygon": [
+       873,
+       603,
+       928,
+       604,
+       927,
+       622,
+       872,
+       621
+      ],
+      "spans": [
+       {
+        "offset": 278,
+        "length": 5
+       }
+      ]
+     },
+     {
+      "content": "€38.00",
+      "polygon": [
+       1099,
+       610,
+       1165,
+       611,
+       1165,
+       630,
+       1099,
+       629
+      ],
+      "spans": [
+       {
+        "offset": 284,
+        "length": 6
+       }
+      ]
+     },
+     {
+      "content": "Laptop docking station",
+      "polygon": [
+       150,
+       620,
+       360,
+       626,
+       359,
+       650,
+       149,
+       643
+      ],
+      "spans": [
+       {
+        "offset": 291,
+        "length": 22
+       }
+      ]
+     },
+     {
+      "content": "5",
+      "polygon": [
+       704,
+       639,
+       716,
+       639,
+       716,
+       656,
+       704,
+       656
+      ],
+      "spans": [
+       {
+        "offset": 314,
+        "length": 1
+       }
+      ]
+     },
+     {
+      "content": "€219.99",
+      "polygon": [
+       849,
+       643,
+       926,
+       644,
+       926,
+       663,
+       849,
+       662
+      ],
+      "spans": [
+       {
+        "offset": 316,
+        "length": 7
+       }
+      ]
+     },
+     {
+      "content": "€1,099.95",
+      "polygon": [
+       1069,
+       649,
+       1164,
+       651,
+       1164,
+       672,
+       1069,
+       670
+      ],
+      "spans": [
+       {
+        "offset": 324,
+        "length": 9
+       }
+      ]
+     },
+     {
+      "content": "Copper pipe 15mm (per metre)",
+      "polygon": [
+       150,
+       662,
+       436,
+       670,
+       435,
+       694,
+       149,
+       686
+      ],
+      "spans": [
+       {
+        "offset": 334,
+        "length": 28
+       }
+      ]
+     },
+     {
+      "content": "1",
+      "polygon": [
+       704,
+       681,
+       713,
+       681,
+       712,
+       698,
+       704,
+       697
+      ],
+      "spans": [
+       {
+        "offset": 363,
+        "length": 1
+       }
+      ]
+     },
+     {
+      "content": "€7.35",
+      "polygon": [
+       870,
+       685,
+       925,
+       687,
+       925,
+       705,
+       869,
+       704
+      ],
+      "spans": [
+       {
+        "offset": 365,
+        "length": 5
+       }
+      ]
+     },
+     {
+      "content": "€7.35",
+      "polygon": [
+       1108,
+       693,
+       1163,
+       694,
+       1162,
+       713,
+       1107,
+       712
+      ],
+      "spans": [
+       {
+        "offset": 371,
+        "length": 5
+       }
+      ]
+     },
+     {
+      "content": "Managed VPS hosting - monthly",
+      "polygon": [
+       147,
+       703,
+       447,
+       712,
+       446,
+       737,
+       146,
+       728
+      ],
+      "spans": [
+       {
+        "offset": 377,
+        "length": 29
+       }
+      ]
+     },
+     {
+      "content": "2",
+      "polygon": [
+       700,
+       723,
+       713,
+       723,
+       713,
+       740,
+       700,
+       740
+      ],
+      "spans": [
+       {
+        "offset": 407,
+        "length": 1
+       }
+      ]
+     },
+     {
+      "content": "€189.00",
+      "polygon": [
+       846,
+       726,
+       924,
+       728,
+       923,
+       748,
+       846,
+       746
+      ],
+      "spans": [
+       {
+        "offset": 409,
+        "length": 7
+       }
+      ]
+     },
+     {
+      "content": "€378.00",
+      "polygon": [
+       1083,
+       734,
+       1161,
+       736,
+       1161,
+       756,
+       1083,
+       753
+      ],
+      "spans": [
+       {
+        "offset": 417,
+        "length": 7
+       }
+      ]
+     },
+     {
+      "content": "Subtotal",
+      "polygon": [
+       740,
+       794,
+       817,
+       795,
+       817,
+       815,
+       739,
+       814
+      ],
+      "spans": [
+       {
+        "offset": 425,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "content": "€1,849.30",
+      "polygon": [
+       1064,
+       805,
+       1159,
+       807,
+       1159,
+       827,
+       1063,
+       825
+      ],
+      "spans": [
+       {
+        "offset": 434,
+        "length": 9
+       }
+      ]
+     },
+     {
+      "content": "Tax (20%)",
+      "polygon": [
+       739,
+       830,
+       835,
+       833,
+       834,
+       856,
+       738,
+       853
+      ],
+      "spans": [
+       {
+        "offset": 444,
+        "length": 9
+       }
+      ]
+     },
+     {
+      "content": "€369.86",
+      "polygon": [
+       1081,
+       842,
+       1158,
+       844,
+       1158,
+       863,
+       1080,
+       862
+      ],
+      "spans": [
+       {
+        "offset": 454,
+        "length": 7
+       }
+      ]
+     },
+     {
+      "content": "Total",
+      "polygon": [
+       736,
+       883,
+       792,
+       885,
+       792,
+       905,
+       736,
+       904
+      ],
+      "spans": [
+       {
+        "offset": 462,
+        "length": 5
+       }
+      ]
+     },
+     {
+      "content": "€2,219.16",
+      "polygon": [
+       1052,
+       894,
+       1158,
+       896,
+       1157,
+       918,
+       1052,
+       916
+      ],
+      "spans": [
+       {
+        "offset": 468,
+        "length": 9
+       }
+      ]
+     },
+     {
+      "content": "Amount due",
+      "polygon": [
+       735,
+       924,
+       849,
+       926,
+       848,
+       946,
+       735,
+       943
+      ],
+      "spans": [
+       {
+        "offset": 478,
+        "length": 10
+       }
+      ]
+     },
+     {
+      "content": "€2,219.16",
+      "polygon": [
+       1060,
+       933,
+       1155,
+       935,
+       1155,
+       956,
+       1060,
+       954
+      ],
+      "spans": [
+       {
+        "offset": 489,
+        "length": 9
+       }
+      ]
+     },
+     {
+      "content": "2/10 Net 30",
+      "polygon": [
+       130,
+       987,
+       234,
+       990,
+       233,
+       1010,
+       129,
+       1007
+      ],
+      "spans": [
+       {
+        "offset": 499,
+        "length": 11
+       }
+      ]
+     }
+    ],
+    "spans": [
+     {
+      "offset": 0,
+      "length": 510
+     }
+    ]
+   }
+  ],
+  "tables": [
+   {
+    "rowCount": 7,
+    "columnCount": 4,
+    "cells": [
+     {
+      "kind": "columnHeader",
+      "rowIndex": 0,
+      "columnIndex": 0,
+      "content": "Description",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         142,
+         411,
+         561,
+         426,
+         560,
+         491,
+         141,
+         478
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 145,
+        "length": 11
+       }
+      ]
+     },
+     {
+      "kind": "columnHeader",
+      "rowIndex": 0,
+      "columnIndex": 1,
+      "content": "Qty",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         561,
+         426,
+         788,
+         434,
+         786,
+         499,
+         560,
+         491
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 157,
+        "length": 3
+       }
+      ]
+     },
+     {
+      "kind": "columnHeader",
+      "rowIndex": 0,
+      "columnIndex": 2,
+      "content": "Price",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         788,
+         434,
+         1002,
+         440,
+         1000,
+         505,
+         786,
+         499
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 161,
+        "length": 5
+       }
+      ]
+     },
+     {
+      "kind": "columnHeader",
+      "rowIndex": 0,
+      "columnIndex": 3,
+      "content": "Amount",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         1002,
+         440,
+         1182,
+         445,
+         1181,
+         511,
+         1000,
+         505
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 167,
+        "length": 6
+       }
+      ]
+     },
+     {
+      "rowIndex": 1,
+      "columnIndex": 0,
+      "content": "Business cards, 500 pcs",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         141,
+         478,
+         560,
+         491,
+         559,
+         539,
+         139,
+         526
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 174,
+        "length": 23
+       }
+      ]
+     },
+     {
+      "rowIndex": 1,
+      "columnIndex": 1,
+      "content": "2",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         560,
+         491,
+         786,
+         499,
+         784,
+         546,
+         559,
+         539
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 198,
+        "length": 1
+       }
+      ]
+     },
+     {
+      "rowIndex": 1,
+      "columnIndex": 2,
+      "content": "€68.00",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         786,
+         499,
+         1000,
+         505,
+         1000,
+         553,
+         784,
+         546
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 200,
+        "length": 6
+       }
+      ]
+     },
+     {
+      "rowIndex": 1,
+      "columnIndex": 3,
+      "content": "€136.00",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         1000,
+         505,
+         1181,
+         511,
+         1180,
+         558,
+         1000,
+         553
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 207,
+        "length": 7
+       }
+      ]
+     },
+     {
+      "rowIndex": 2,
+      "columnIndex": 0,
+      "content": "Single-origin beans 1kg",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         139,
+         526,
+         559,
+         539,
+         557,
+         581,
+         138,
+         567
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 215,
+        "length": 23
+       }
+      ]
+     },
+     {
+      "rowIndex": 2,
+      "columnIndex": 1,
+      "content": "5",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         559,
+         539,
+         784,
+         546,
+         783,
+         588,
+         557,
+         581
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 239,
+        "length": 1
+       }
+      ]
+     },
+     {
+      "rowIndex": 2,
+      "columnIndex": 2,
+      "content": "€38.00",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         784,
+         546,
+         1000,
+         553,
+         999,
+         594,
+         783,
+         588
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 241,
+        "length": 6
+       }
+      ]
+     },
+     {
+      "rowIndex": 2,
+      "columnIndex": 3,
+      "content": "€190.00",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         1000,
+         553,
+         1180,
+         558,
+         1179,
+         599,
+         999,
+         594
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 248,
+        "length": 7
+       }
+      ]
+     },
+     {
+      "rowIndex": 3,
+      "columnIndex": 0,
+      "content": "Almond croissant",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         138,
+         567,
+         557,
+         581,
+         556,
+         623,
+         137,
+         610
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 256,
+        "length": 16
+       }
+      ]
+     },
+     {
+      "rowIndex": 3,
+      "columnIndex": 1,
+      "content": "1E+1",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         557,
+         581,
+         783,
+         588,
+         783,
+         630,
+         556,
+         623
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 273,
+        "length": 4
+       }
+      ]
+     },
+     {
+      "rowIndex": 3,
+      "columnIndex": 2,
+      "content": "€3.80",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         783,
+         588,
+         999,
+         594,
+         997,
+         636,
+         783,
+         630
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 278,
+        "length": 5
+       }
+      ]
+     },
+     {
+      "rowIndex": 3,
+      "columnIndex": 3,
+      "content": "€38.00",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         999,
+         594,
+         1179,
+         599,
+         1178,
+         641,
+         997,
+         636
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 284,
+        "length": 6
+       }
+      ]
+     },
+     {
+      "rowIndex": 4,
+      "columnIndex": 0,
+      "content": "Laptop docking station",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         137,
+         610,
+         556,
+         623,
+         556,
+         665,
+         136,
+         651
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 291,
+        "length": 22
+       }
+      ]
+     },
+     {
+      "rowIndex": 4,
+      "columnIndex": 1,
+      "content": "5",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         556,
+         623,
+         783,
+         630,
+         782,
+         673,
+         556,
+         665
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 314,
+        "length": 1
+       }
+      ]
+     },
+     {
+      "rowIndex": 4,
+      "columnIndex": 2,
+      "content": "€219.99",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         783,
+         630,
+         997,
+         636,
+         996,
+         680,
+         782,
+         673
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 316,
+        "length": 7
+       }
+      ]
+     },
+     {
+      "rowIndex": 4,
+      "columnIndex": 3,
+      "content": "€1,099.95",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         997,
+         636,
+         1178,
+         641,
+         1177,
+         684,
+         996,
+         680
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 324,
+        "length": 9
+       }
+      ]
+     },
+     {
+      "rowIndex": 5,
+      "columnIndex": 0,
+      "content": "Copper pipe 15mm (per metre)",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         136,
+         651,
+         556,
+         665,
+         555,
+         705,
+         135,
+         692
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 334,
+        "length": 28
+       }
+      ]
+     },
+     {
+      "rowIndex": 5,
+      "columnIndex": 1,
+      "content": "1",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         556,
+         665,
+         782,
+         673,
+         781,
+         714,
+         555,
+         705
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 363,
+        "length": 1
+       }
+      ]
+     },
+     {
+      "rowIndex": 5,
+      "columnIndex": 2,
+      "content": "€7.35",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         782,
+         673,
+         996,
+         680,
+         996,
+         720,
+         781,
+         714
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 365,
+        "length": 5
+       }
+      ]
+     },
+     {
+      "rowIndex": 5,
+      "columnIndex": 3,
+      "content": "€7.35",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         996,
+         680,
+         1177,
+         684,
+         1176,
+         725,
+         996,
+         720
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 371,
+        "length": 5
+       }
+      ]
+     },
+     {
+      "rowIndex": 6,
+      "columnIndex": 0,
+      "content": "Managed VPS hosting - monthly",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         135,
+         692,
+         555,
+         705,
+         554,
+         749,
+         134,
+         734
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 377,
+        "length": 29
+       }
+      ]
+     },
+     {
+      "rowIndex": 6,
+      "columnIndex": 1,
+      "content": "2",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         555,
+         705,
+         781,
+         714,
+         780,
+         755,
+         554,
+         749
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 407,
+        "length": 1
+       }
+      ]
+     },
+     {
+      "rowIndex": 6,
+      "columnIndex": 2,
+      "content": "€189.00",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         781,
+         714,
+         996,
+         720,
+         995,
+         762,
+         780,
+         755
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 409,
+        "length": 7
+       }
+      ]
+     },
+     {
+      "rowIndex": 6,
+      "columnIndex": 3,
+      "content": "€378.00",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         996,
+         720,
+         1176,
+         725,
+         1175,
+         767,
+         995,
+         762
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 417,
+        "length": 7
+       }
+      ]
+     }
+    ],
+    "boundingRegions": [
+     {
+      "pageNumber": 1,
+      "polygon": [
+       149,
+       409,
+       1181,
+       439,
+       1171,
+       769,
+       138,
+       738
+      ]
+     }
+    ],
+    "spans": [
+     {
+      "offset": 145,
+      "length": 279
+     }
+    ]
+   },
+   {
+    "rowCount": 4,
+    "columnCount": 2,
+    "cells": [
+     {
+      "rowIndex": 0,
+      "columnIndex": 0,
+      "content": "Subtotal",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         724,
+         780,
+         948,
+         788,
+         948,
+         829,
+         723,
+         820
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 425,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "rowIndex": 0,
+      "columnIndex": 1,
+      "content": "€1,849.30",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         948,
+         788,
+         1170,
+         798,
+         1170,
+         838,
+         948,
+         829
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 434,
+        "length": 9
+       }
+      ]
+     },
+     {
+      "rowIndex": 1,
+      "columnIndex": 0,
+      "content": "Tax (20%)",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         723,
+         820,
+         948,
+         829,
+         948,
+         874,
+         723,
+         865
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 444,
+        "length": 9
+       }
+      ]
+     },
+     {
+      "rowIndex": 1,
+      "columnIndex": 1,
+      "content": "€369.86",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         948,
+         829,
+         1170,
+         838,
+         1170,
+         883,
+         948,
+         874
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 454,
+        "length": 7
+       }
+      ]
+     },
+     {
+      "rowIndex": 2,
+      "columnIndex": 0,
+      "content": "Total",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         723,
+         865,
+         948,
+         874,
+         947,
+         919,
+         722,
+         911
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 462,
+        "length": 5
+       }
+      ]
+     },
+     {
+      "rowIndex": 2,
+      "columnIndex": 1,
+      "content": "€2,219.16",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         948,
+         874,
+         1170,
+         883,
+         1170,
+         929,
+         947,
+         919
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 468,
+        "length": 9
+       }
+      ]
+     },
+     {
+      "rowIndex": 3,
+      "columnIndex": 0,
+      "content": "Amount due",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         722,
+         911,
+         947,
+         919,
+         947,
+         958,
+         722,
+         950
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 478,
+        "length": 10
+       }
+      ]
+     },
+     {
+      "rowIndex": 3,
+      "columnIndex": 1,
+      "content": "€2,219.16",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         947,
+         919,
+         1170,
+         929,
+         1170,
+         967,
+         947,
+         958
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 489,
+        "length": 9
+       }
+      ]
+     }
+    ],
+    "boundingRegions": [
+     {
+      "pageNumber": 1,
+      "polygon": [
+       727,
+       786,
+       1173,
+       791,
+       1172,
+       959,
+       725,
+       954
+      ]
+     }
+    ],
+    "spans": [
+     {
+      "offset": 425,
+      "length": 73
+     }
+    ]
+   }
+  ],
+  "styles": [],
+  "documents": [
+   {
+    "docType": "invoice",
+    "boundingRegions": [
+     {
+      "pageNumber": 1,
+      "polygon": [
+       0,
+       0,
+       1297,
+       0,
+       1297,
+       1794,
+       0,
+       1794
+      ]
+     }
+    ],
+    "fields": {
+     "AmountDue": {
+      "type": "currency",
+      "valueCurrency": {
+       "currencySymbol": "€",
+       "amount": 2219.16,
+       "currencyCode": "EUR"
+      },
+      "content": "€2,219.16",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         1060,
+         933,
+         1156,
+         936,
+         1156,
+         956,
+         1060,
+         955
+        ]
+       }
+      ],
+      "confidence": 0.982,
+      "spans": [
+       {
+        "offset": 489,
+        "length": 9
+       }
+      ]
+     },
+     "CustomerName": {
+      "type": "string",
+      "valueString": "Summit Outdoor Gear",
+      "content": "Summit Outdoor Gear",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         196,
+         316,
+         401,
+         324,
+         400,
+         346,
+         195,
+         338
+        ]
+       }
+      ],
+      "confidence": 0.551,
+      "spans": [
+       {
+        "offset": 104,
+        "length": 19
+       }
+      ]
+     },
+     "DueDate": {
+      "type": "date",
+      "valueDate": "2024-07-02",
+      "content": "2024-07-02",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         1081,
+         343,
+         1189,
+         346,
+         1189,
+         367,
+         1081,
+         363
+        ]
+       }
+      ],
+      "confidence": 0.983,
+      "spans": [
+       {
+        "offset": 134,
+        "length": 10
+       }
+      ]
+     },
+     "InvoiceDate": {
+      "type": "date",
+      "valueDate": "2024-06-02",
+      "content": "2024-06-02",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         1081,
+         312,
+         1189,
+         315,
+         1189,
+         335,
+         1081,
+         332
+        ]
+       }
+      ],
+      "confidence": 0.984,
+      "spans": [
+       {
+        "offset": 88,
+        "length": 10
+       }
+      ]
+     },
+     "InvoiceId": {
+      "type": "string",
+      "valueString": "61511",
+      "content": "61511",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         225,
+         286,
+         282,
+         287,
+         281,
+         307,
+         225,
+         305
+        ]
+       }
+      ],
+      "confidence": 0.983,
+      "spans": [
+       {
+        "offset": 68,
+        "length": 5
+       }
+      ]
+     },
+     "InvoiceTotal": {
+      "type": "currency",
+      "valueCurrency": {
+       "currencySymbol": "€",
+       "amount": 2219.16,
+       "currencyCode": "EUR"
+      },
+      "content": "€2,219.16",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         1052,
+         894,
+         1158,
+         896,
+         1158,
+         918,
+         1052,
+         916
+        ]
+       }
+      ],
+      "confidence": 0.98,
+      "spans": [
+       {
+        "offset": 468,
+        "length": 9
+       }
+      ]
+     },
+     "Items": {
+      "type": "array",
+      "valueArray": [
+       {
+        "type": "object",
+        "valueObject": {
+         "Amount": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "€",
+           "amount": 136.0,
+           "currencyCode": "EUR"
+          },
+          "content": "€136.00",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             1090,
+             525,
+             1169,
+             528,
+             1169,
+             547,
+             1090,
+             545
+            ]
+           }
+          ],
+          "confidence": 0.926,
+          "spans": [
+           {
+            "offset": 207,
+            "length": 7
+           }
+          ]
+         },
+         "Description": {
+          "type": "string",
+          "valueString": "Business cards, 500 pcs",
+          "content": "Business cards, 500 pcs",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             155,
+             494,
+             382,
+             501,
+             381,
+             525,
+             154,
+             518
+            ]
+           }
+          ],
+          "confidence": 0.929,
+          "spans": [
+           {
+            "offset": 174,
+            "length": 23
+           }
+          ]
+         },
+         "Quantity": {
+          "type": "number",
+          "valueNumber": 2,
+          "content": "2",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             707,
+             514,
+             720,
+             514,
+             720,
+             532,
+             707,
+             531
+            ]
+           }
+          ],
+          "confidence": 0.925,
+          "spans": [
+           {
+            "offset": 198,
+            "length": 1
+           }
+          ]
+         },
+         "UnitPrice": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "€",
+           "amount": 68.0,
+           "currencyCode": "EUR"
+          },
+          "content": "€68.00",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             865,
+             518,
+             931,
+             520,
+             931,
+             539,
+             864,
+             537
+            ]
+           }
+          ],
+          "confidence": 0.925,
+          "spans": [
+           {
+            "offset": 200,
+            "length": 6
+           }
+          ]
+         }
+        },
+        "content": "Business cards, 500 pcs\n2\n€68.00\n€136.00",
+        "boundingRegions": [
+         {
+          "pageNumber": 1,
+          "polygon": [
+           155,
+           494,
+           1170,
+           525,
+           1169,
+           549,
+           154,
+           518
+          ]
+         }
+        ],
+        "confidence": 0.93,
+        "spans": [
+         {
+          "offset": 174,
+          "length": 40
+         }
+        ]
+       },
+       {
+        "type": "object",
+        "valueObject": {
+         "Amount": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "€",
+           "amount": 190.0,
+           "currencyCode": "EUR"
+          },
+          "content": "€190.00",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             1089,
+             567,
+             1167,
+             569,
+             1167,
+             589,
+             1089,
+             587
+            ]
+           }
+          ],
+          "confidence": 0.926,
+          "spans": [
+           {
+            "offset": 248,
+            "length": 7
+           }
+          ]
+         },
+         "Description": {
+          "type": "string",
+          "valueString": "Single-origin beans 1kg",
+          "content": "Single-origin beans 1kg",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             154,
+             537,
+             374,
+             543,
+             373,
+             568,
+             153,
+             562
+            ]
+           }
+          ],
+          "confidence": 0.918,
+          "spans": [
+           {
+            "offset": 215,
+            "length": 23
+           }
+          ]
+         },
+         "Quantity": {
+          "type": "number",
+          "valueNumber": 5,
+          "content": "5",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             706,
+             556,
+             718,
+             556,
+             718,
+             574,
+             706,
+             573
+            ]
+           }
+          ],
+          "confidence": 0.925,
+          "spans": [
+           {
+            "offset": 239,
+            "length": 1
+           }
+          ]
+         },
+         "UnitPrice": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "€",
+           "amount": 38.0,
+           "currencyCode": "EUR"
+          },
+          "content": "€38.00",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             862,
+             560,
+             929,
+             562,
+             929,
+             581,
+             862,
+             579
+            ]
+           }
+          ],
+          "confidence": 0.923,
+          "spans": [
+           {
+            "offset": 241,
+            "length": 6
+           }
+          ]
+         }
+        },
+        "content": "Single-origin beans 1kg\n5\n€38.00\n€190.00",
+        "boundingRegions": [
+         {
+          "pageNumber": 1,
+          "polygon": [
+           154,
+           536,
+           1168,
+           566,
+           1167,
+           591,
+           153,
+           562
+          ]
+         }
+        ],
+        "confidence": 0.926,
+        "spans": [
+         {
+          "offset": 215,
+          "length": 40
+         }
+        ]
+       },
+       {
+        "type": "object",
+        "valueObject": {
+         "Amount": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "€",
+           "amount": 38.0,
+           "currencyCode": "EUR"
+          },
+          "content": "€38.00",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             1099,
+             610,
+             1166,
+             611,
+             1166,
+             631,
+             1099,
+             629
+            ]
+           }
+          ],
+          "confidence": 0.925,
+          "spans": [
+           {
+            "offset": 284,
+            "length": 6
+           }
+          ]
+         },
+         "Description": {
+          "type": "string",
+          "valueString": "Almond croissant",
+          "content": "Almond croissant",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             151,
+             578,
+             314,
+             584,
+             313,
+             606,
+             150,
+             600
+            ]
+           }
+          ],
+          "confidence": 0.904,
+          "spans": [
+           {
+            "offset": 256,
+            "length": 16
+           }
+          ]
+         },
+         "Quantity": {
+          "type": "number",
+          "valueNumber": 1,
+          "content": "1E+1",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             670,
+             596,
+             717,
+             597,
+             717,
+             616,
+             670,
+             615
+            ]
+           }
+          ],
+          "confidence": 0.926,
+          "spans": [
+           {
+            "offset": 273,
+            "length": 4
+           }
+          ]
+         },
+         "UnitPrice": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "€",
+           "amount": 3.8,
+           "currencyCode": "EUR"
+          },
+          "content": "€3.80",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             873,
+             603,
+             928,
+             604,
+             928,
+             623,
+             873,
+             622
+            ]
+           }
+          ],
+          "confidence": 0.924,
+          "spans": [
+           {
+            "offset": 278,
+            "length": 5
+           }
+          ]
+         }
+        },
+        "content": "Almond croissant\n1E+1\n€3.80\n€38.00",
+        "boundingRegions": [
+         {
+          "pageNumber": 1,
+          "polygon": [
+           151,
+           579,
+           1167,
+           602,
+           1166,
+           631,
+           150,
+           608
+          ]
+         }
+        ],
+        "confidence": 0.923,
+        "spans": [
+         {
+          "offset": 256,
+          "length": 34
+         }
+        ]
+       },
+       {
+        "type": "object",
+        "valueObject": {
+         "Amount": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "€",
+           "amount": 1099.95,
+           "currencyCode": "EUR"
+          },
+          "content": "€1,099.95",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             1069,
+             650,
+             1165,
+             652,
+             1165,
+             672,
+             1069,
+             671
+            ]
+           }
+          ],
+          "confidence": 0.926,
+          "spans": [
+           {
+            "offset": 324,
+            "length": 9
+           }
+          ]
+         },
+         "Description": {
+          "type": "string",
+          "valueString": "Laptop docking station",
+          "content": "Laptop docking station",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             150,
+             619,
+             361,
+             626,
+             360,
+             651,
+             149,
+             644
+            ]
+           }
+          ],
+          "confidence": 0.918,
+          "spans": [
+           {
+            "offset": 291,
+            "length": 22
+           }
+          ]
+         },
+         "Quantity": {
+          "type": "number",
+          "valueNumber": 5,
+          "content": "5",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             704,
+             639,
+             716,
+             639,
+             716,
+             656,
+             704,
+             656
+            ]
+           }
+          ],
+          "confidence": 0.923,
+          "spans": [
+           {
+            "offset": 314,
+            "length": 1
+           }
+          ]
+         },
+         "UnitPrice": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "€",
+           "amount": 219.99,
+           "currencyCode": "EUR"
+          },
+          "content": "€219.99",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             849,
+             643,
+             927,
+             644,
+             926,
+             664,
+             849,
+             662
+            ]
+           }
+          ],
+          "confidence": 0.925,
+          "spans": [
+           {
+            "offset": 316,
+            "length": 7
+           }
+          ]
+         }
+        },
+        "content": "Laptop docking station\n5\n€219.99\n€1,099.95",
+        "boundingRegions": [
+         {
+          "pageNumber": 1,
+          "polygon": [
+           150,
+           620,
+           1166,
+           648,
+           1165,
+           674,
+           149,
+           645
+          ]
+         }
+        ],
+        "confidence": 0.926,
+        "spans": [
+         {
+          "offset": 291,
+          "length": 42
+         }
+        ]
+       },
+       {
+        "type": "object",
+        "valueObject": {
+         "Amount": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "€",
+           "amount": 7.35,
+           "currencyCode": "EUR"
+          },
+          "content": "€7.35",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             1108,
+             693,
+             1163,
+             694,
+             1163,
+             713,
+             1107,
+             712
+            ]
+           }
+          ],
+          "confidence": 0.927,
+          "spans": [
+           {
+            "offset": 371,
+            "length": 5
+           }
+          ]
+         },
+         "Description": {
+          "type": "string",
+          "valueString": "Copper pipe 15mm (per metre)",
+          "content": "Copper pipe 15mm (per metre)",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             150,
+             662,
+             437,
+             670,
+             436,
+             695,
+             149,
+             687
+            ]
+           }
+          ],
+          "confidence": 0.938,
+          "spans": [
+           {
+            "offset": 334,
+            "length": 28
+           }
+          ]
+         },
+         "Quantity": {
+          "type": "number",
+          "valueNumber": 1,
+          "content": "1",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             704,
+             681,
+             713,
+             681,
+             713,
+             698,
+             704,
+             697
+            ]
+           }
+          ],
+          "confidence": 0.923,
+          "spans": [
+           {
+            "offset": 363,
+            "length": 1
+           }
+          ]
+         },
+         "UnitPrice": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "€",
+           "amount": 7.35,
+           "currencyCode": "EUR"
+          },
+          "content": "€7.35",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             870,
+             685,
+             926,
+             687,
+             925,
+             705,
+             870,
+             704
+            ]
+           }
+          ],
+          "confidence": 0.925,
+          "spans": [
+           {
+            "offset": 365,
+            "length": 5
+           }
+          ]
+         }
+        },
+        "content": "Copper pipe 15mm (per metre)\n1\n€7.35\n€7.35",
+        "boundingRegions": [
+         {
+          "pageNumber": 1,
+          "polygon": [
+           150,
+           662,
+           1164,
+           690,
+           1163,
+           715,
+           149,
+           687
+          ]
+         }
+        ],
+        "confidence": 0.933,
+        "spans": [
+         {
+          "offset": 334,
+          "length": 42
+         }
+        ]
+       },
+       {
+        "type": "object",
+        "valueObject": {
+         "Amount": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "€",
+           "amount": 378.0,
+           "currencyCode": "EUR"
+          },
+          "content": "€378.00",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             1083,
+             734,
+             1162,
+             736,
+             1161,
+             756,
+             1083,
+             754
+            ]
+           }
+          ],
+          "confidence": 0.926,
+          "spans": [
+           {
+            "offset": 417,
+            "length": 7
+           }
+          ]
+         },
+         "Description": {
+          "type": "string",
+          "valueString": "Managed VPS hosting - monthly",
+          "content": "Managed VPS hosting - monthly",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             147,
+             703,
+             448,
+             711,
+             447,
+             737,
+             146,
+             729
+            ]
+           }
+          ],
+          "confidence": 0.938,
+          "spans": [
+           {
+            "offset": 377,
+            "length": 29
+           }
+          ]
+         },
+         "Quantity": {
+          "type": "number",
+          "valueNumber": 2,
+          "content": "2",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             700,
+             723,
+             713,
+             723,
+             713,
+             741,
+             700,
+             740
+            ]
+           }
+          ],
+          "confidence": 0.925,
+          "spans": [
+           {
+            "offset": 407,
+            "length": 1
+           }
+          ]
+         },
+         "UnitPrice": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "€",
+           "amount": 189.0,
+           "currencyCode": "EUR"
+          },
+          "content": "€189.00",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             846,
+             726,
+             924,
+             729,
+             924,
+             748,
+             846,
+             746
+            ]
+           }
+          ],
+          "confidence": 0.925,
+          "spans": [
+           {
+            "offset": 409,
+            "length": 7
+           }
+          ]
+         }
+        },
+        "content": "Managed VPS hosting - monthly\n2\n€189.00\n€378.00",
+        "boundingRegions": [
+         {
+          "pageNumber": 1,
+          "polygon": [
+           147,
+           702,
+           1162,
+           735,
+           1161,
+           761,
+           146,
+           728
+          ]
+         }
+        ],
+        "confidence": 0.929,
+        "spans": [
+         {
+          "offset": 377,
+          "length": 47
+         }
+        ]
+       }
+      ]
+     },
+     "SubTotal": {
+      "type": "currency",
+      "valueCurrency": {
+       "currencySymbol": "€",
+       "amount": 1849.3,
+       "currencyCode": "EUR"
+      },
+      "content": "€1,849.30",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         1064,
+         805,
+         1160,
+         807,
+         1159,
+         827,
+         1064,
+         825
+        ]
+       }
+      ],
+      "confidence": 0.983,
+      "spans": [
+       {
+        "offset": 434,
+        "length": 9
+       }
+      ]
+     },
+     "TotalTax": {
+      "type": "currency",
+      "valueCurrency": {
+       "currencySymbol": "€",
+       "amount": 369.86,
+       "currencyCode": "EUR"
+      },
+      "content": "€369.86",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         1081,
+         843,
+         1159,
+         844,
+         1158,
+         863,
+         1080,
+         862
+        ]
+       }
+      ],
+      "confidence": 0.983,
+      "spans": [
+       {
+        "offset": 454,
+        "length": 7
+       }
+      ]
+     },
+     "VendorAddress": {
+      "type": "address",
+      "content": "88 Rue de Rivoli, 75004 Paris\nFR40123456789",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         155,
+         204,
+         584,
+         217,
+         583,
+         238,
+         154,
+         225
+        ]
+       }
+      ],
+      "confidence": 0.44,
+      "spans": [
+       {
+        "offset": 14,
+        "length": 29
+       },
+       {
+        "offset": 46,
+        "length": 13
+       }
+      ],
+      "valueAddress": {
+       "houseNumber": "88",
+       "road": "Rue de Rivoli",
+       "postalCode": "75004",
+       "city": "Paris",
+       "streetAddress": "88 Rue de Rivoli"
+      }
+     },
+     "VendorAddressRecipient": {
+      "type": "string",
+      "valueString": "Bluebird Café",
+      "content": "Bluebird Café",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         158,
+         142,
+         436,
+         151,
+         435,
+         193,
+         157,
+         184
+        ]
+       }
+      ],
+      "confidence": 0.942,
+      "spans": [
+       {
+        "offset": 0,
+        "length": 13
+       }
+      ]
+     },
+     "VendorName": {
+      "type": "string",
+      "valueString": "Bluebird Café",
+      "content": "Bluebird Café",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         158,
+         142,
+         436,
+         151,
+         435,
+         193,
+         157,
+         184
+        ]
+       }
+      ],
+      "confidence": 0.942,
+      "spans": [
+       {
+        "offset": 0,
+        "length": 13
+       }
+      ]
+     }
+    },
+    "confidence": 1,
+    "spans": [
+     {
+      "offset": 0,
+      "length": 510
+     }
+    ]
+   }
+  ],
+  "contentFormat": "text"
+ }
+}
