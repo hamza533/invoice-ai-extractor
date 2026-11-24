@@ -18,7 +18,7 @@ class Settings(BaseSettings):
     azure_di_key: str = ""
     azure_di_api_version: str = "2024-11-30"
     gemini_api_key: str = ""
-    llm_model: str = "gemini-2.5-flash"
+    llm_model: str = "gemini-3.6-flash"
     llm_fallback: bool = True
     extraction_mode: Literal["azure", "mock"] = "azure"
 
@@ -64,8 +64,9 @@ class Settings(BaseSettings):
 
     # List prices used for cost reporting (USD)
     azure_price_per_page: Decimal = Decimal("0.01")
-    llm_price_per_mtok_in: Decimal = Decimal("0.30")
-    llm_price_per_mtok_out: Decimal = Decimal("2.50")
+    # gemini-3.6-flash list price (Gemini API pricing page, 2026-11)
+    llm_price_per_mtok_in: Decimal = Decimal("1.50")
+    llm_price_per_mtok_out: Decimal = Decimal("7.50")
 
     @field_validator("database_url")
     @classmethod

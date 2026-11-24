@@ -6,9 +6,9 @@ from decimal import Decimal
 import httpx
 import pytest
 
-from app import azure_di, llm
+from app import azure_di, llm, pipeline
 from app.config import Settings
-from app.extraction import request_with_retry
+from app.extraction import ExtractionError, PermanentExtractionError, request_with_retry
 from app.files import UploadRejected, inspect, sniff
 from app.normalize import comparable, normalize_field, parse_amount, parse_date
 from app.validation import DuplicateMatch, Rules, validate
@@ -225,13 +225,51 @@ def test_llm_fills_fields_with_validated_structured_output() -> None:
             },
         )
 
-    settings = Settings(gemini_api_key="g", llm_model="gemini-2.5-flash")
+    settings = Settings(gemini_api_key="g", llm_model="gemini-3.6-flash")
     with httpx.Client(transport=httpx.MockTransport(handler)) as client:
         result = llm.extract_fields(
             b"%PDF", "application/pdf", ["currency", "subtotal"], settings, client
         )
     assert result.values["subtotal"].value == "1250.00"
     assert result.input_tokens == 1800 and result.output_tokens == 60
+
+
+def test_llm_unknown_model_is_a_permanent_error() -> None:
+    # A retired model returns 404; retrying forever would only burn the job's attempts.
+    def handler(request: httpx.Request) -> httpx.Response:
+        return httpx.Response(404, json={"error": {"status": "NOT_FOUND"}})
+
+    settings = Settings(gemini_api_key="g", llm_model="gemini-retired")
+    with (
+        httpx.Client(transport=httpx.MockTransport(handler)) as client,
+        pytest.raises(PermanentExtractionError, match="LLM_MODEL"),
+    ):
+        llm.extract_fields(b"%PDF", "application/pdf", ["currency"], settings, client)
+
+
+def test_failed_llm_fallback_keeps_the_azure_result(monkeypatch: pytest.MonkeyPatch) -> None:
+    settings = Settings(
+        extraction_mode="azure",
+        azure_di_endpoint="https://di",
+        azure_di_key="k",
+        gemini_api_key="g",
+    )
+    monkeypatch.setattr(pipeline, "get_settings", lambda: settings)
+    monkeypatch.setattr(azure_di, "analyze", lambda *args, **kwargs: AZURE_RESULT)
+    calls: list[list[str]] = []
+
+    def gemini_down(data: bytes, content_type: str, names: list[str], s: Settings) -> None:
+        calls.append(names)
+        raise ExtractionError("Gemini returned 503")
+
+    monkeypatch.setattr(llm, "extract_fields", gemini_down)
+    # threshold 1.0 makes every required field "weak", so the fallback is attempted
+    result, usage, llm_model = pipeline.run_extraction(b"%PDF", "application/pdf", 1.0, True)
+    assert calls, "the fallback should have been tried"
+    assert llm_model is None
+    assert [u.provider for u in usage] == ["azure"]
+    assert result.fields["invoice_number"].value == "INV-2024-8841"
+    assert result.fields["invoice_number"].source == "azure"
 
 
 def test_llm_confidence_is_halved_when_value_is_not_in_ocr_text() -> None:

@@ -124,6 +124,11 @@ def extract_fields(
     latency_ms = int((time.monotonic() - started) * 1000)
     if response.status_code in (400, 401, 403):
         raise PermanentExtractionError(f"Gemini rejected the request ({response.status_code}).")
+    if response.status_code == 404:
+        # Retired or misspelled model: retrying cannot help.
+        raise PermanentExtractionError(
+            f"Gemini model {settings.llm_model!r} was not found (check LLM_MODEL)."
+        )
     if response.status_code != 200:
         raise ExtractionError(f"Gemini returned {response.status_code}")
 
