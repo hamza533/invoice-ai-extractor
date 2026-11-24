@@ -1,0 +1,252 @@
+{
+  "documents": {
+    "pageH": 1427,
+    "rows": [
+      {
+        "x": 280,
+        "y": 502,
+        "w": 1616,
+        "h": 65,
+        "text": "document-row"
+      },
+      {
+        "x": 280,
+        "y": 567,
+        "w": 1616,
+        "h": 65,
+        "text": "document-row"
+      },
+      {
+        "x": 280,
+        "y": 632,
+        "w": 1616,
+        "h": 65,
+        "text": "document-row"
+      },
+      {
+        "x": 280,
+        "y": 697,
+        "w": 1616,
+        "h": 65,
+        "text": "document-row"
+      },
+      {
+        "x": 280,
+        "y": 762,
+        "w": 1616,
+        "h": 65,
+        "text": "document-row"
+      },
+      {
+        "x": 280,
+        "y": 827,
+        "w": 1616,
+        "h": 65,
+        "text": "document-row"
+      },
+      {
+        "x": 280,
+        "y": 892,
+        "w": 1616,
+        "h": 65,
+        "text": "document-row"
+      },
+      {
+        "x": 280,
+        "y": 957,
+        "w": 1616,
+        "h": 65,
+        "text": "document-row"
+      },
+      {
+        "x": 280,
+        "y": 1022,
+        "w": 1616,
+        "h": 65,
+        "text": "document-row"
+      },
+      {
+        "x": 280,
+        "y": 1087,
+        "w": 1616,
+        "h": 65,
+        "text": "document-row"
+      },
+      {
+        "x": 280,
+        "y": 1152,
+        "w": 1616,
+        "h": 65,
+        "text": "document-row"
+      },
+      {
+        "x": 280,
+        "y": 1217,
+        "w": 1616,
+        "h": 65,
+        "text": "document-row"
+      },
+      {
+        "x": 280,
+        "y": 1282,
+        "w": 1616,
+        "h": 65,
+        "text": "document-row"
+      }
+    ],
+    "table": {
+      "x": 280,
+      "y": 466,
+      "w": 1616,
+      "h": 880,
+      "text": "documents-table"
+    },
+    "stats": {
+      "x": 280,
+      "y": 174,
+      "w": 1616,
+      "h": 140,
+      "text": "stats"
+    },
+    "tabs": {
+      "x": 304,
+      "y": 350,
+      "w": 71,
+      "h": 36,
+      "text": "tab-all"
+    }
+  },
+  "reviewNorthwind": {
+    "pageH": 1080,
+    "canvas": {
+      "x": 281,
+      "y": 188,
+      "w": 782,
+      "h": 1106,
+      "text": "page-canvas"
+    },
+    "bboxes": [],
+    "vendorField": {
+      "x": 1128,
+      "y": 289,
+      "w": 368,
+      "h": 62,
+      "text": "field-vendor_name"
+    },
+    "invoiceField": {
+      "x": 1128,
+      "y": 437,
+      "w": 368,
+      "h": 62,
+      "text": "field-invoice_number"
+    },
+    "approve": {
+      "x": 1712,
+      "y": 1029,
+      "w": 184,
+      "h": 40,
+      "text": "approve-button"
+    }
+  },
+  "reviewAcme": {
+    "pageH": 1080,
+    "diagnostics": {
+      "x": 1112,
+      "y": 188,
+      "w": 784,
+      "h": 92,
+      "text": "diagnostics"
+    },
+    "issues": [
+      {
+        "x": 1112,
+        "y": 216,
+        "w": 784,
+        "h": 64,
+        "text": "issue-card"
+      }
+    ],
+    "lineItems": {
+      "x": 1128,
+      "y": 980,
+      "w": 752,
+      "h": 139,
+      "text": "line-items"
+    }
+  },
+  "exports": {
+    "pageH": 1080,
+    "rows": [
+      {
+        "x": 280,
+        "y": 596,
+        "w": 1616,
+        "h": 53,
+        "text": "export-row"
+      },
+      {
+        "x": 280,
+        "y": 649,
+        "w": 1616,
+        "h": 53,
+        "text": "export-row"
+      },
+      {
+        "x": 280,
+        "y": 702,
+        "w": 1616,
+        "h": 53,
+        "text": "export-row"
+      },
+      {
+        "x": 280,
+        "y": 755,
+        "w": 1616,
+        "h": 53,
+        "text": "export-row"
+      },
+      {
+        "x": 280,
+        "y": 808,
+        "w": 1616,
+        "h": 53,
+        "text": "export-row"
+      },
+      {
+        "x": 280,
+        "y": 861,
+        "w": 1616,
+        "h": 53,
+        "text": "export-row"
+      }
+    ],
+    "table": {
+      "x": 280,
+      "y": 560,
+      "w": 1616,
+      "h": 353,
+      "text": "exports-table"
+    },
+    "csv": {
+      "x": 840,
+      "y": 290,
+      "w": 155,
+      "h": 36,
+      "text": "csv-invoices"
+    },
+    "sheets": {
+      "x": 296,
+      "y": 290,
+      "w": 496,
+      "h": 36,
+      "text": "export-sheets"
+    },
+    "webhook": {
+      "x": 1384,
+      "y": 290,
+      "w": 190,
+      "h": 36,
+      "text": "export-webhook"
+    }
+  }
+}
