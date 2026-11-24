@@ -21,9 +21,11 @@
 - Data and sessions survive `docker compose restart`; the worker stops cleanly on SIGTERM.
 - Without keys (default `EXTRACTION_MODE=azure`) an upload fails with "Azure Document Intelligence is not configured." in the UI.
 
+**Showcase** (2026-11-24): `showcase/` holds a 40 s portfolio film (`video/out/invoiceai-showcase.mp4`) and 9 screenshots, captured from the app in mock mode with synthetic data; see `showcase/README.md`.
+
 **Next**
 1. Get keys (Azure DI F0, Gemini) → `uv run python -m eval.fetch_receipts` → `uv run python -m eval.run` → commit `eval/cache/`, `eval/results.*` and fill the README Results table + case-study line.
-2. Record demo GIF + 60–90 s video; deploy demo (Render + Vercel + Neon), then add the neon MCP server.
+2. Deploy demo (Render + Vercel + Neon), then add the neon MCP server.
 
 ## Blockers / open questions
 - No Azure Document Intelligence or Gemini key in this environment, so the evaluation numbers are not produced yet.
@@ -46,3 +48,4 @@ Expected: samples reach "Needs review" within seconds (mock mode) or ~5–15 s (
 - 2026-11-21 – Claude Code (desktop) – Private GitHub repo + PR #1; CI green (Pillow 13, Debian security updates, npm removed from UI runtime, CodeQL skipped on private repo). Manual test of reject, reprocess, duplicates, bulk approve, settings, users, reviewer permissions and phone layout found and fixed 5 bugs: bulk approve bypassed review, reject reason not shown, "All checks passed" on failed documents, stale flag counts after a threshold change, review screen overflowing on phones.
 - 2026-11-22 – Claude Code (desktop) – Merged PR #1 (`feat/mvp` → `main`) with all CI jobs green. Merged the safe Dependabot PRs: #3 (setup-uv 10.4, trivy-action 0.36), #14 (argon2-cffi 25.1), #11 (psycopg 3.3). Left open for a deliberate upgrade: #2 (Python 3.15 / uv 0.13 images, e2e fails), #8 (FastAPI 0.165, SQLAlchemy 2.1, Ruff 0.17; backend fails), #10 (uvicorn 0.34 → 0.54), and the major bumps #4–#7, #9, #12, #13, #15–#17.
 - 2026-11-23 – Claude Code (desktop) – First full `docker compose up --build` (on alternate ports): stack healthy; sign-in, samples, approve, CSV export, restart persistence and the no-key error all verified; no bugs found.
+- 2026-11-24 – Claude Code (desktop) – Portfolio showcase: 40 s Remotion film + 9 screenshots of the real app (mock mode, synthetic data), reviewed by an independent subagent and fixed. Found and fixed: review viewer never fit the page on phones (zoom floor 60 % > needed ~50 %), Fit width button had no accessible name on phones. Verified webhook export end to end against a local receiver (3 × HTTP 200).
