@@ -1,0 +1,12 @@
+{
+ "latency_s": 19.139,
+ "model": "gemini-3.6-flash",
+ "input_tokens": 1167,
+ "output_tokens": 20,
+ "values": {
+  "vendor_name": {
+   "value": "Harbour Coffee Roasters",
+   "confidence": 0.99
+  }
+ }
+}

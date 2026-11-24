@@ -15,16 +15,28 @@
 6. **Export** approved documents to **Google Sheets** (Invoices + LineItems tabs), **CSV**, or a signed **webhook** with retries. Re-sending never duplicates rows.
 
 ## Results
-The evaluation script is committed (`eval/run.py`) and the test set is described in [eval/DATASETS.md](eval/DATASETS.md).
-**The numbers are not filled in yet:** they need one run with an Azure Document Intelligence key and a Gemini key (see [Evaluation](#evaluation)). This table is generated from `eval/results.md` after that run.
+**Extracts 14 invoice fields at 85.9% accuracy on 30 test documents; 60% need no review; ~14 s and $0.01 per document.**
+
+Real Azure Document Intelligence (`prebuilt-invoice`, F0) and Gemini (`gemini-3.6-flash`) on the 30 synthetic invoices and receipts in [eval/DATASETS.md](eval/DATASETS.md), 2026-11-25. Full table: [eval/results.md](eval/results.md). Every API response is cached in `eval/cache/`, so `uv run python -m eval.run` reproduces these numbers without keys.
 
 | Metric | Azure only | Azure + LLM fallback |
 |---|---:|---:|
-| Field accuracy (14 fields, exact match) | – | – |
-| Line-item F1 | – | – |
-| Documents needing no review | – | – |
-| Seconds per document | – | – |
-| Cost per document (list price) | – | – |
+| Field accuracy (14 fields, exact match) | 85.9% | 85.9% |
+| Line-item F1 | 87.7% | 87.7% |
+| Documents needing no review | 56.7% | 60.0% |
+| Seconds per document | 12.9 | 14.2 |
+| Cost per document (list price) | $0.0100 | $0.0101 |
+
+What the numbers say:
+- **Amounts, totals, invoice number, vendor name and PO number are read correctly on every document (100%).**
+- **The misses are optional fields:**
+  - Vendor tax ID is read on 23% of documents: Azure often returns no tax ID on these layouts.
+  - Payment terms are read on 35%: Azure leaves them empty on the "minimal" and receipt layouts.
+  - Vendor address is read on 77%.
+  
+  Both of the first two fields stay editable in review.
+- **The Gemini fallback only fills *required* fields that Azure missed or scored low** (by design, to keep cost down). Here Azure already had those, so the fallback ran on 2 of 30 documents. It turned one more document into "no review needed" and didn't change accuracy.
+- **Not yet included:** the 20 CORD receipts (a public dataset) aren't in this run yet (see Evaluation).
 
 ## Architecture
 ```mermaid
@@ -74,13 +86,13 @@ uv run python -m eval.generate --samples   # optional: regenerate sample_data/
 uv run python -m eval.fetch_receipts       # 20 CORD receipts (CC BY 4.0)
 uv run python -m eval.run                  # → eval/results.md + eval/results.json
 ```
-- 50 documents: 30 synthetic invoices/receipts (some printed-and-rescanned) + 20 CORD receipts.
+- Test set: 30 synthetic invoices/receipts (some printed-and-rescanned), plus 20 CORD receipts once `eval.fetch_receipts` has been run (the published numbers above cover the 30 synthetic documents).
 - Metrics: exact-match accuracy per field after normalisation, line-item F1, share auto-cleared, seconds and cost per document. Two runs: Azure only, and Azure + LLM fallback.
 - Every API response is cached in `eval/cache/` (keyed by file hash). Commit the cache and `uv run python -m eval.run` reproduces the numbers with no keys and no API calls.
 
 ## Costs
 - **Development: $0.** Azure DI free tier (F0, 500 pages/month, first 2 pages per request), Gemini free tier (~5 requests/minute), Google Sheets API free, local Docker.
-- **Per document (list prices):** Azure prebuilt-invoice $0.01/page; Gemini 2.5 Flash fallback ≈ $0.0007 for a typical 2k-in / 300-out call, only on documents that need it.
+- **Per document (list prices):** Azure prebuilt-invoice $0.01/page; Gemini 3.6 Flash fallback ≈ $0.005 for a typical 2k-in / 300-out call ($1.50 / $7.50 per 1M tokens), only on documents that need it.
 - **Demo hosting: $0** on Vercel Hobby, Render free and Neon free.
 
 ## Production deployment
@@ -91,11 +103,11 @@ Estimated monthly cost (public list prices, East US, to be confirmed with the Az
 | | 1,000 invoices/month | 10,000 invoices/month |
 |---|---:|---:|
 | Azure Document Intelligence | $13.00 | $130.00 |
-| Gemini fallback (paid tier) | $0.41 | $4.05 |
+| Gemini 3.6 Flash fallback (paid tier) | $1.58 | $15.75 |
 | Container Apps (API + worker) | $73.44 | $77.38 |
 | PostgreSQL Flexible Server (B1ms) | $16.09 | $16.09 |
 | Blob, Log Analytics, Key Vault, ACR | $9.75 | $17.55 |
-| **Total** | **≈ $113** | **≈ $245** |
+| **Total** | **≈ $114** | **≈ $257** |
 
 Scaling: the API is stateless (files in Blob, sessions and jobs in Postgres) and scales out on HTTP load; workers scale independently and share the queue safely. Security: managed identity (no secrets in app settings), Key Vault, private storage, HTTPS only, non-root pinned images, CSP and security headers, Dependabot, CodeQL and a container scan in CI. For client data the LLM must be the paid Gemini API or Vertex AI (free-tier data may be used by Google).
 
@@ -107,7 +119,8 @@ Scaling: the API is stateless (files in Blob, sessions and jobs in Postgres) and
 - The free Render service sleeps when idle; the UI shows "Waking up the demo server (~40 s)…" until `/health` answers.
 
 ## Limitations & next steps
-- Evaluation numbers still need a keyed run (see Results).
+- The published evaluation covers the 30 synthetic documents; the 20 CORD receipts still need `eval.fetch_receipts` and a re-run.
+- Vendor tax ID and payment terms are often missed by Azure on these layouts, and the LLM fallback doesn't cover optional fields; extending the fallback to them is a cheap next step.
 - Azure's free tier reads only 2 pages per document; multi-page invoices need the paid tier.
 - Email inbox ingestion (forward invoices to an address) is the next feature.
 - No direct QuickBooks/Xero connectors: use the webhook.

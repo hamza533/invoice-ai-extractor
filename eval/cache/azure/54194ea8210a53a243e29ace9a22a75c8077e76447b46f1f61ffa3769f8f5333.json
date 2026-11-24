@@ -1,0 +1,4311 @@
+{
+ "latency_s": 12.547,
+ "analyzeResult": {
+  "apiVersion": "2024-11-30",
+  "modelId": "prebuilt-invoice",
+  "stringIndexType": "textElements",
+  "content": "INVOICE\nNorthwind Office Supplies\nNo. A81410\n1200 Harbor Way, Seattle, WA 98101\nInvoice date: August 21, 2024\nVAT/Tax No. US-91-4410023\nDue date: October 05, 2024\nPO number: PO-45494\nCustomer: Brightside Dental Group\nItem\nQuantity\nRate\nLine total\nLawn maintenance visit\n1\nCA$95.00\nCA$95.00\nCopy paper A4, 80gsm (box of 5 reams)\n2\nCA$24.50\nCA$49.00\nSingle-origin beans 1kg\n2\nCA$38.00\nCA$76.00\nEmergency call-out fee\n1\nCA$150.00\nCA$150.00\nBusiness cards, 500 pcs\n3\nCA$68.00\nCA$204.00\nSubtotal\nCA$574.00\nTotal\nCA$574.00\nAmount due\nCA$574.00\nTerms: Net 30. Thank you for your business.",
+  "pages": [
+   {
+    "pageNumber": 1,
+    "angle": -0.9211000204086304,
+    "width": 1283,
+    "height": 1784,
+    "unit": "pixel",
+    "words": [
+     {
+      "content": "INVOICE",
+      "polygon": [
+       497,
+       158,
+       772,
+       151,
+       772,
+       192,
+       498,
+       197
+      ],
+      "confidence": 0.984,
+      "span": {
+       "offset": 0,
+       "length": 7
+      }
+     },
+     {
+      "content": "Northwind",
+      "polygon": [
+       111,
+       278,
+       229,
+       275,
+       229,
+       301,
+       111,
+       303
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 8,
+       "length": 9
+      }
+     },
+     {
+      "content": "Office",
+      "polygon": [
+       235,
+       275,
+       300,
+       274,
+       300,
+       300,
+       236,
+       301
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 18,
+       "length": 6
+      }
+     },
+     {
+      "content": "Supplies",
+      "polygon": [
+       306,
+       273,
+       399,
+       272,
+       399,
+       299,
+       307,
+       300
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 25,
+       "length": 8
+      }
+     },
+     {
+      "content": "No.",
+      "polygon": [
+       1033,
+       259,
+       1065,
+       258,
+       1066,
+       279,
+       1034,
+       279
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 34,
+       "length": 3
+      }
+     },
+     {
+      "content": "A81410",
+      "polygon": [
+       1071,
+       258,
+       1145,
+       256,
+       1145,
+       277,
+       1072,
+       278
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 38,
+       "length": 6
+      }
+     },
+     {
+      "content": "1200",
+      "polygon": [
+       113,
+       313,
+       156,
+       312,
+       157,
+       335,
+       113,
+       336
+      ],
+      "confidence": 0.989,
+      "span": {
+       "offset": 45,
+       "length": 4
+      }
+     },
+     {
+      "content": "Harbor",
+      "polygon": [
+       162,
+       312,
+       224,
+       311,
+       225,
+       334,
+       163,
+       335
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 50,
+       "length": 6
+      }
+     },
+     {
+      "content": "Way,",
+      "polygon": [
+       230,
+       310,
+       276,
+       309,
+       276,
+       333,
+       230,
+       334
+      ],
+      "confidence": 0.989,
+      "span": {
+       "offset": 57,
+       "length": 4
+      }
+     },
+     {
+      "content": "Seattle,",
+      "polygon": [
+       281,
+       309,
+       346,
+       307,
+       346,
+       331,
+       282,
+       333
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 62,
+       "length": 8
+      }
+     },
+     {
+      "content": "WA",
+      "polygon": [
+       352,
+       307,
+       389,
+       306,
+       389,
+       330,
+       353,
+       331
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 71,
+       "length": 2
+      }
+     },
+     {
+      "content": "98101",
+      "polygon": [
+       394,
+       306,
+       449,
+       305,
+       449,
+       328,
+       395,
+       330
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 74,
+       "length": 5
+      }
+     },
+     {
+      "content": "Invoice",
+      "polygon": [
+       885,
+       295,
+       952,
+       294,
+       953,
+       316,
+       886,
+       318
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 80,
+       "length": 7
+      }
+     },
+     {
+      "content": "date:",
+      "polygon": [
+       958,
+       293,
+       999,
+       292,
+       1000,
+       315,
+       959,
+       316
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 88,
+       "length": 5
+      }
+     },
+     {
+      "content": "August",
+      "polygon": [
+       1005,
+       292,
+       1069,
+       291,
+       1070,
+       314,
+       1006,
+       315
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 94,
+       "length": 6
+      }
+     },
+     {
+      "content": "21,",
+      "polygon": [
+       1075,
+       291,
+       1102,
+       290,
+       1102,
+       313,
+       1075,
+       313
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 101,
+       "length": 3
+      }
+     },
+     {
+      "content": "2024",
+      "polygon": [
+       1107,
+       290,
+       1153,
+       288,
+       1154,
+       311,
+       1108,
+       313
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 105,
+       "length": 4
+      }
+     },
+     {
+      "content": "VAT/Tax",
+      "polygon": [
+       113,
+       347,
+       198,
+       345,
+       199,
+       368,
+       114,
+       369
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 110,
+       "length": 7
+      }
+     },
+     {
+      "content": "No.",
+      "polygon": [
+       204,
+       345,
+       235,
+       344,
+       236,
+       367,
+       204,
+       367
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 118,
+       "length": 3
+      }
+     },
+     {
+      "content": "US-91-4410023",
+      "polygon": [
+       242,
+       344,
+       385,
+       340,
+       385,
+       363,
+       242,
+       366
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 122,
+       "length": 13
+      }
+     },
+     {
+      "content": "Due",
+      "polygon": [
+       902,
+       328,
+       940,
+       328,
+       940,
+       350,
+       903,
+       350
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 136,
+       "length": 3
+      }
+     },
+     {
+      "content": "date:",
+      "polygon": [
+       945,
+       328,
+       987,
+       327,
+       987,
+       348,
+       946,
+       349
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 140,
+       "length": 5
+      }
+     },
+     {
+      "content": "October",
+      "polygon": [
+       994,
+       327,
+       1065,
+       325,
+       1065,
+       347,
+       995,
+       348
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 146,
+       "length": 7
+      }
+     },
+     {
+      "content": "05,",
+      "polygon": [
+       1069,
+       325,
+       1096,
+       324,
+       1097,
+       346,
+       1070,
+       347
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 154,
+       "length": 3
+      }
+     },
+     {
+      "content": "2024",
+      "polygon": [
+       1103,
+       324,
+       1149,
+       322,
+       1149,
+       344,
+       1103,
+       346
+      ],
+      "confidence": 0.991,
+      "span": {
+       "offset": 158,
+       "length": 4
+      }
+     },
+     {
+      "content": "PO",
+      "polygon": [
+       936,
+       361,
+       966,
+       360,
+       967,
+       382,
+       937,
+       382
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 163,
+       "length": 2
+      }
+     },
+     {
+      "content": "number:",
+      "polygon": [
+       972,
+       360,
+       1043,
+       358,
+       1044,
+       380,
+       972,
+       382
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 166,
+       "length": 7
+      }
+     },
+     {
+      "content": "PO-45494",
+      "polygon": [
+       1049,
+       358,
+       1143,
+       355,
+       1143,
+       377,
+       1050,
+       380
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 174,
+       "length": 8
+      }
+     },
+     {
+      "content": "Customer:",
+      "polygon": [
+       115,
+       451,
+       211,
+       448,
+       211,
+       473,
+       115,
+       475
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 183,
+       "length": 9
+      }
+     },
+     {
+      "content": "Brightside",
+      "polygon": [
+       217,
+       448,
+       313,
+       446,
+       313,
+       471,
+       218,
+       473
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 193,
+       "length": 10
+      }
+     },
+     {
+      "content": "Dental",
+      "polygon": [
+       319,
+       446,
+       380,
+       445,
+       380,
+       470,
+       319,
+       471
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 204,
+       "length": 6
+      }
+     },
+     {
+      "content": "Group",
+      "polygon": [
+       385,
+       445,
+       446,
+       444,
+       447,
+       469,
+       385,
+       470
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 211,
+       "length": 5
+      }
+     },
+     {
+      "content": "Item",
+      "polygon": [
+       125,
+       533,
+       168,
+       533,
+       168,
+       550,
+       125,
+       550
+      ],
+      "confidence": 0.977,
+      "span": {
+       "offset": 217,
+       "length": 4
+      }
+     },
+     {
+      "content": "Quantity",
+      "polygon": [
+       627,
+       520,
+       705,
+       519,
+       705,
+       541,
+       627,
+       541
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 222,
+       "length": 8
+      }
+     },
+     {
+      "content": "Rate",
+      "polygon": [
+       863,
+       515,
+       905,
+       514,
+       905,
+       532,
+       863,
+       533
+      ],
+      "confidence": 0.991,
+      "span": {
+       "offset": 231,
+       "length": 4
+      }
+     },
+     {
+      "content": "Line",
+      "polygon": [
+       1062,
+       509,
+       1102,
+       509,
+       1102,
+       528,
+       1062,
+       528
+      ],
+      "confidence": 0.989,
+      "span": {
+       "offset": 236,
+       "length": 4
+      }
+     },
+     {
+      "content": "total",
+      "polygon": [
+       1107,
+       509,
+       1148,
+       508,
+       1148,
+       527,
+       1107,
+       527
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 241,
+       "length": 5
+      }
+     },
+     {
+      "content": "Lawn",
+      "polygon": [
+       126,
+       577,
+       175,
+       576,
+       176,
+       597,
+       126,
+       598
+      ],
+      "confidence": 0.989,
+      "span": {
+       "offset": 247,
+       "length": 4
+      }
+     },
+     {
+      "content": "maintenance",
+      "polygon": [
+       180,
+       576,
+       286,
+       574,
+       286,
+       595,
+       180,
+       597
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 252,
+       "length": 11
+      }
+     },
+     {
+      "content": "visit",
+      "polygon": [
+       291,
+       574,
+       329,
+       573,
+       329,
+       594,
+       291,
+       595
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 264,
+       "length": 5
+      }
+     },
+     {
+      "content": "1",
+      "polygon": [
+       682,
+       566,
+       693,
+       566,
+       693,
+       582,
+       682,
+       582
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 270,
+       "length": 1
+      }
+     },
+     {
+      "content": "CA$95.00",
+      "polygon": [
+       814,
+       560,
+       903,
+       559,
+       903,
+       579,
+       815,
+       580
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 272,
+       "length": 8
+      }
+     },
+     {
+      "content": "CA$95.00",
+      "polygon": [
+       1052,
+       555,
+       1141,
+       553,
+       1141,
+       573,
+       1052,
+       575
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 281,
+       "length": 8
+      }
+     },
+     {
+      "content": "Copy",
+      "polygon": [
+       127,
+       618,
+       173,
+       618,
+       173,
+       641,
+       128,
+       642
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 290,
+       "length": 4
+      }
+     },
+     {
+      "content": "paper",
+      "polygon": [
+       178,
+       618,
+       225,
+       616,
+       226,
+       639,
+       179,
+       641
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 295,
+       "length": 5
+      }
+     },
+     {
+      "content": "A4,",
+      "polygon": [
+       231,
+       616,
+       261,
+       615,
+       262,
+       638,
+       231,
+       639
+      ],
+      "confidence": 0.99,
+      "span": {
+       "offset": 301,
+       "length": 3
+      }
+     },
+     {
+      "content": "80gsm",
+      "polygon": [
+       266,
+       615,
+       322,
+       613,
+       323,
+       637,
+       267,
+       638
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 305,
+       "length": 5
+      }
+     },
+     {
+      "content": "(box",
+      "polygon": [
+       327,
+       613,
+       365,
+       612,
+       366,
+       636,
+       327,
+       637
+      ],
+      "confidence": 0.989,
+      "span": {
+       "offset": 311,
+       "length": 4
+      }
+     },
+     {
+      "content": "of",
+      "polygon": [
+       370,
+       612,
+       389,
+       611,
+       389,
+       635,
+       371,
+       636
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 316,
+       "length": 2
+      }
+     },
+     {
+      "content": "5",
+      "polygon": [
+       393,
+       611,
+       403,
+       611,
+       403,
+       635,
+       394,
+       635
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 319,
+       "length": 1
+      }
+     },
+     {
+      "content": "reams)",
+      "polygon": [
+       408,
+       611,
+       467,
+       610,
+       467,
+       633,
+       409,
+       635
+      ],
+      "confidence": 0.984,
+      "span": {
+       "offset": 321,
+       "length": 6
+      }
+     },
+     {
+      "content": "2",
+      "polygon": [
+       682,
+       606,
+       694,
+       606,
+       694,
+       623,
+       682,
+       624
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 328,
+       "length": 1
+      }
+     },
+     {
+      "content": "CA$24.50",
+      "polygon": [
+       816,
+       601,
+       904,
+       600,
+       904,
+       620,
+       816,
+       621
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 330,
+       "length": 8
+      }
+     },
+     {
+      "content": "CA$49.00",
+      "polygon": [
+       1053,
+       596,
+       1142,
+       595,
+       1142,
+       614,
+       1053,
+       616
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 339,
+       "length": 8
+      }
+     },
+     {
+      "content": "Single-origin",
+      "polygon": [
+       128,
+       659,
+       239,
+       657,
+       240,
+       682,
+       128,
+       684
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 348,
+       "length": 13
+      }
+     },
+     {
+      "content": "beans",
+      "polygon": [
+       244,
+       657,
+       293,
+       656,
+       293,
+       681,
+       245,
+       681
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 362,
+       "length": 5
+      }
+     },
+     {
+      "content": "1kg",
+      "polygon": [
+       299,
+       656,
+       332,
+       656,
+       332,
+       680,
+       300,
+       680
+      ],
+      "confidence": 0.989,
+      "span": {
+       "offset": 368,
+       "length": 3
+      }
+     },
+     {
+      "content": "2",
+      "polygon": [
+       683,
+       648,
+       695,
+       648,
+       696,
+       665,
+       683,
+       666
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 372,
+       "length": 1
+      }
+     },
+     {
+      "content": "CA$38.00",
+      "polygon": [
+       816,
+       644,
+       905,
+       642,
+       905,
+       662,
+       816,
+       663
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 374,
+       "length": 8
+      }
+     },
+     {
+      "content": "CA$76.00",
+      "polygon": [
+       1054,
+       638,
+       1143,
+       637,
+       1143,
+       656,
+       1054,
+       658
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 383,
+       "length": 8
+      }
+     },
+     {
+      "content": "Emergency",
+      "polygon": [
+       129,
+       702,
+       225,
+       700,
+       225,
+       723,
+       129,
+       725
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 392,
+       "length": 9
+      }
+     },
+     {
+      "content": "call-out",
+      "polygon": [
+       231,
+       700,
+       295,
+       698,
+       295,
+       721,
+       231,
+       723
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 402,
+       "length": 8
+      }
+     },
+     {
+      "content": "fee",
+      "polygon": [
+       300,
+       698,
+       327,
+       697,
+       327,
+       720,
+       300,
+       721
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 411,
+       "length": 3
+      }
+     },
+     {
+      "content": "1",
+      "polygon": [
+       686,
+       690,
+       695,
+       690,
+       695,
+       707,
+       686,
+       707
+      ],
+      "confidence": 0.815,
+      "span": {
+       "offset": 415,
+       "length": 1
+      }
+     },
+     {
+      "content": "CA$150.00",
+      "polygon": [
+       807,
+       686,
+       906,
+       685,
+       906,
+       704,
+       807,
+       706
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 417,
+       "length": 9
+      }
+     },
+     {
+      "content": "CA$150.00",
+      "polygon": [
+       1044,
+       680,
+       1144,
+       678,
+       1144,
+       698,
+       1044,
+       700
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 427,
+       "length": 9
+      }
+     },
+     {
+      "content": "Business",
+      "polygon": [
+       130,
+       742,
+       206,
+       741,
+       206,
+       764,
+       131,
+       765
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 437,
+       "length": 8
+      }
+     },
+     {
+      "content": "cards,",
+      "polygon": [
+       211,
+       741,
+       260,
+       740,
+       260,
+       763,
+       211,
+       764
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 446,
+       "length": 6
+      }
+     },
+     {
+      "content": "500",
+      "polygon": [
+       266,
+       740,
+       297,
+       739,
+       297,
+       763,
+       266,
+       763
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 453,
+       "length": 3
+      }
+     },
+     {
+      "content": "pcs",
+      "polygon": [
+       301,
+       739,
+       332,
+       739,
+       332,
+       762,
+       301,
+       763
+      ],
+      "confidence": 0.966,
+      "span": {
+       "offset": 457,
+       "length": 3
+      }
+     },
+     {
+      "content": "3",
+      "polygon": [
+       685,
+       731,
+       697,
+       731,
+       697,
+       749,
+       685,
+       749
+      ],
+      "confidence": 0.997,
+      "span": {
+       "offset": 461,
+       "length": 1
+      }
+     },
+     {
+      "content": "CA$68.00",
+      "polygon": [
+       818,
+       727,
+       907,
+       726,
+       907,
+       745,
+       818,
+       746
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 463,
+       "length": 8
+      }
+     },
+     {
+      "content": "CA$204.00",
+      "polygon": [
+       1045,
+       721,
+       1145,
+       719,
+       1145,
+       739,
+       1046,
+       741
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 472,
+       "length": 9
+      }
+     },
+     {
+      "content": "Subtotal",
+      "polygon": [
+       727,
+       800,
+       799,
+       799,
+       799,
+       818,
+       727,
+       820
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 482,
+       "length": 8
+      }
+     },
+     {
+      "content": "CA$574.00",
+      "polygon": [
+       1047,
+       792,
+       1147,
+       790,
+       1147,
+       810,
+       1048,
+       812
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 491,
+       "length": 9
+      }
+     },
+     {
+      "content": "Total",
+      "polygon": [
+       728,
+       853,
+       783,
+       852,
+       783,
+       873,
+       728,
+       873
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 501,
+       "length": 5
+      }
+     },
+     {
+      "content": "CA$574.00",
+      "polygon": [
+       1040,
+       844,
+       1149,
+       843,
+       1149,
+       864,
+       1040,
+       866
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 507,
+       "length": 9
+      }
+     },
+     {
+      "content": "Amount",
+      "polygon": [
+       729,
+       893,
+       797,
+       891,
+       798,
+       911,
+       729,
+       912
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 517,
+       "length": 6
+      }
+     },
+     {
+      "content": "due",
+      "polygon": [
+       803,
+       891,
+       835,
+       891,
+       835,
+       910,
+       803,
+       910
+      ],
+      "confidence": 0.997,
+      "span": {
+       "offset": 524,
+       "length": 3
+      }
+     },
+     {
+      "content": "CA$574.00",
+      "polygon": [
+       1049,
+       884,
+       1149,
+       882,
+       1149,
+       902,
+       1049,
+       904
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 528,
+       "length": 9
+      }
+     },
+     {
+      "content": "Terms:",
+      "polygon": [
+       127,
+       997,
+       190,
+       996,
+       191,
+       1019,
+       128,
+       1020
+      ],
+      "confidence": 0.983,
+      "span": {
+       "offset": 538,
+       "length": 6
+      }
+     },
+     {
+      "content": "Net",
+      "polygon": [
+       196,
+       996,
+       229,
+       995,
+       229,
+       1018,
+       197,
+       1018
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 545,
+       "length": 3
+      }
+     },
+     {
+      "content": "30.",
+      "polygon": [
+       234,
+       995,
+       261,
+       994,
+       261,
+       1017,
+       235,
+       1018
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 549,
+       "length": 3
+      }
+     },
+     {
+      "content": "Thank",
+      "polygon": [
+       266,
+       994,
+       323,
+       993,
+       324,
+       1016,
+       267,
+       1017
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 553,
+       "length": 5
+      }
+     },
+     {
+      "content": "you",
+      "polygon": [
+       328,
+       993,
+       361,
+       992,
+       361,
+       1016,
+       329,
+       1016
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 559,
+       "length": 3
+      }
+     },
+     {
+      "content": "for",
+      "polygon": [
+       367,
+       992,
+       393,
+       992,
+       393,
+       1015,
+       367,
+       1016
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 563,
+       "length": 3
+      }
+     },
+     {
+      "content": "your",
+      "polygon": [
+       398,
+       991,
+       436,
+       990,
+       437,
+       1014,
+       398,
+       1015
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 567,
+       "length": 4
+      }
+     },
+     {
+      "content": "business.",
+      "polygon": [
+       441,
+       990,
+       524,
+       989,
+       525,
+       1012,
+       441,
+       1014
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 572,
+       "length": 9
+      }
+     }
+    ],
+    "lines": [
+     {
+      "content": "INVOICE",
+      "polygon": [
+       497,
+       158,
+       771,
+       151,
+       772,
+       191,
+       498,
+       197
+      ],
+      "spans": [
+       {
+        "offset": 0,
+        "length": 7
+       }
+      ]
+     },
+     {
+      "content": "Northwind Office Supplies",
+      "polygon": [
+       111,
+       277,
+       398,
+       272,
+       399,
+       298,
+       111,
+       303
+      ],
+      "spans": [
+       {
+        "offset": 8,
+        "length": 25
+       }
+      ]
+     },
+     {
+      "content": "No. A81410",
+      "polygon": [
+       1033,
+       259,
+       1144,
+       256,
+       1145,
+       277,
+       1033,
+       279
+      ],
+      "spans": [
+       {
+        "offset": 34,
+        "length": 10
+       }
+      ]
+     },
+     {
+      "content": "1200 Harbor Way, Seattle, WA 98101",
+      "polygon": [
+       113,
+       313,
+       448,
+       305,
+       449,
+       328,
+       113,
+       336
+      ],
+      "spans": [
+       {
+        "offset": 45,
+        "length": 34
+       }
+      ]
+     },
+     {
+      "content": "Invoice date: August 21, 2024",
+      "polygon": [
+       885,
+       295,
+       1153,
+       288,
+       1154,
+       311,
+       886,
+       318
+      ],
+      "spans": [
+       {
+        "offset": 80,
+        "length": 29
+       }
+      ]
+     },
+     {
+      "content": "VAT/Tax No. US-91-4410023",
+      "polygon": [
+       113,
+       347,
+       384,
+       340,
+       385,
+       363,
+       113,
+       369
+      ],
+      "spans": [
+       {
+        "offset": 110,
+        "length": 25
+       }
+      ]
+     },
+     {
+      "content": "Due date: October 05, 2024",
+      "polygon": [
+       902,
+       328,
+       1148,
+       322,
+       1148,
+       344,
+       903,
+       350
+      ],
+      "spans": [
+       {
+        "offset": 136,
+        "length": 26
+       }
+      ]
+     },
+     {
+      "content": "PO number: PO-45494",
+      "polygon": [
+       936,
+       361,
+       1142,
+       355,
+       1143,
+       377,
+       937,
+       382
+      ],
+      "spans": [
+       {
+        "offset": 163,
+        "length": 19
+       }
+      ]
+     },
+     {
+      "content": "Customer: Brightside Dental Group",
+      "polygon": [
+       115,
+       449,
+       446,
+       443,
+       446,
+       469,
+       115,
+       475
+      ],
+      "spans": [
+       {
+        "offset": 183,
+        "length": 33
+       }
+      ]
+     },
+     {
+      "content": "Item",
+      "polygon": [
+       125,
+       533,
+       168,
+       533,
+       168,
+       550,
+       125,
+       550
+      ],
+      "spans": [
+       {
+        "offset": 217,
+        "length": 4
+       }
+      ]
+     },
+     {
+      "content": "Quantity",
+      "polygon": [
+       627,
+       520,
+       704,
+       519,
+       704,
+       540,
+       627,
+       541
+      ],
+      "spans": [
+       {
+        "offset": 222,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "content": "Rate",
+      "polygon": [
+       863,
+       515,
+       904,
+       514,
+       904,
+       532,
+       863,
+       532
+      ],
+      "spans": [
+       {
+        "offset": 231,
+        "length": 4
+       }
+      ]
+     },
+     {
+      "content": "Line total",
+      "polygon": [
+       1062,
+       509,
+       1147,
+       508,
+       1147,
+       527,
+       1062,
+       528
+      ],
+      "spans": [
+       {
+        "offset": 236,
+        "length": 10
+       }
+      ]
+     },
+     {
+      "content": "Lawn maintenance visit",
+      "polygon": [
+       126,
+       577,
+       328,
+       573,
+       329,
+       594,
+       126,
+       597
+      ],
+      "spans": [
+       {
+        "offset": 247,
+        "length": 22
+       }
+      ]
+     },
+     {
+      "content": "1",
+      "polygon": [
+       682,
+       566,
+       693,
+       566,
+       693,
+       582,
+       682,
+       582
+      ],
+      "spans": [
+       {
+        "offset": 270,
+        "length": 1
+       }
+      ]
+     },
+     {
+      "content": "CA$95.00",
+      "polygon": [
+       814,
+       560,
+       903,
+       559,
+       903,
+       579,
+       815,
+       580
+      ],
+      "spans": [
+       {
+        "offset": 272,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "content": "CA$95.00",
+      "polygon": [
+       1052,
+       555,
+       1141,
+       553,
+       1141,
+       573,
+       1052,
+       574
+      ],
+      "spans": [
+       {
+        "offset": 281,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "content": "Copy paper A4, 80gsm (box of 5 reams)",
+      "polygon": [
+       127,
+       618,
+       466,
+       609,
+       467,
+       633,
+       128,
+       642
+      ],
+      "spans": [
+       {
+        "offset": 290,
+        "length": 37
+       }
+      ]
+     },
+     {
+      "content": "2",
+      "polygon": [
+       682,
+       606,
+       694,
+       606,
+       694,
+       623,
+       682,
+       623
+      ],
+      "spans": [
+       {
+        "offset": 328,
+        "length": 1
+       }
+      ]
+     },
+     {
+      "content": "CA$24.50",
+      "polygon": [
+       816,
+       601,
+       903,
+       600,
+       904,
+       620,
+       816,
+       621
+      ],
+      "spans": [
+       {
+        "offset": 330,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "content": "CA$49.00",
+      "polygon": [
+       1053,
+       596,
+       1141,
+       595,
+       1142,
+       614,
+       1053,
+       616
+      ],
+      "spans": [
+       {
+        "offset": 339,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "content": "Single-origin beans 1kg",
+      "polygon": [
+       128,
+       659,
+       331,
+       655,
+       332,
+       680,
+       128,
+       683
+      ],
+      "spans": [
+       {
+        "offset": 348,
+        "length": 23
+       }
+      ]
+     },
+     {
+      "content": "2",
+      "polygon": [
+       683,
+       648,
+       695,
+       648,
+       695,
+       665,
+       683,
+       665
+      ],
+      "spans": [
+       {
+        "offset": 372,
+        "length": 1
+       }
+      ]
+     },
+     {
+      "content": "CA$38.00",
+      "polygon": [
+       816,
+       644,
+       904,
+       642,
+       905,
+       662,
+       816,
+       663
+      ],
+      "spans": [
+       {
+        "offset": 374,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "content": "CA$76.00",
+      "polygon": [
+       1054,
+       638,
+       1142,
+       637,
+       1143,
+       656,
+       1054,
+       658
+      ],
+      "spans": [
+       {
+        "offset": 383,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "content": "Emergency call-out fee",
+      "polygon": [
+       129,
+       702,
+       327,
+       697,
+       327,
+       720,
+       129,
+       725
+      ],
+      "spans": [
+       {
+        "offset": 392,
+        "length": 22
+       }
+      ]
+     },
+     {
+      "content": "1",
+      "polygon": [
+       686,
+       690,
+       695,
+       690,
+       695,
+       707,
+       686,
+       707
+      ],
+      "spans": [
+       {
+        "offset": 415,
+        "length": 1
+       }
+      ]
+     },
+     {
+      "content": "CA$150.00",
+      "polygon": [
+       807,
+       686,
+       906,
+       685,
+       906,
+       704,
+       807,
+       706
+      ],
+      "spans": [
+       {
+        "offset": 417,
+        "length": 9
+       }
+      ]
+     },
+     {
+      "content": "CA$150.00",
+      "polygon": [
+       1044,
+       680,
+       1143,
+       678,
+       1144,
+       698,
+       1044,
+       700
+      ],
+      "spans": [
+       {
+        "offset": 427,
+        "length": 9
+       }
+      ]
+     },
+     {
+      "content": "Business cards, 500 pcs",
+      "polygon": [
+       130,
+       742,
+       331,
+       739,
+       332,
+       762,
+       131,
+       765
+      ],
+      "spans": [
+       {
+        "offset": 437,
+        "length": 23
+       }
+      ]
+     },
+     {
+      "content": "3",
+      "polygon": [
+       685,
+       731,
+       697,
+       731,
+       697,
+       749,
+       685,
+       749
+      ],
+      "spans": [
+       {
+        "offset": 461,
+        "length": 1
+       }
+      ]
+     },
+     {
+      "content": "CA$68.00",
+      "polygon": [
+       818,
+       727,
+       907,
+       726,
+       907,
+       745,
+       818,
+       746
+      ],
+      "spans": [
+       {
+        "offset": 463,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "content": "CA$204.00",
+      "polygon": [
+       1045,
+       721,
+       1144,
+       719,
+       1145,
+       739,
+       1046,
+       741
+      ],
+      "spans": [
+       {
+        "offset": 472,
+        "length": 9
+       }
+      ]
+     },
+     {
+      "content": "Subtotal",
+      "polygon": [
+       726,
+       800,
+       798,
+       799,
+       799,
+       818,
+       727,
+       820
+      ],
+      "spans": [
+       {
+        "offset": 482,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "content": "CA$574.00",
+      "polygon": [
+       1047,
+       792,
+       1146,
+       790,
+       1147,
+       810,
+       1047,
+       812
+      ],
+      "spans": [
+       {
+        "offset": 491,
+        "length": 9
+       }
+      ]
+     },
+     {
+      "content": "Total",
+      "polygon": [
+       728,
+       853,
+       782,
+       852,
+       783,
+       873,
+       728,
+       873
+      ],
+      "spans": [
+       {
+        "offset": 501,
+        "length": 5
+       }
+      ]
+     },
+     {
+      "content": "CA$574.00",
+      "polygon": [
+       1040,
+       844,
+       1148,
+       843,
+       1149,
+       864,
+       1040,
+       865
+      ],
+      "spans": [
+       {
+        "offset": 507,
+        "length": 9
+       }
+      ]
+     },
+     {
+      "content": "Amount due",
+      "polygon": [
+       729,
+       893,
+       834,
+       891,
+       835,
+       910,
+       729,
+       912
+      ],
+      "spans": [
+       {
+        "offset": 517,
+        "length": 10
+       }
+      ]
+     },
+     {
+      "content": "CA$574.00",
+      "polygon": [
+       1049,
+       884,
+       1148,
+       882,
+       1149,
+       902,
+       1049,
+       904
+      ],
+      "spans": [
+       {
+        "offset": 528,
+        "length": 9
+       }
+      ]
+     },
+     {
+      "content": "Terms: Net 30. Thank you for your business.",
+      "polygon": [
+       127,
+       997,
+       524,
+       989,
+       524,
+       1012,
+       128,
+       1020
+      ],
+      "spans": [
+       {
+        "offset": 538,
+        "length": 43
+       }
+      ]
+     }
+    ],
+    "spans": [
+     {
+      "offset": 0,
+      "length": 581
+     }
+    ]
+   }
+  ],
+  "tables": [
+   {
+    "rowCount": 6,
+    "columnCount": 4,
+    "cells": [
+     {
+      "kind": "columnHeader",
+      "rowIndex": 0,
+      "columnIndex": 0,
+      "content": "Item",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         112,
+         521,
+         545,
+         510,
+         546,
+         550,
+         113,
+         561
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 217,
+        "length": 4
+       }
+      ]
+     },
+     {
+      "kind": "columnHeader",
+      "rowIndex": 0,
+      "columnIndex": 1,
+      "content": "Quantity",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         545,
+         510,
+         752,
+         506,
+         753,
+         546,
+         546,
+         550
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 222,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "kind": "columnHeader",
+      "rowIndex": 0,
+      "columnIndex": 2,
+      "content": "Rate",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         752,
+         506,
+         972,
+         500,
+         972,
+         539,
+         753,
+         546
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 231,
+        "length": 4
+       }
+      ]
+     },
+     {
+      "kind": "columnHeader",
+      "rowIndex": 0,
+      "columnIndex": 3,
+      "content": "Line total",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         972,
+         500,
+         1155,
+         496,
+         1156,
+         535,
+         972,
+         539
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 236,
+        "length": 10
+       }
+      ]
+     },
+     {
+      "rowIndex": 1,
+      "columnIndex": 0,
+      "content": "Lawn maintenance visit",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         113,
+         561,
+         546,
+         550,
+         546,
+         597,
+         113,
+         609
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 247,
+        "length": 22
+       }
+      ]
+     },
+     {
+      "rowIndex": 1,
+      "columnIndex": 1,
+      "content": "1",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         546,
+         550,
+         753,
+         546,
+         753,
+         593,
+         546,
+         597
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 270,
+        "length": 1
+       }
+      ]
+     },
+     {
+      "rowIndex": 1,
+      "columnIndex": 2,
+      "content": "CA$95.00",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         753,
+         546,
+         972,
+         539,
+         973,
+         588,
+         753,
+         593
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 272,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "rowIndex": 1,
+      "columnIndex": 3,
+      "content": "CA$95.00",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         972,
+         539,
+         1156,
+         535,
+         1156,
+         582,
+         973,
+         588
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 281,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "rowIndex": 2,
+      "columnIndex": 0,
+      "content": "Copy paper A4, 80gsm (box of 5 reams)",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         113,
+         609,
+         546,
+         597,
+         547,
+         640,
+         113,
+         650
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 290,
+        "length": 37
+       }
+      ]
+     },
+     {
+      "rowIndex": 2,
+      "columnIndex": 1,
+      "content": "2",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         546,
+         597,
+         753,
+         593,
+         754,
+         635,
+         547,
+         640
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 328,
+        "length": 1
+       }
+      ]
+     },
+     {
+      "rowIndex": 2,
+      "columnIndex": 2,
+      "content": "CA$24.50",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         753,
+         593,
+         973,
+         588,
+         973,
+         629,
+         754,
+         635
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 330,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "rowIndex": 2,
+      "columnIndex": 3,
+      "content": "CA$49.00",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         973,
+         588,
+         1156,
+         582,
+         1156,
+         625,
+         973,
+         629
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 339,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "rowIndex": 3,
+      "columnIndex": 0,
+      "content": "Single-origin beans 1kg",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         113,
+         650,
+         547,
+         640,
+         547,
+         681,
+         115,
+         691
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 348,
+        "length": 23
+       }
+      ]
+     },
+     {
+      "rowIndex": 3,
+      "columnIndex": 1,
+      "content": "2",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         547,
+         640,
+         754,
+         635,
+         755,
+         676,
+         547,
+         681
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 372,
+        "length": 1
+       }
+      ]
+     },
+     {
+      "rowIndex": 3,
+      "columnIndex": 2,
+      "content": "CA$38.00",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         754,
+         635,
+         973,
+         629,
+         974,
+         671,
+         755,
+         676
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 374,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "rowIndex": 3,
+      "columnIndex": 3,
+      "content": "CA$76.00",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         973,
+         629,
+         1156,
+         625,
+         1156,
+         666,
+         974,
+         671
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 383,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "rowIndex": 4,
+      "columnIndex": 0,
+      "content": "Emergency call-out fee",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         115,
+         691,
+         547,
+         681,
+         548,
+         724,
+         115,
+         734
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 392,
+        "length": 22
+       }
+      ]
+     },
+     {
+      "rowIndex": 4,
+      "columnIndex": 1,
+      "content": "1",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         547,
+         681,
+         755,
+         676,
+         755,
+         719,
+         548,
+         724
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 415,
+        "length": 1
+       }
+      ]
+     },
+     {
+      "rowIndex": 4,
+      "columnIndex": 2,
+      "content": "CA$150.00",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         755,
+         676,
+         974,
+         671,
+         974,
+         713,
+         755,
+         719
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 417,
+        "length": 9
+       }
+      ]
+     },
+     {
+      "rowIndex": 4,
+      "columnIndex": 3,
+      "content": "CA$150.00",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         974,
+         671,
+         1156,
+         666,
+         1157,
+         708,
+         974,
+         713
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 427,
+        "length": 9
+       }
+      ]
+     },
+     {
+      "rowIndex": 5,
+      "columnIndex": 0,
+      "content": "Business cards, 500 pcs",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         115,
+         734,
+         548,
+         724,
+         548,
+         765,
+         115,
+         775
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 437,
+        "length": 23
+       }
+      ]
+     },
+     {
+      "rowIndex": 5,
+      "columnIndex": 1,
+      "content": "3",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         548,
+         724,
+         755,
+         719,
+         756,
+         759,
+         548,
+         765
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 461,
+        "length": 1
+       }
+      ]
+     },
+     {
+      "rowIndex": 5,
+      "columnIndex": 2,
+      "content": "CA$68.00",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         755,
+         719,
+         974,
+         713,
+         975,
+         754,
+         756,
+         759
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 463,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "rowIndex": 5,
+      "columnIndex": 3,
+      "content": "CA$204.00",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         974,
+         713,
+         1157,
+         708,
+         1157,
+         750,
+         975,
+         754
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 472,
+        "length": 9
+       }
+      ]
+     }
+    ],
+    "boundingRegions": [
+     {
+      "pageNumber": 1,
+      "polygon": [
+       117,
+       515,
+       1151,
+       503,
+       1153,
+       762,
+       119,
+       775
+      ]
+     }
+    ],
+    "spans": [
+     {
+      "offset": 217,
+      "length": 264
+     }
+    ]
+   },
+   {
+    "rowCount": 3,
+    "columnCount": 2,
+    "cells": [
+     {
+      "rowIndex": 0,
+      "columnIndex": 0,
+      "content": "Subtotal",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         712,
+         789,
+         932,
+         782,
+         932,
+         831,
+         712,
+         839
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 482,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "rowIndex": 0,
+      "columnIndex": 1,
+      "content": "CA$574.00",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         932,
+         782,
+         1157,
+         775,
+         1158,
+         825,
+         932,
+         831
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 491,
+        "length": 9
+       }
+      ]
+     },
+     {
+      "rowIndex": 1,
+      "columnIndex": 0,
+      "content": "Total",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         712,
+         839,
+         932,
+         831,
+         932,
+         876,
+         712,
+         883
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 501,
+        "length": 5
+       }
+      ]
+     },
+     {
+      "rowIndex": 1,
+      "columnIndex": 1,
+      "content": "CA$574.00",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         932,
+         831,
+         1158,
+         825,
+         1158,
+         869,
+         932,
+         876
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 507,
+        "length": 9
+       }
+      ]
+     },
+     {
+      "rowIndex": 2,
+      "columnIndex": 0,
+      "content": "Amount due",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         712,
+         883,
+         932,
+         876,
+         932,
+         915,
+         711,
+         922
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 517,
+        "length": 10
+       }
+      ]
+     },
+     {
+      "rowIndex": 2,
+      "columnIndex": 1,
+      "content": "CA$574.00",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         932,
+         876,
+         1158,
+         869,
+         1158,
+         908,
+         932,
+         915
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 528,
+        "length": 9
+       }
+      ]
+     }
+    ],
+    "boundingRegions": [
+     {
+      "pageNumber": 1,
+      "polygon": [
+       715,
+       785,
+       1155,
+       782,
+       1156,
+       918,
+       716,
+       921
+      ]
+     }
+    ],
+    "spans": [
+     {
+      "offset": 482,
+      "length": 55
+     }
+    ]
+   }
+  ],
+  "styles": [],
+  "documents": [
+   {
+    "docType": "invoice",
+    "boundingRegions": [
+     {
+      "pageNumber": 1,
+      "polygon": [
+       0,
+       0,
+       1283,
+       0,
+       1283,
+       1784,
+       0,
+       1784
+      ]
+     }
+    ],
+    "fields": {
+     "AmountDue": {
+      "type": "currency",
+      "valueCurrency": {
+       "currencySymbol": "CA$",
+       "amount": 574.0,
+       "currencyCode": "CAD"
+      },
+      "content": "CA$574.00",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         1049,
+         884,
+         1149,
+         882,
+         1149,
+         902,
+         1049,
+         904
+        ]
+       }
+      ],
+      "confidence": 0.982,
+      "spans": [
+       {
+        "offset": 528,
+        "length": 9
+       }
+      ]
+     },
+     "CustomerName": {
+      "type": "string",
+      "valueString": "Brightside Dental Group",
+      "content": "Brightside Dental Group",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         217,
+         448,
+         447,
+         444,
+         447,
+         469,
+         217,
+         473
+        ]
+       }
+      ],
+      "confidence": 0.893,
+      "spans": [
+       {
+        "offset": 193,
+        "length": 23
+       }
+      ]
+     },
+     "DueDate": {
+      "type": "date",
+      "valueDate": "2024-10-05",
+      "content": "October 05, 2024",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         994,
+         327,
+         1149,
+         321,
+         1150,
+         344,
+         995,
+         350
+        ]
+       }
+      ],
+      "confidence": 0.936,
+      "spans": [
+       {
+        "offset": 146,
+        "length": 16
+       }
+      ]
+     },
+     "InvoiceDate": {
+      "type": "date",
+      "valueDate": "2024-08-21",
+      "content": "August 21, 2024",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         1005,
+         291,
+         1154,
+         288,
+         1154,
+         312,
+         1005,
+         315
+        ]
+       }
+      ],
+      "confidence": 0.936,
+      "spans": [
+       {
+        "offset": 94,
+        "length": 15
+       }
+      ]
+     },
+     "InvoiceId": {
+      "type": "string",
+      "valueString": "A81410",
+      "content": "A81410",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         1071,
+         258,
+         1145,
+         256,
+         1145,
+         277,
+         1072,
+         278
+        ]
+       }
+      ],
+      "confidence": 0.983,
+      "spans": [
+       {
+        "offset": 38,
+        "length": 6
+       }
+      ]
+     },
+     "InvoiceTotal": {
+      "type": "currency",
+      "valueCurrency": {
+       "currencySymbol": "CA$",
+       "amount": 574.0,
+       "currencyCode": "CAD"
+      },
+      "content": "CA$574.00",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         1040,
+         844,
+         1149,
+         843,
+         1149,
+         864,
+         1040,
+         866
+        ]
+       }
+      ],
+      "confidence": 0.982,
+      "spans": [
+       {
+        "offset": 507,
+        "length": 9
+       }
+      ]
+     },
+     "Items": {
+      "type": "array",
+      "valueArray": [
+       {
+        "type": "object",
+        "valueObject": {
+         "Amount": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "CA$",
+           "amount": 95.0,
+           "currencyCode": "CAD"
+          },
+          "content": "CA$95.00",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             1052,
+             555,
+             1141,
+             553,
+             1141,
+             573,
+             1052,
+             575
+            ]
+           }
+          ],
+          "confidence": 0.956,
+          "spans": [
+           {
+            "offset": 281,
+            "length": 8
+           }
+          ]
+         },
+         "Description": {
+          "type": "string",
+          "valueString": "Lawn maintenance visit",
+          "content": "Lawn maintenance visit",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             126,
+             577,
+             329,
+             573,
+             329,
+             594,
+             126,
+             598
+            ]
+           }
+          ],
+          "confidence": 0.939,
+          "spans": [
+           {
+            "offset": 247,
+            "length": 22
+           }
+          ]
+         },
+         "Quantity": {
+          "type": "number",
+          "valueNumber": 1,
+          "content": "1",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             682,
+             566,
+             693,
+             566,
+             693,
+             582,
+             682,
+             582
+            ]
+           }
+          ],
+          "confidence": 0.956,
+          "spans": [
+           {
+            "offset": 270,
+            "length": 1
+           }
+          ]
+         },
+         "UnitPrice": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "CA$",
+           "amount": 95.0,
+           "currencyCode": "CAD"
+          },
+          "content": "CA$95.00",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             814,
+             560,
+             903,
+             559,
+             903,
+             579,
+             815,
+             580
+            ]
+           }
+          ],
+          "confidence": 0.956,
+          "spans": [
+           {
+            "offset": 272,
+            "length": 8
+           }
+          ]
+         }
+        },
+        "content": "Lawn maintenance visit\n1\nCA$95.00\nCA$95.00",
+        "boundingRegions": [
+         {
+          "pageNumber": 1,
+          "polygon": [
+           126,
+           572,
+           1141,
+           553,
+           1141,
+           579,
+           126,
+           598
+          ]
+         }
+        ],
+        "confidence": 0.923,
+        "spans": [
+         {
+          "offset": 247,
+          "length": 42
+         }
+        ]
+       },
+       {
+        "type": "object",
+        "valueObject": {
+         "Amount": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "CA$",
+           "amount": 49.0,
+           "currencyCode": "CAD"
+          },
+          "content": "CA$49.00",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             1053,
+             596,
+             1142,
+             595,
+             1142,
+             614,
+             1053,
+             616
+            ]
+           }
+          ],
+          "confidence": 0.956,
+          "spans": [
+           {
+            "offset": 339,
+            "length": 8
+           }
+          ]
+         },
+         "Description": {
+          "type": "string",
+          "valueString": "Copy paper A4, 80gsm (box of 5 reams)",
+          "content": "Copy paper A4, 80gsm (box of 5 reams)",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             127,
+             618,
+             467,
+             609,
+             468,
+             634,
+             128,
+             642
+            ]
+           }
+          ],
+          "confidence": 0.937,
+          "spans": [
+           {
+            "offset": 290,
+            "length": 37
+           }
+          ]
+         },
+         "Quantity": {
+          "type": "number",
+          "valueNumber": 2,
+          "content": "2",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             682,
+             606,
+             694,
+             606,
+             694,
+             623,
+             682,
+             624
+            ]
+           }
+          ],
+          "confidence": 0.955,
+          "spans": [
+           {
+            "offset": 328,
+            "length": 1
+           }
+          ]
+         },
+         "UnitPrice": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "CA$",
+           "amount": 24.5,
+           "currencyCode": "CAD"
+          },
+          "content": "CA$24.50",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             816,
+             601,
+             904,
+             600,
+             904,
+             620,
+             816,
+             621
+            ]
+           }
+          ],
+          "confidence": 0.956,
+          "spans": [
+           {
+            "offset": 330,
+            "length": 8
+           }
+          ]
+         }
+        },
+        "content": "Copy paper A4, 80gsm (box of 5 reams)\n2\nCA$24.50\nCA$49.00",
+        "boundingRegions": [
+         {
+          "pageNumber": 1,
+          "polygon": [
+           127,
+           618,
+           1142,
+           591,
+           1143,
+           616,
+           128,
+           642
+          ]
+         }
+        ],
+        "confidence": 0.927,
+        "spans": [
+         {
+          "offset": 290,
+          "length": 57
+         }
+        ]
+       },
+       {
+        "type": "object",
+        "valueObject": {
+         "Amount": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "CA$",
+           "amount": 76.0,
+           "currencyCode": "CAD"
+          },
+          "content": "CA$76.00",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             1054,
+             638,
+             1143,
+             637,
+             1143,
+             656,
+             1054,
+             658
+            ]
+           }
+          ],
+          "confidence": 0.956,
+          "spans": [
+           {
+            "offset": 383,
+            "length": 8
+           }
+          ]
+         },
+         "Description": {
+          "type": "string",
+          "valueString": "Single-origin beans 1kg",
+          "content": "Single-origin beans 1kg",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             128,
+             658,
+             332,
+             656,
+             332,
+             682,
+             128,
+             684
+            ]
+           }
+          ],
+          "confidence": 0.939,
+          "spans": [
+           {
+            "offset": 348,
+            "length": 23
+           }
+          ]
+         },
+         "Quantity": {
+          "type": "number",
+          "valueNumber": 2,
+          "content": "2",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             683,
+             648,
+             695,
+             648,
+             696,
+             665,
+             683,
+             666
+            ]
+           }
+          ],
+          "confidence": 0.955,
+          "spans": [
+           {
+            "offset": 372,
+            "length": 1
+           }
+          ]
+         },
+         "UnitPrice": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "CA$",
+           "amount": 38.0,
+           "currencyCode": "CAD"
+          },
+          "content": "CA$38.00",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             816,
+             644,
+             905,
+             642,
+             905,
+             662,
+             816,
+             663
+            ]
+           }
+          ],
+          "confidence": 0.956,
+          "spans": [
+           {
+            "offset": 374,
+            "length": 8
+           }
+          ]
+         }
+        },
+        "content": "Single-origin beans 1kg\n2\nCA$38.00\nCA$76.00",
+        "boundingRegions": [
+         {
+          "pageNumber": 1,
+          "polygon": [
+           127,
+           654,
+           1143,
+           637,
+           1144,
+           667,
+           128,
+           684
+          ]
+         }
+        ],
+        "confidence": 0.923,
+        "spans": [
+         {
+          "offset": 348,
+          "length": 43
+         }
+        ]
+       },
+       {
+        "type": "object",
+        "valueObject": {
+         "Amount": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "CA$",
+           "amount": 150.0,
+           "currencyCode": "CAD"
+          },
+          "content": "CA$150.00",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             1044,
+             680,
+             1144,
+             678,
+             1144,
+             698,
+             1044,
+             700
+            ]
+           }
+          ],
+          "confidence": 0.956,
+          "spans": [
+           {
+            "offset": 427,
+            "length": 9
+           }
+          ]
+         },
+         "Description": {
+          "type": "string",
+          "valueString": "Emergency call-out fee",
+          "content": "Emergency call-out fee",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             128,
+             702,
+             327,
+             696,
+             328,
+             720,
+             129,
+             726
+            ]
+           }
+          ],
+          "confidence": 0.939,
+          "spans": [
+           {
+            "offset": 392,
+            "length": 22
+           }
+          ]
+         },
+         "Quantity": {
+          "type": "number",
+          "valueNumber": 1,
+          "content": "1",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             686,
+             690,
+             695,
+             690,
+             695,
+             707,
+             686,
+             707
+            ]
+           }
+          ],
+          "confidence": 0.959,
+          "spans": [
+           {
+            "offset": 415,
+            "length": 1
+           }
+          ]
+         },
+         "UnitPrice": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "CA$",
+           "amount": 150.0,
+           "currencyCode": "CAD"
+          },
+          "content": "CA$150.00",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             807,
+             686,
+             906,
+             685,
+             906,
+             704,
+             807,
+             706
+            ]
+           }
+          ],
+          "confidence": 0.956,
+          "spans": [
+           {
+            "offset": 417,
+            "length": 9
+           }
+          ]
+         }
+        },
+        "content": "Emergency call-out fee\n1\nCA$150.00\nCA$150.00",
+        "boundingRegions": [
+         {
+          "pageNumber": 1,
+          "polygon": [
+           128,
+           698,
+           1144,
+           678,
+           1145,
+           705,
+           129,
+           725
+          ]
+         }
+        ],
+        "confidence": 0.923,
+        "spans": [
+         {
+          "offset": 392,
+          "length": 44
+         }
+        ]
+       },
+       {
+        "type": "object",
+        "valueObject": {
+         "Amount": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "CA$",
+           "amount": 204.0,
+           "currencyCode": "CAD"
+          },
+          "content": "CA$204.00",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             1045,
+             721,
+             1145,
+             719,
+             1145,
+             739,
+             1046,
+             741
+            ]
+           }
+          ],
+          "confidence": 0.956,
+          "spans": [
+           {
+            "offset": 472,
+            "length": 9
+           }
+          ]
+         },
+         "Description": {
+          "type": "string",
+          "valueString": "Business cards, 500 pcs",
+          "content": "Business cards, 500 pcs",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             130,
+             742,
+             332,
+             738,
+             332,
+             762,
+             130,
+             766
+            ]
+           }
+          ],
+          "confidence": 0.939,
+          "spans": [
+           {
+            "offset": 437,
+            "length": 23
+           }
+          ]
+         },
+         "Quantity": {
+          "type": "number",
+          "valueNumber": 3,
+          "content": "3",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             685,
+             731,
+             697,
+             731,
+             697,
+             749,
+             685,
+             749
+            ]
+           }
+          ],
+          "confidence": 0.953,
+          "spans": [
+           {
+            "offset": 461,
+            "length": 1
+           }
+          ]
+         },
+         "UnitPrice": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "CA$",
+           "amount": 68.0,
+           "currencyCode": "CAD"
+          },
+          "content": "CA$68.00",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             818,
+             727,
+             907,
+             726,
+             907,
+             745,
+             818,
+             746
+            ]
+           }
+          ],
+          "confidence": 0.955,
+          "spans": [
+           {
+            "offset": 463,
+            "length": 8
+           }
+          ]
+         }
+        },
+        "content": "Business cards, 500 pcs\n3\nCA$68.00\nCA$204.00",
+        "boundingRegions": [
+         {
+          "pageNumber": 1,
+          "polygon": [
+           130,
+           735,
+           1145,
+           719,
+           1145,
+           749,
+           130,
+           766
+          ]
+         }
+        ],
+        "confidence": 0.924,
+        "spans": [
+         {
+          "offset": 437,
+          "length": 44
+         }
+        ]
+       }
+      ]
+     },
+     "PaymentTerm": {
+      "type": "string",
+      "valueString": "Net 30. Thank you for your business.",
+      "content": "Net 30. Thank you for your business.",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         196,
+         994,
+         525,
+         988,
+         525,
+         1013,
+         196,
+         1019
+        ]
+       }
+      ],
+      "confidence": 0.885,
+      "spans": [
+       {
+        "offset": 545,
+        "length": 36
+       }
+      ]
+     },
+     "PurchaseOrder": {
+      "type": "string",
+      "valueString": "PO-45494",
+      "content": "PO-45494",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         1049,
+         358,
+         1143,
+         355,
+         1143,
+         377,
+         1050,
+         380
+        ]
+       }
+      ],
+      "confidence": 0.982,
+      "spans": [
+       {
+        "offset": 174,
+        "length": 8
+       }
+      ]
+     },
+     "SubTotal": {
+      "type": "currency",
+      "valueCurrency": {
+       "currencySymbol": "CA$",
+       "amount": 574.0,
+       "currencyCode": "CAD"
+      },
+      "content": "CA$574.00",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         1047,
+         792,
+         1147,
+         790,
+         1147,
+         810,
+         1048,
+         812
+        ]
+       }
+      ],
+      "confidence": 0.983,
+      "spans": [
+       {
+        "offset": 491,
+        "length": 9
+       }
+      ]
+     },
+     "VendorAddress": {
+      "type": "address",
+      "content": "1200 Harbor Way, Seattle, WA 98101",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         112,
+         312,
+         449,
+         305,
+         450,
+         329,
+         113,
+         337
+        ]
+       }
+      ],
+      "confidence": 0.895,
+      "spans": [
+       {
+        "offset": 45,
+        "length": 34
+       }
+      ],
+      "valueAddress": {
+       "houseNumber": "1200",
+       "road": "Harbor Way",
+       "postalCode": "98101",
+       "city": "Seattle",
+       "state": "WA",
+       "streetAddress": "1200 Harbor Way"
+      }
+     },
+     "VendorAddressRecipient": {
+      "type": "string",
+      "valueString": "Northwind Office Supplies",
+      "content": "Northwind Office Supplies",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         111,
+         276,
+         399,
+         272,
+         399,
+         299,
+         111,
+         303
+        ]
+       }
+      ],
+      "confidence": 0.93,
+      "spans": [
+       {
+        "offset": 8,
+        "length": 25
+       }
+      ]
+     },
+     "VendorName": {
+      "type": "string",
+      "valueString": "Northwind Office Supplies",
+      "content": "Northwind Office Supplies",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         111,
+         276,
+         399,
+         272,
+         399,
+         299,
+         111,
+         303
+        ]
+       }
+      ],
+      "confidence": 0.93,
+      "spans": [
+       {
+        "offset": 8,
+        "length": 25
+       }
+      ]
+     }
+    },
+    "confidence": 1,
+    "spans": [
+     {
+      "offset": 0,
+      "length": 581
+     }
+    ]
+   }
+  ],
+  "contentFormat": "text"
+ }
+}

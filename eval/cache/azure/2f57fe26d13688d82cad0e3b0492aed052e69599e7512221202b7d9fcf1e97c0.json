@@ -1,0 +1,1748 @@
+{
+ "latency_s": 8.462,
+ "analyzeResult": {
+  "apiVersion": "2024-11-30",
+  "modelId": "prebuilt-invoice",
+  "stringIndexType": "textElements",
+  "content": "Pinecrest Plumbing Co.\n301 Cedar Ave, Denver, CO 80203\nTax ID US-47-1102938\nReceipt: R-63789\nDate: 09 Feb 2024\n1 x Brand identity workshop :selected:\n$1,250.00\n(half day)\n3 x Hedge trimming (per hour) :selected:\n$165.00\nSubtotal\n$1,415.00\nTOTAL USD\n$1,415.00\nThank you!",
+  "pages": [
+   {
+    "pageNumber": 1,
+    "angle": 0.04328710958361626,
+    "width": 3.1389,
+    "height": 7.8611,
+    "unit": "inch",
+    "words": [
+     {
+      "content": "Pinecrest",
+      "polygon": [
+       0.7446,
+       0.3259,
+       1.4187,
+       0.3261,
+       1.4184,
+       0.4395,
+       0.7443,
+       0.4354
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 0,
+       "length": 9
+      }
+     },
+     {
+      "content": "Plumbing",
+      "polygon": [
+       1.4985,
+       0.3259,
+       2.0927,
+       0.3276,
+       2.0919,
+       0.4436,
+       1.4982,
+       0.4398
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 10,
+       "length": 8
+      }
+     },
+     {
+      "content": "Co.",
+      "polygon": [
+       2.1688,
+       0.3281,
+       2.3743,
+       0.3279,
+       2.3743,
+       0.4449,
+       2.1682,
+       0.4435
+      ],
+      "confidence": 0.989,
+      "span": {
+       "offset": 19,
+       "length": 3
+      }
+     },
+     {
+      "content": "301",
+      "polygon": [
+       0.6042,
+       0.5163,
+       0.7807,
+       0.5174,
+       0.7805,
+       0.6167,
+       0.6041,
+       0.6156
+      ],
+      "confidence": 0.997,
+      "span": {
+       "offset": 23,
+       "length": 3
+      }
+     },
+     {
+      "content": "Cedar",
+      "polygon": [
+       0.8542,
+       0.5177,
+       1.1598,
+       0.5188,
+       1.1595,
+       0.6179,
+       0.854,
+       0.6173
+      ],
+      "confidence": 0.997,
+      "span": {
+       "offset": 27,
+       "length": 5
+      }
+     },
+     {
+      "content": "Ave,",
+      "polygon": [
+       1.2235,
+       0.5188,
+       1.4523,
+       0.5178,
+       1.4521,
+       0.618,
+       1.2232,
+       0.618
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 33,
+       "length": 4
+      }
+     },
+     {
+      "content": "Denver,",
+      "polygon": [
+       1.5422,
+       0.5184,
+       1.9491,
+       0.5187,
+       1.9491,
+       0.618,
+       1.542,
+       0.618
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 38,
+       "length": 7
+      }
+     },
+     {
+      "content": "CO",
+      "polygon": [
+       2.0389,
+       0.5185,
+       2.1582,
+       0.518,
+       2.1583,
+       0.6163,
+       2.0391,
+       0.6176
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 46,
+       "length": 2
+      }
+     },
+     {
+      "content": "80203",
+      "polygon": [
+       2.2301,
+       0.5174,
+       2.5319,
+       0.5152,
+       2.5319,
+       0.6149,
+       2.2302,
+       0.6164
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 49,
+       "length": 5
+      }
+     },
+     {
+      "content": "Tax",
+      "polygon": [
+       0.9448,
+       0.6756,
+       1.1294,
+       0.6751,
+       1.1292,
+       0.7638,
+       0.9446,
+       0.7637
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 55,
+       "length": 3
+      }
+     },
+     {
+      "content": "ID",
+      "polygon": [
+       1.2023,
+       0.6743,
+       1.317,
+       0.6744,
+       1.3168,
+       0.7638,
+       1.2022,
+       0.7638
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 59,
+       "length": 2
+      }
+     },
+     {
+      "content": "US-47-1102938",
+      "polygon": [
+       1.381,
+       0.6738,
+       2.1899,
+       0.6711,
+       2.1899,
+       0.7626,
+       1.3808,
+       0.7638
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 62,
+       "length": 13
+      }
+     },
+     {
+      "content": "Receipt:",
+      "polygon": [
+       0.188,
+       0.9817,
+       0.6693,
+       0.9804,
+       0.6692,
+       1.0777,
+       0.188,
+       1.0786
+      ],
+      "confidence": 0.982,
+      "span": {
+       "offset": 76,
+       "length": 8
+      }
+     },
+     {
+      "content": "R-63789",
+      "polygon": [
+       0.7554,
+       0.9804,
+       1.191,
+       0.9745,
+       1.191,
+       1.074,
+       0.7552,
+       1.0767
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 85,
+       "length": 7
+      }
+     },
+     {
+      "content": "Date:",
+      "polygon": [
+       0.1925,
+       1.1325,
+       0.4825,
+       1.1309,
+       0.4825,
+       1.2226,
+       0.1925,
+       1.2229
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 93,
+       "length": 5
+      }
+     },
+     {
+      "content": "09",
+      "polygon": [
+       0.5741,
+       1.1306,
+       0.684,
+       1.1299,
+       0.684,
+       1.2224,
+       0.5741,
+       1.2224
+      ],
+      "confidence": 0.998,
+      "span": {
+       "offset": 99,
+       "length": 2
+      }
+     },
+     {
+      "content": "Feb",
+      "polygon": [
+       0.7588,
+       1.1293,
+       0.9373,
+       1.1281,
+       0.9374,
+       1.2216,
+       0.7588,
+       1.2224
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 102,
+       "length": 3
+      }
+     },
+     {
+      "content": "2024",
+      "polygon": [
+       1.0075,
+       1.1274,
+       1.2525,
+       1.126,
+       1.2525,
+       1.2221,
+       1.0074,
+       1.2228
+      ],
+      "confidence": 0.991,
+      "span": {
+       "offset": 106,
+       "length": 4
+      }
+     },
+     {
+      "content": "1",
+      "polygon": [
+       0.1942,
+       1.4352,
+       0.2457,
+       1.4352,
+       0.2454,
+       1.5319,
+       0.1939,
+       1.5324
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 111,
+       "length": 1
+      }
+     },
+     {
+      "content": "x",
+      "polygon": [
+       0.3288,
+       1.4353,
+       0.3686,
+       1.4352,
+       0.3684,
+       1.5312,
+       0.3285,
+       1.5312
+      ],
+      "confidence": 0.672,
+      "span": {
+       "offset": 113,
+       "length": 1
+      }
+     },
+     {
+      "content": "Brand",
+      "polygon": [
+       0.4434,
+       1.435,
+       0.7542,
+       1.4345,
+       0.754,
+       1.535,
+       0.4432,
+       1.5313
+      ],
+      "confidence": 0.998,
+      "span": {
+       "offset": 115,
+       "length": 5
+      }
+     },
+     {
+      "content": "identity",
+      "polygon": [
+       0.8207,
+       1.4342,
+       1.3143,
+       1.4359,
+       1.314,
+       1.5398,
+       0.8205,
+       1.5358
+      ],
+      "confidence": 0.999,
+      "span": {
+       "offset": 121,
+       "length": 8
+      }
+     },
+     {
+      "content": "workshop",
+      "polygon": [
+       1.3774,
+       1.4357,
+       1.8749,
+       1.4365,
+       1.8749,
+       1.5417,
+       1.3771,
+       1.5398
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 130,
+       "length": 8
+      }
+     },
+     {
+      "content": "$1,250.00",
+      "polygon": [
+       2.3851,
+       1.4316,
+       2.9429,
+       1.4313,
+       2.9429,
+       1.5335,
+       2.385,
+       1.5354
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 150,
+       "length": 9
+      }
+     },
+     {
+      "content": "(half",
+      "polygon": [
+       0.3391,
+       1.5836,
+       0.626,
+       1.5861,
+       0.6253,
+       1.6879,
+       0.3388,
+       1.6856
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 160,
+       "length": 5
+      }
+     },
+     {
+      "content": "day)",
+      "polygon": [
+       0.6949,
+       1.587,
+       0.9221,
+       1.5855,
+       0.9221,
+       1.6913,
+       0.6937,
+       1.6884
+      ],
+      "confidence": 0.988,
+      "span": {
+       "offset": 166,
+       "length": 4
+      }
+     },
+     {
+      "content": "3",
+      "polygon": [
+       0.1958,
+       1.7379,
+       0.2463,
+       1.7377,
+       0.246,
+       1.8396,
+       0.1954,
+       1.8393
+      ],
+      "confidence": 0.997,
+      "span": {
+       "offset": 171,
+       "length": 1
+      }
+     },
+     {
+      "content": "x",
+      "polygon": [
+       0.3283,
+       1.7374,
+       0.3684,
+       1.7373,
+       0.3679,
+       1.8403,
+       0.3278,
+       1.8402
+      ],
+      "confidence": 0.599,
+      "span": {
+       "offset": 173,
+       "length": 1
+      }
+     },
+     {
+      "content": "Hedge",
+      "polygon": [
+       0.4433,
+       1.7372,
+       0.7484,
+       1.7375,
+       0.7483,
+       1.8445,
+       0.4429,
+       1.8405
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 175,
+       "length": 5
+      }
+     },
+     {
+      "content": "trimming",
+      "polygon": [
+       0.8199,
+       1.738,
+       1.3115,
+       1.7375,
+       1.3112,
+       1.8463,
+       0.8197,
+       1.8449
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 181,
+       "length": 8
+      }
+     },
+     {
+      "content": "(per",
+      "polygon": [
+       1.4039,
+       1.738,
+       1.6219,
+       1.7391,
+       1.6217,
+       1.8461,
+       1.4037,
+       1.8463
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 190,
+       "length": 4
+      }
+     },
+     {
+      "content": "hour)",
+      "polygon": [
+       1.6881,
+       1.7396,
+       1.9786,
+       1.7384,
+       1.9786,
+       1.8453,
+       1.6878,
+       1.8456
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 195,
+       "length": 5
+      }
+     },
+     {
+      "content": "$165.00",
+      "polygon": [
+       2.5113,
+       1.7353,
+       2.9429,
+       1.7358,
+       2.9429,
+       1.8336,
+       2.5114,
+       1.8348
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 212,
+       "length": 7
+      }
+     },
+     {
+      "content": "Subtotal",
+      "polygon": [
+       0.1927,
+       2.0478,
+       0.6896,
+       2.0464,
+       0.6891,
+       2.138,
+       0.1926,
+       2.1376
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 220,
+       "length": 8
+      }
+     },
+     {
+      "content": "$1,415.00",
+      "polygon": [
+       2.3853,
+       2.0429,
+       2.9429,
+       2.042,
+       2.9429,
+       2.1439,
+       2.3852,
+       2.1457
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 229,
+       "length": 9
+      }
+     },
+     {
+      "content": "TOTAL",
+      "polygon": [
+       0.1897,
+       2.198,
+       0.5034,
+       2.1986,
+       0.5033,
+       2.2865,
+       0.1898,
+       2.286
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 239,
+       "length": 5
+      }
+     },
+     {
+      "content": "USD",
+      "polygon": [
+       0.5656,
+       2.1986,
+       0.7569,
+       2.1977,
+       0.7569,
+       2.2872,
+       0.5654,
+       2.2868
+      ],
+      "confidence": 0.998,
+      "span": {
+       "offset": 245,
+       "length": 3
+      }
+     },
+     {
+      "content": "$1,415.00",
+      "polygon": [
+       2.382,
+       2.191,
+       2.9462,
+       2.1902,
+       2.9459,
+       2.2934,
+       2.382,
+       2.2954
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 249,
+       "length": 9
+      }
+     },
+     {
+      "content": "Thank",
+      "polygon": [
+       1.2544,
+       2.5562,
+       1.5682,
+       2.5589,
+       1.568,
+       2.6589,
+       1.2546,
+       2.6589
+      ],
+      "confidence": 0.998,
+      "span": {
+       "offset": 259,
+       "length": 5
+      }
+     },
+     {
+      "content": "you!",
+      "polygon": [
+       1.6359,
+       2.5604,
+       1.8672,
+       2.5577,
+       1.8672,
+       2.6594,
+       1.6356,
+       2.6589
+      ],
+      "confidence": 0.984,
+      "span": {
+       "offset": 265,
+       "length": 4
+      }
+     }
+    ],
+    "selectionMarks": [
+     {
+      "state": "selected",
+      "polygon": [
+       0.3265,
+       1.4606,
+       0.3656,
+       1.4614,
+       0.3668,
+       1.4993,
+       0.3273,
+       1.4994
+      ],
+      "confidence": 0.364,
+      "span": {
+       "offset": 139,
+       "length": 10
+      }
+     },
+     {
+      "state": "selected",
+      "polygon": [
+       0.3256,
+       1.7639,
+       0.3686,
+       1.7645,
+       0.3701,
+       1.8048,
+       0.3261,
+       1.8044
+      ],
+      "confidence": 0.364,
+      "span": {
+       "offset": 201,
+       "length": 10
+      }
+     }
+    ],
+    "lines": [
+     {
+      "content": "Pinecrest Plumbing Co.",
+      "polygon": [
+       0.7447,
+       0.3224,
+       2.3713,
+       0.3278,
+       2.3709,
+       0.4429,
+       0.7443,
+       0.4374
+      ],
+      "spans": [
+       {
+        "offset": 0,
+        "length": 22
+       }
+      ]
+     },
+     {
+      "content": "301 Cedar Ave, Denver, CO 80203",
+      "polygon": [
+       0.6041,
+       0.5163,
+       2.5314,
+       0.5153,
+       2.5315,
+       0.6174,
+       0.6041,
+       0.618
+      ],
+      "spans": [
+       {
+        "offset": 23,
+        "length": 31
+       }
+      ]
+     },
+     {
+      "content": "Tax ID US-47-1102938",
+      "polygon": [
+       0.9444,
+       0.6734,
+       2.1884,
+       0.6707,
+       2.1886,
+       0.7619,
+       0.9446,
+       0.7638
+      ],
+      "spans": [
+       {
+        "offset": 55,
+        "length": 20
+       }
+      ]
+     },
+     {
+      "content": "Receipt: R-63789",
+      "polygon": [
+       0.1873,
+       0.9817,
+       1.1883,
+       0.9747,
+       1.189,
+       1.0738,
+       0.188,
+       1.0786
+      ],
+      "spans": [
+       {
+        "offset": 76,
+        "length": 16
+       }
+      ]
+     },
+     {
+      "content": "Date: 09 Feb 2024",
+      "polygon": [
+       0.1924,
+       1.1263,
+       1.2517,
+       1.1257,
+       1.2517,
+       1.2215,
+       0.1925,
+       1.2222
+      ],
+      "spans": [
+       {
+        "offset": 93,
+        "length": 17
+       }
+      ]
+     },
+     {
+      "content": "1 x Brand identity workshop",
+      "polygon": [
+       0.1942,
+       1.4317,
+       1.8729,
+       1.4365,
+       1.8726,
+       1.5399,
+       0.1939,
+       1.5349
+      ],
+      "spans": [
+       {
+        "offset": 111,
+        "length": 27
+       }
+      ]
+     },
+     {
+      "content": "$1,250.00",
+      "polygon": [
+       2.3851,
+       1.431,
+       2.9416,
+       1.4314,
+       2.9415,
+       1.5351,
+       2.385,
+       1.5347
+      ],
+      "spans": [
+       {
+        "offset": 150,
+        "length": 9
+       }
+      ]
+     },
+     {
+      "content": "(half day)",
+      "polygon": [
+       0.3391,
+       1.5836,
+       0.9195,
+       1.5855,
+       0.9192,
+       1.6897,
+       0.3387,
+       1.6879
+      ],
+      "spans": [
+       {
+        "offset": 160,
+        "length": 10
+       }
+      ]
+     },
+     {
+      "content": "3 x Hedge trimming (per hour)",
+      "polygon": [
+       0.1956,
+       1.7362,
+       1.977,
+       1.7382,
+       1.9768,
+       1.846,
+       0.1954,
+       1.8439
+      ],
+      "spans": [
+       {
+        "offset": 171,
+        "length": 29
+       }
+      ]
+     },
+     {
+      "content": "$165.00",
+      "polygon": [
+       2.5113,
+       1.7353,
+       2.942,
+       1.7358,
+       2.9418,
+       1.8338,
+       2.5112,
+       1.8332
+      ],
+      "spans": [
+       {
+        "offset": 212,
+        "length": 7
+       }
+      ]
+     },
+     {
+      "content": "Subtotal",
+      "polygon": [
+       0.1927,
+       2.0459,
+       0.6878,
+       2.0464,
+       0.6876,
+       2.1376,
+       0.1925,
+       2.1366
+      ],
+      "spans": [
+       {
+        "offset": 220,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "content": "$1,415.00",
+      "polygon": [
+       2.3851,
+       2.0424,
+       2.9416,
+       2.042,
+       2.9417,
+       2.1452,
+       2.3852,
+       2.1456
+      ],
+      "spans": [
+       {
+        "offset": 229,
+        "length": 9
+       }
+      ]
+     },
+     {
+      "content": "TOTAL USD",
+      "polygon": [
+       0.1897,
+       2.198,
+       0.7565,
+       2.1977,
+       0.7565,
+       2.286,
+       0.1898,
+       2.2863
+      ],
+      "spans": [
+       {
+        "offset": 239,
+        "length": 9
+       }
+      ]
+     },
+     {
+      "content": "$1,415.00",
+      "polygon": [
+       2.3818,
+       2.1909,
+       2.9444,
+       2.1902,
+       2.9446,
+       2.2945,
+       2.382,
+       2.2952
+      ],
+      "spans": [
+       {
+        "offset": 249,
+        "length": 9
+       }
+      ]
+     },
+     {
+      "content": "Thank you!",
+      "polygon": [
+       1.2544,
+       2.5554,
+       1.8669,
+       2.5567,
+       1.8666,
+       2.6586,
+       1.2542,
+       2.6573
+      ],
+      "spans": [
+       {
+        "offset": 259,
+        "length": 10
+       }
+      ]
+     }
+    ],
+    "spans": [
+     {
+      "offset": 0,
+      "length": 269
+     }
+    ]
+   }
+  ],
+  "tables": [
+   {
+    "rowCount": 4,
+    "columnCount": 2,
+    "cells": [
+     {
+      "rowIndex": 0,
+      "columnIndex": 0,
+      "content": "1 x Brand identity workshop :selected:\n(half day)",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         0.1537,
+         1.3665,
+         2.1822,
+         1.3703,
+         2.1784,
+         1.7081,
+         0.1537,
+         1.7081
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 111,
+        "length": 38
+       },
+       {
+        "offset": 160,
+        "length": 10
+       }
+      ]
+     },
+     {
+      "rowIndex": 0,
+      "columnIndex": 1,
+      "content": "$1,250.00",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         2.1822,
+         1.3703,
+         2.9737,
+         1.3665,
+         2.9775,
+         1.7081,
+         2.1784,
+         1.7081
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 150,
+        "length": 9
+       }
+      ]
+     },
+     {
+      "rowIndex": 1,
+      "columnIndex": 0,
+      "content": "3 x Hedge trimming (per hour) :selected:",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         0.1537,
+         1.7081,
+         2.1784,
+         1.7081,
+         2.1784,
+         1.9384,
+         0.1537,
+         1.9346
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 171,
+        "length": 40
+       }
+      ]
+     },
+     {
+      "rowIndex": 1,
+      "columnIndex": 1,
+      "content": "$165.00",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         2.1784,
+         1.7081,
+         2.9775,
+         1.7081,
+         2.9775,
+         1.9384,
+         2.1784,
+         1.9384
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 212,
+        "length": 7
+       }
+      ]
+     },
+     {
+      "rowIndex": 2,
+      "columnIndex": 0,
+      "content": "Subtotal",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         0.1537,
+         1.9346,
+         2.1784,
+         1.9384,
+         2.1784,
+         2.1649,
+         0.1537,
+         2.1649
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 220,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "rowIndex": 2,
+      "columnIndex": 1,
+      "content": "$1,415.00",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         2.1784,
+         1.9384,
+         2.9775,
+         1.9384,
+         2.9775,
+         2.1649,
+         2.1784,
+         2.1649
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 229,
+        "length": 9
+       }
+      ]
+     },
+     {
+      "rowIndex": 3,
+      "columnIndex": 0,
+      "content": "TOTAL USD",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         0.1537,
+         2.1649,
+         2.1784,
+         2.1649,
+         2.1784,
+         2.3261,
+         0.1498,
+         2.3223
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 239,
+        "length": 9
+       }
+      ]
+     },
+     {
+      "rowIndex": 3,
+      "columnIndex": 1,
+      "content": "$1,415.00",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         2.1784,
+         2.1649,
+         2.9775,
+         2.1649,
+         2.9775,
+         2.3261,
+         2.1784,
+         2.3261
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 249,
+        "length": 9
+       }
+      ]
+     }
+    ],
+    "boundingRegions": [
+     {
+      "pageNumber": 1,
+      "polygon": [
+       0.1788,
+       1.3584,
+       2.9595,
+       1.3563,
+       2.9609,
+       2.3122,
+       0.1796,
+       2.3139
+      ]
+     }
+    ],
+    "spans": [
+     {
+      "offset": 111,
+      "length": 38
+     },
+     {
+      "offset": 160,
+      "length": 10
+     },
+     {
+      "offset": 150,
+      "length": 9
+     },
+     {
+      "offset": 171,
+      "length": 87
+     }
+    ]
+   }
+  ],
+  "styles": [],
+  "documents": [
+   {
+    "docType": "invoice",
+    "boundingRegions": [
+     {
+      "pageNumber": 1,
+      "polygon": [
+       0,
+       0,
+       3.1389,
+       0,
+       3.1389,
+       7.8611,
+       0,
+       7.8611
+      ]
+     }
+    ],
+    "fields": {
+     "InvoiceDate": {
+      "type": "date",
+      "valueDate": "2024-02-09",
+      "content": "09 Feb 2024",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         0.5737,
+         1.1289,
+         1.2525,
+         1.126,
+         1.2529,
+         1.2221,
+         0.5741,
+         1.225
+        ]
+       }
+      ],
+      "confidence": 0.938,
+      "spans": [
+       {
+        "offset": 99,
+        "length": 11
+       }
+      ]
+     },
+     "InvoiceId": {
+      "type": "string",
+      "valueString": "R-63789",
+      "content": "R-63789",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         0.7554,
+         0.9804,
+         1.191,
+         0.9745,
+         1.191,
+         1.074,
+         0.7552,
+         1.0767
+        ]
+       }
+      ],
+      "confidence": 0.976,
+      "spans": [
+       {
+        "offset": 85,
+        "length": 7
+       }
+      ]
+     },
+     "InvoiceTotal": {
+      "type": "currency",
+      "valueCurrency": {
+       "currencySymbol": "$",
+       "amount": 1415.0,
+       "currencyCode": "USD"
+      },
+      "content": "$1,415.00",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         2.382,
+         2.191,
+         2.9462,
+         2.1902,
+         2.9459,
+         2.2934,
+         2.382,
+         2.2954
+        ]
+       }
+      ],
+      "confidence": 0.982,
+      "spans": [
+       {
+        "offset": 249,
+        "length": 9
+       }
+      ]
+     },
+     "Items": {
+      "type": "array",
+      "valueArray": [
+       {
+        "type": "object",
+        "valueObject": {
+         "Amount": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "$",
+           "amount": 1250.0,
+           "currencyCode": "USD"
+          },
+          "content": "$1,250.00",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             2.3851,
+             1.4316,
+             2.9429,
+             1.4313,
+             2.9429,
+             1.5335,
+             2.385,
+             1.5354
+            ]
+           }
+          ],
+          "confidence": 0.005,
+          "spans": [
+           {
+            "offset": 150,
+            "length": 9
+           }
+          ]
+         },
+         "Description": {
+          "type": "string",
+          "valueString": "1 x Brand identity workshop\n(half day)",
+          "content": "1 x Brand identity workshop\n(half day)",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             0.1942,
+             1.4313,
+             1.8752,
+             1.4365,
+             1.8744,
+             1.6942,
+             0.1934,
+             1.6891
+            ]
+           }
+          ],
+          "confidence": 0,
+          "spans": [
+           {
+            "offset": 111,
+            "length": 27
+           },
+           {
+            "offset": 160,
+            "length": 10
+           }
+          ]
+         }
+        },
+        "content": "1 x Brand identity workshop\n$1,250.00\n(half day)",
+        "boundingRegions": [
+         {
+          "pageNumber": 1,
+          "polygon": [
+           0.1942,
+           1.4229,
+           2.9432,
+           1.4313,
+           2.9424,
+           1.6975,
+           0.1934,
+           1.6891
+          ]
+         }
+        ],
+        "confidence": 0.2,
+        "spans": [
+         {
+          "offset": 111,
+          "length": 27
+         },
+         {
+          "offset": 150,
+          "length": 20
+         }
+        ]
+       },
+       {
+        "type": "object",
+        "valueObject": {
+         "Amount": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "$",
+           "amount": 165.0,
+           "currencyCode": "USD"
+          },
+          "content": "$165.00",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             2.5113,
+             1.7353,
+             2.9429,
+             1.7358,
+             2.9429,
+             1.8336,
+             2.5114,
+             1.8348
+            ]
+           }
+          ],
+          "confidence": 0.005,
+          "spans": [
+           {
+            "offset": 212,
+            "length": 7
+           }
+          ]
+         },
+         "Description": {
+          "type": "string",
+          "valueString": "3 x Hedge trimming (per hour)",
+          "content": "3 x Hedge trimming (per hour)",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             0.1955,
+             1.7364,
+             1.9787,
+             1.7382,
+             1.9786,
+             1.847,
+             0.1954,
+             1.8452
+            ]
+           }
+          ],
+          "confidence": 0,
+          "spans": [
+           {
+            "offset": 171,
+            "length": 29
+           }
+          ]
+         }
+        },
+        "content": "3 x Hedge trimming (per hour)\n$165.00",
+        "boundingRegions": [
+         {
+          "pageNumber": 1,
+          "polygon": [
+           0.1955,
+           1.7332,
+           2.943,
+           1.7357,
+           2.9429,
+           1.8478,
+           0.1954,
+           1.8453
+          ]
+         }
+        ],
+        "confidence": 0.213,
+        "spans": [
+         {
+          "offset": 171,
+          "length": 29
+         },
+         {
+          "offset": 212,
+          "length": 7
+         }
+        ]
+       }
+      ]
+     },
+     "SubTotal": {
+      "type": "currency",
+      "valueCurrency": {
+       "currencySymbol": "$",
+       "amount": 1415.0,
+       "currencyCode": "USD"
+      },
+      "content": "$1,415.00",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         2.3853,
+         2.0429,
+         2.9429,
+         2.042,
+         2.9429,
+         2.1439,
+         2.3852,
+         2.1457
+        ]
+       }
+      ],
+      "confidence": 0.983,
+      "spans": [
+       {
+        "offset": 229,
+        "length": 9
+       }
+      ]
+     },
+     "VendorAddress": {
+      "type": "address",
+      "content": "301 Cedar Ave, Denver, CO 80203",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         0.6041,
+         0.5145,
+         2.5319,
+         0.5152,
+         2.5319,
+         0.6185,
+         0.6041,
+         0.6178
+        ]
+       }
+      ],
+      "confidence": 0.917,
+      "spans": [
+       {
+        "offset": 23,
+        "length": 31
+       }
+      ],
+      "valueAddress": {
+       "houseNumber": "301",
+       "road": "Cedar Ave",
+       "postalCode": "80203",
+       "city": "Denver",
+       "state": "CO",
+       "streetAddress": "301 Cedar Ave"
+      }
+     },
+     "VendorAddressRecipient": {
+      "type": "string",
+      "valueString": "Pinecrest Plumbing Co.",
+      "content": "Pinecrest Plumbing Co.",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         0.7446,
+         0.3227,
+         2.3747,
+         0.3279,
+         2.3743,
+         0.4449,
+         0.7442,
+         0.4397
+        ]
+       }
+      ],
+      "confidence": 0.938,
+      "spans": [
+       {
+        "offset": 0,
+        "length": 22
+       }
+      ]
+     },
+     "VendorName": {
+      "type": "string",
+      "valueString": "Pinecrest Plumbing Co.",
+      "content": "Pinecrest Plumbing Co.",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         0.7446,
+         0.3227,
+         2.3747,
+         0.3279,
+         2.3743,
+         0.4449,
+         0.7442,
+         0.4397
+        ]
+       }
+      ],
+      "confidence": 0.938,
+      "spans": [
+       {
+        "offset": 0,
+        "length": 22
+       }
+      ]
+     }
+    },
+    "confidence": 1,
+    "spans": [
+     {
+      "offset": 0,
+      "length": 269
+     }
+    ]
+   }
+  ],
+  "contentFormat": "text"
+ }
+}

@@ -1,0 +1,1445 @@
+{
+ "latency_s": 9.354,
+ "analyzeResult": {
+  "apiVersion": "2024-11-30",
+  "modelId": "prebuilt-invoice",
+  "stringIndexType": "textElements",
+  "content": "Orion IT Services GmbH\nFriedrichstraße 120, 10117 Berlin\nTax ID DE298765432\nReceipt: R-63954\nDate: July 18, 2024\n1 x Flat white\n£4.20\nSubtotal\n£4.20\nTax\n£0.84\nTOTAL GBP\n£5.04\nThank you!",
+  "pages": [
+   {
+    "pageNumber": 1,
+    "angle": -0.12080000340938568,
+    "width": 3.1389,
+    "height": 7.8611,
+    "unit": "inch",
+    "words": [
+     {
+      "content": "Orion",
+      "polygon": [
+       0.7413,
+       0.3291,
+       1.1179,
+       0.3284,
+       1.118,
+       0.4334,
+       0.7413,
+       0.4322
+      ],
+      "confidence": 0.993,
+      "span": {
+       "offset": 0,
+       "length": 5
+      }
+     },
+     {
+      "content": "IT",
+      "polygon": [
+       1.2018,
+       0.3283,
+       1.3405,
+       0.3278,
+       1.3404,
+       0.4328,
+       1.2018,
+       0.4336
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 6,
+       "length": 2
+      }
+     },
+     {
+      "content": "Services",
+      "polygon": [
+       1.4243,
+       0.3286,
+       2.0098,
+       0.3269,
+       2.0099,
+       0.4317,
+       1.4243,
+       0.433
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 9,
+       "length": 8
+      }
+     },
+     {
+      "content": "GmbH",
+      "polygon": [
+       2.0937,
+       0.3273,
+       2.4012,
+       0.3265,
+       2.4012,
+       0.4289,
+       2.0938,
+       0.4311
+      ],
+      "confidence": 0.991,
+      "span": {
+       "offset": 18,
+       "length": 4
+      }
+     },
+     {
+      "content": "Friedrichstraße",
+      "polygon": [
+       0.5387,
+       0.5187,
+       1.4693,
+       0.5171,
+       1.4693,
+       0.6133,
+       0.5389,
+       0.6135
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 23,
+       "length": 15
+      }
+     },
+     {
+      "content": "120,",
+      "polygon": [
+       1.546,
+       0.5177,
+       1.7622,
+       0.5173,
+       1.7623,
+       0.6137,
+       1.546,
+       0.6137
+      ],
+      "confidence": 0.989,
+      "span": {
+       "offset": 39,
+       "length": 4
+      }
+     },
+     {
+      "content": "10117",
+      "polygon": [
+       1.8562,
+       0.5174,
+       2.1507,
+       0.5189,
+       2.1508,
+       0.6128,
+       1.8563,
+       0.6137
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 44,
+       "length": 5
+      }
+     },
+     {
+      "content": "Berlin",
+      "polygon": [
+       2.2243,
+       0.5189,
+       2.6003,
+       0.5176,
+       2.6003,
+       0.6117,
+       2.2244,
+       0.6127
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 50,
+       "length": 6
+      }
+     },
+     {
+      "content": "Tax",
+      "polygon": [
+       1.0055,
+       0.6759,
+       1.1922,
+       0.675,
+       1.1921,
+       0.7638,
+       1.0055,
+       0.7632
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 57,
+       "length": 3
+      }
+     },
+     {
+      "content": "ID",
+      "polygon": [
+       1.2658,
+       0.6746,
+       1.379,
+       0.6742,
+       1.3789,
+       0.7632,
+       1.2656,
+       0.7635
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 61,
+       "length": 2
+      }
+     },
+     {
+      "content": "DE298765432",
+      "polygon": [
+       1.4495,
+       0.6737,
+       2.1285,
+       0.6712,
+       2.1285,
+       0.7618,
+       1.4495,
+       0.763
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 64,
+       "length": 11
+      }
+     },
+     {
+      "content": "Receipt:",
+      "polygon": [
+       0.1882,
+       0.9819,
+       0.6684,
+       0.9805,
+       0.6683,
+       1.0774,
+       0.1882,
+       1.0786
+      ],
+      "confidence": 0.978,
+      "span": {
+       "offset": 76,
+       "length": 8
+      }
+     },
+     {
+      "content": "R-63954",
+      "polygon": [
+       0.7555,
+       0.9807,
+       1.1872,
+       0.9757,
+       1.1872,
+       1.0738,
+       0.7555,
+       1.0765
+      ],
+      "confidence": 0.995,
+      "span": {
+       "offset": 85,
+       "length": 7
+      }
+     },
+     {
+      "content": "Date:",
+      "polygon": [
+       0.1929,
+       1.1337,
+       0.484,
+       1.1324,
+       0.4838,
+       1.2275,
+       0.1928,
+       1.2259
+      ],
+      "confidence": 0.994,
+      "span": {
+       "offset": 93,
+       "length": 5
+      }
+     },
+     {
+      "content": "July",
+      "polygon": [
+       0.572,
+       1.1322,
+       0.8151,
+       1.1301,
+       0.8152,
+       1.2283,
+       0.5719,
+       1.2278
+      ],
+      "confidence": 0.99,
+      "span": {
+       "offset": 99,
+       "length": 4
+      }
+     },
+     {
+      "content": "18,",
+      "polygon": [
+       0.8855,
+       1.129,
+       1.0407,
+       1.127,
+       1.0408,
+       1.2275,
+       0.8855,
+       1.228
+      ],
+      "confidence": 0.998,
+      "span": {
+       "offset": 104,
+       "length": 3
+      }
+     },
+     {
+      "content": "2024",
+      "polygon": [
+       1.1303,
+       1.1268,
+       1.3754,
+       1.1252,
+       1.3754,
+       1.2255,
+       1.1304,
+       1.2275
+      ],
+      "confidence": 0.985,
+      "span": {
+       "offset": 108,
+       "length": 4
+      }
+     },
+     {
+      "content": "1",
+      "polygon": [
+       0.1959,
+       1.4388,
+       0.246,
+       1.4382,
+       0.2458,
+       1.5257,
+       0.1956,
+       1.5268
+      ],
+      "confidence": 0.99,
+      "span": {
+       "offset": 113,
+       "length": 1
+      }
+     },
+     {
+      "content": "x",
+      "polygon": [
+       0.3285,
+       1.438,
+       0.3683,
+       1.4382,
+       0.368,
+       1.5259,
+       0.3282,
+       1.5255
+      ],
+      "confidence": 0.655,
+      "span": {
+       "offset": 115,
+       "length": 1
+      }
+     },
+     {
+      "content": "Flat",
+      "polygon": [
+       0.4464,
+       1.4389,
+       0.6837,
+       1.4374,
+       0.6835,
+       1.5276,
+       0.4462,
+       1.5261
+      ],
+      "confidence": 0.988,
+      "span": {
+       "offset": 117,
+       "length": 4
+      }
+     },
+     {
+      "content": "white",
+      "polygon": [
+       0.7544,
+       1.4381,
+       1.0642,
+       1.4358,
+       1.0642,
+       1.5292,
+       0.7542,
+       1.5278
+      ],
+      "confidence": 0.998,
+      "span": {
+       "offset": 122,
+       "length": 5
+      }
+     },
+     {
+      "content": "£4.20",
+      "polygon": [
+       2.6301,
+       1.4377,
+       2.9429,
+       1.436,
+       2.9429,
+       1.5238,
+       2.63,
+       1.5257
+      ],
+      "confidence": 0.977,
+      "span": {
+       "offset": 128,
+       "length": 5
+      }
+     },
+     {
+      "content": "Subtotal",
+      "polygon": [
+       0.1934,
+       1.7425,
+       0.6877,
+       1.7399,
+       0.6877,
+       1.83,
+       0.1934,
+       1.8304
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 134,
+       "length": 8
+      }
+     },
+     {
+      "content": "£4.20",
+      "polygon": [
+       2.6316,
+       1.7418,
+       2.9429,
+       1.7404,
+       2.9425,
+       1.8271,
+       2.6315,
+       1.8271
+      ],
+      "confidence": 0.976,
+      "span": {
+       "offset": 143,
+       "length": 5
+      }
+     },
+     {
+      "content": "Tax",
+      "polygon": [
+       0.1916,
+       1.9014,
+       0.388,
+       1.9036,
+       0.388,
+       1.9825,
+       0.1912,
+       1.983
+      ],
+      "confidence": 0.996,
+      "span": {
+       "offset": 149,
+       "length": 3
+      }
+     },
+     {
+      "content": "£0.84",
+      "polygon": [
+       2.6321,
+       1.8956,
+       2.9429,
+       1.8939,
+       2.9429,
+       1.9826,
+       2.6322,
+       1.983
+      ],
+      "confidence": 0.976,
+      "span": {
+       "offset": 153,
+       "length": 5
+      }
+     },
+     {
+      "content": "TOTAL",
+      "polygon": [
+       0.1902,
+       2.0492,
+       0.5029,
+       2.0493,
+       0.5026,
+       2.1365,
+       0.1903,
+       2.137
+      ],
+      "confidence": 0.997,
+      "span": {
+       "offset": 159,
+       "length": 5
+      }
+     },
+     {
+      "content": "GBP",
+      "polygon": [
+       0.5674,
+       2.0496,
+       0.7607,
+       2.0479,
+       0.7607,
+       2.1371,
+       0.567,
+       2.1366
+      ],
+      "confidence": 0.992,
+      "span": {
+       "offset": 165,
+       "length": 3
+      }
+     },
+     {
+      "content": "£5.04",
+      "polygon": [
+       2.6293,
+       2.0484,
+       2.9468,
+       2.0473,
+       2.9468,
+       2.1347,
+       2.6292,
+       2.1363
+      ],
+      "confidence": 0.983,
+      "span": {
+       "offset": 169,
+       "length": 5
+      }
+     },
+     {
+      "content": "Thank",
+      "polygon": [
+       1.2561,
+       2.4077,
+       1.5684,
+       2.4098,
+       1.5684,
+       2.5075,
+       1.2567,
+       2.5073
+      ],
+      "confidence": 0.998,
+      "span": {
+       "offset": 175,
+       "length": 5
+      }
+     },
+     {
+      "content": "you!",
+      "polygon": [
+       1.6344,
+       2.4116,
+       1.8672,
+       2.4096,
+       1.8672,
+       2.5081,
+       1.6344,
+       2.5079
+      ],
+      "confidence": 0.967,
+      "span": {
+       "offset": 181,
+       "length": 4
+      }
+     }
+    ],
+    "lines": [
+     {
+      "content": "Orion IT Services GmbH",
+      "polygon": [
+       0.7412,
+       0.3283,
+       2.398,
+       0.3264,
+       2.3981,
+       0.4305,
+       0.7413,
+       0.4324
+      ],
+      "spans": [
+       {
+        "offset": 0,
+        "length": 22
+       }
+      ]
+     },
+     {
+      "content": "Friedrichstraße 120, 10117 Berlin",
+      "polygon": [
+       0.5387,
+       0.5166,
+       2.5983,
+       0.5167,
+       2.5983,
+       0.6123,
+       0.5387,
+       0.6122
+      ],
+      "spans": [
+       {
+        "offset": 23,
+        "length": 33
+       }
+      ]
+     },
+     {
+      "content": "Tax ID DE298765432",
+      "polygon": [
+       1.0054,
+       0.6727,
+       2.1267,
+       0.671,
+       2.1268,
+       0.761,
+       1.0055,
+       0.7627
+      ],
+      "spans": [
+       {
+        "offset": 57,
+        "length": 18
+       }
+      ]
+     },
+     {
+      "content": "Receipt: R-63954",
+      "polygon": [
+       0.1877,
+       0.9807,
+       1.1867,
+       0.9757,
+       1.1872,
+       1.0734,
+       0.1882,
+       1.0784
+      ],
+      "spans": [
+       {
+        "offset": 76,
+        "length": 16
+       }
+      ]
+     },
+     {
+      "content": "Date: July 18, 2024",
+      "polygon": [
+       0.1925,
+       1.1277,
+       1.3752,
+       1.1247,
+       1.3754,
+       1.2256,
+       0.1928,
+       1.2283
+      ],
+      "spans": [
+       {
+        "offset": 93,
+        "length": 19
+       }
+      ]
+     },
+     {
+      "content": "1 x Flat white",
+      "polygon": [
+       0.1954,
+       1.4382,
+       1.0641,
+       1.4356,
+       1.0642,
+       1.5277,
+       0.1957,
+       1.5303
+      ],
+      "spans": [
+       {
+        "offset": 113,
+        "length": 14
+       }
+      ]
+     },
+     {
+      "content": "£4.20",
+      "polygon": [
+       2.6295,
+       1.4377,
+       2.9406,
+       1.4358,
+       2.9411,
+       1.5229,
+       2.63,
+       1.5247
+      ],
+      "spans": [
+       {
+        "offset": 128,
+        "length": 5
+       }
+      ]
+     },
+     {
+      "content": "Subtotal",
+      "polygon": [
+       0.1933,
+       1.7402,
+       0.6873,
+       1.7398,
+       0.6874,
+       1.8288,
+       0.1934,
+       1.8293
+      ],
+      "spans": [
+       {
+        "offset": 134,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "content": "£4.20",
+      "polygon": [
+       2.6311,
+       1.7416,
+       2.9407,
+       1.7402,
+       2.9411,
+       1.8259,
+       2.6315,
+       1.8271
+      ],
+      "spans": [
+       {
+        "offset": 143,
+        "length": 5
+       }
+      ]
+     },
+     {
+      "content": "Tax",
+      "polygon": [
+       0.1916,
+       1.9014,
+       0.3854,
+       1.9025,
+       0.385,
+       1.9827,
+       0.1911,
+       1.9816
+      ],
+      "spans": [
+       {
+        "offset": 149,
+        "length": 3
+       }
+      ]
+     },
+     {
+      "content": "£0.84",
+      "polygon": [
+       2.6317,
+       1.8956,
+       2.9429,
+       1.8935,
+       2.9429,
+       1.9812,
+       2.6323,
+       1.9833
+      ],
+      "spans": [
+       {
+        "offset": 153,
+        "length": 5
+       }
+      ]
+     },
+     {
+      "content": "TOTAL GBP",
+      "polygon": [
+       0.1901,
+       2.0491,
+       0.7582,
+       2.0479,
+       0.7584,
+       2.1356,
+       0.1903,
+       2.1368
+      ],
+      "spans": [
+       {
+        "offset": 159,
+        "length": 9
+       }
+      ]
+     },
+     {
+      "content": "£5.04",
+      "polygon": [
+       2.6289,
+       2.0484,
+       2.9454,
+       2.0473,
+       2.9457,
+       2.1343,
+       2.6292,
+       2.1353
+      ],
+      "spans": [
+       {
+        "offset": 169,
+        "length": 5
+       }
+      ]
+     },
+     {
+      "content": "Thank you!",
+      "polygon": [
+       1.2561,
+       2.407,
+       1.8667,
+       2.4089,
+       1.8664,
+       2.5076,
+       1.2558,
+       2.5057
+      ],
+      "spans": [
+       {
+        "offset": 175,
+        "length": 10
+       }
+      ]
+     }
+    ],
+    "spans": [
+     {
+      "offset": 0,
+      "length": 185
+     }
+    ]
+   }
+  ],
+  "tables": [
+   {
+    "rowCount": 4,
+    "columnCount": 2,
+    "cells": [
+     {
+      "rowIndex": 0,
+      "columnIndex": 0,
+      "content": "1 x Flat white",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         0.1498,
+         1.378,
+         1.8441,
+         1.378,
+         1.8441,
+         1.6275,
+         0.1498,
+         1.6237
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 113,
+        "length": 14
+       }
+      ]
+     },
+     {
+      "rowIndex": 0,
+      "columnIndex": 1,
+      "content": "£4.20",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         1.8441,
+         1.378,
+         2.9737,
+         1.378,
+         2.9737,
+         1.6275,
+         1.8441,
+         1.6275
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 128,
+        "length": 5
+       }
+      ]
+     },
+     {
+      "rowIndex": 1,
+      "columnIndex": 0,
+      "content": "Subtotal",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         0.1498,
+         1.6237,
+         1.8441,
+         1.6275,
+         1.8441,
+         1.8616,
+         0.1498,
+         1.8616
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 134,
+        "length": 8
+       }
+      ]
+     },
+     {
+      "rowIndex": 1,
+      "columnIndex": 1,
+      "content": "£4.20",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         1.8441,
+         1.6275,
+         2.9737,
+         1.6275,
+         2.9737,
+         1.8616,
+         1.8441,
+         1.8616
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 143,
+        "length": 5
+       }
+      ]
+     },
+     {
+      "rowIndex": 2,
+      "columnIndex": 0,
+      "content": "Tax",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         0.1498,
+         1.8616,
+         1.8441,
+         1.8616,
+         1.8441,
+         2.0113,
+         0.1498,
+         2.0113
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 149,
+        "length": 3
+       }
+      ]
+     },
+     {
+      "rowIndex": 2,
+      "columnIndex": 1,
+      "content": "£0.84",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         1.8441,
+         1.8616,
+         2.9737,
+         1.8616,
+         2.9775,
+         2.0152,
+         1.8441,
+         2.0113
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 153,
+        "length": 5
+       }
+      ]
+     },
+     {
+      "rowIndex": 3,
+      "columnIndex": 0,
+      "content": "TOTAL GBP",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         0.1498,
+         2.0113,
+         1.8441,
+         2.0113,
+         1.8441,
+         2.1649,
+         0.146,
+         2.1572
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 159,
+        "length": 9
+       }
+      ]
+     },
+     {
+      "rowIndex": 3,
+      "columnIndex": 1,
+      "content": "£5.04",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         1.8441,
+         2.0113,
+         2.9775,
+         2.0152,
+         2.9775,
+         2.1649,
+         1.8441,
+         2.1649
+        ]
+       }
+      ],
+      "spans": [
+       {
+        "offset": 169,
+        "length": 5
+       }
+      ]
+     }
+    ],
+    "boundingRegions": [
+     {
+      "pageNumber": 1,
+      "polygon": [
+       0.1759,
+       1.3627,
+       2.9568,
+       1.361,
+       2.9577,
+       2.1547,
+       0.1766,
+       2.1562
+      ]
+     }
+    ],
+    "spans": [
+     {
+      "offset": 113,
+      "length": 61
+     }
+    ]
+   }
+  ],
+  "styles": [],
+  "documents": [
+   {
+    "docType": "invoice",
+    "boundingRegions": [
+     {
+      "pageNumber": 1,
+      "polygon": [
+       0,
+       0,
+       3.1389,
+       0,
+       3.1389,
+       7.8611,
+       0,
+       7.8611
+      ]
+     }
+    ],
+    "fields": {
+     "InvoiceDate": {
+      "type": "date",
+      "valueDate": "2024-07-18",
+      "content": "July 18, 2024",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         0.5712,
+         1.1304,
+         1.3754,
+         1.1245,
+         1.3761,
+         1.2257,
+         0.5719,
+         1.2316
+        ]
+       }
+      ],
+      "confidence": 0.937,
+      "spans": [
+       {
+        "offset": 99,
+        "length": 13
+       }
+      ]
+     },
+     "InvoiceId": {
+      "type": "string",
+      "valueString": "R-63954",
+      "content": "R-63954",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         0.7555,
+         0.9807,
+         1.1872,
+         0.9757,
+         1.1872,
+         1.0738,
+         0.7555,
+         1.0765
+        ]
+       }
+      ],
+      "confidence": 0.982,
+      "spans": [
+       {
+        "offset": 85,
+        "length": 7
+       }
+      ]
+     },
+     "InvoiceTotal": {
+      "type": "currency",
+      "valueCurrency": {
+       "currencySymbol": "£",
+       "amount": 5.04,
+       "currencyCode": "GBP"
+      },
+      "content": "£5.04",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         2.6293,
+         2.0484,
+         2.9468,
+         2.0473,
+         2.9468,
+         2.1347,
+         2.6292,
+         2.1363
+        ]
+       }
+      ],
+      "confidence": 0.982,
+      "spans": [
+       {
+        "offset": 169,
+        "length": 5
+       }
+      ]
+     },
+     "Items": {
+      "type": "array",
+      "valueArray": [
+       {
+        "type": "object",
+        "valueObject": {
+         "Amount": {
+          "type": "currency",
+          "valueCurrency": {
+           "currencySymbol": "£",
+           "amount": 4.2,
+           "currencyCode": "GBP"
+          },
+          "content": "£4.20",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             2.6301,
+             1.4377,
+             2.9429,
+             1.436,
+             2.9429,
+             1.5238,
+             2.63,
+             1.5257
+            ]
+           }
+          ],
+          "confidence": 0.754,
+          "spans": [
+           {
+            "offset": 128,
+            "length": 5
+           }
+          ]
+         },
+         "Description": {
+          "type": "string",
+          "valueString": "1 x Flat white",
+          "content": "1 x Flat white",
+          "boundingRegions": [
+           {
+            "pageNumber": 1,
+            "polygon": [
+             0.1956,
+             1.4358,
+             1.0642,
+             1.4358,
+             1.0642,
+             1.5292,
+             0.1956,
+             1.5292
+            ]
+           }
+          ],
+          "confidence": 0.188,
+          "spans": [
+           {
+            "offset": 113,
+            "length": 14
+           }
+          ]
+         }
+        },
+        "content": "1 x Flat white\n£4.20",
+        "boundingRegions": [
+         {
+          "pageNumber": 1,
+          "polygon": [
+           0.1955,
+           1.4371,
+           2.9429,
+           1.4331,
+           2.943,
+           1.5265,
+           0.1956,
+           1.5305
+          ]
+         }
+        ],
+        "confidence": 0.509,
+        "spans": [
+         {
+          "offset": 113,
+          "length": 20
+         }
+        ]
+       }
+      ]
+     },
+     "SubTotal": {
+      "type": "currency",
+      "valueCurrency": {
+       "currencySymbol": "£",
+       "amount": 4.2,
+       "currencyCode": "GBP"
+      },
+      "content": "£4.20",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         2.6316,
+         1.7418,
+         2.9429,
+         1.7404,
+         2.9425,
+         1.8271,
+         2.6315,
+         1.8271
+        ]
+       }
+      ],
+      "confidence": 0.985,
+      "spans": [
+       {
+        "offset": 143,
+        "length": 5
+       }
+      ]
+     },
+     "TotalTax": {
+      "type": "currency",
+      "valueCurrency": {
+       "currencySymbol": "£",
+       "amount": 0.84,
+       "currencyCode": "GBP"
+      },
+      "content": "£0.84",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         2.6321,
+         1.8956,
+         2.9429,
+         1.8939,
+         2.9429,
+         1.9826,
+         2.6322,
+         1.983
+        ]
+       }
+      ],
+      "confidence": 0.984,
+      "spans": [
+       {
+        "offset": 153,
+        "length": 5
+       }
+      ]
+     },
+     "VendorAddress": {
+      "type": "address",
+      "content": "Friedrichstraße 120, 10117 Berlin",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         0.5387,
+         0.518,
+         2.6003,
+         0.5161,
+         2.6004,
+         0.613,
+         0.5388,
+         0.6149
+        ]
+       }
+      ],
+      "confidence": 0.926,
+      "spans": [
+       {
+        "offset": 23,
+        "length": 33
+       }
+      ],
+      "valueAddress": {
+       "houseNumber": "120",
+       "road": "Friedrichstraße",
+       "postalCode": "10117",
+       "city": "Berlin",
+       "streetAddress": "120 Friedrichstraße"
+      }
+     },
+     "VendorAddressRecipient": {
+      "type": "string",
+      "valueString": "Orion IT Services GmbH",
+      "content": "Orion IT Services GmbH",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         0.741,
+         0.3291,
+         2.4012,
+         0.3248,
+         2.4015,
+         0.4307,
+         0.7413,
+         0.4349
+        ]
+       }
+      ],
+      "confidence": 0.916,
+      "spans": [
+       {
+        "offset": 0,
+        "length": 22
+       }
+      ]
+     },
+     "VendorName": {
+      "type": "string",
+      "valueString": "Orion IT Services GmbH",
+      "content": "Orion IT Services GmbH",
+      "boundingRegions": [
+       {
+        "pageNumber": 1,
+        "polygon": [
+         0.741,
+         0.3291,
+         2.4012,
+         0.3248,
+         2.4015,
+         0.4307,
+         0.7413,
+         0.4349
+        ]
+       }
+      ],
+      "confidence": 0.916,
+      "spans": [
+       {
+        "offset": 0,
+        "length": 22
+       }
+      ]
+     }
+    },
+    "confidence": 1,
+    "spans": [
+     {
+      "offset": 0,
+      "length": 185
+     }
+    ]
+   }
+  ],
+  "contentFormat": "text"
+ }
+}

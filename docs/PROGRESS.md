@@ -23,12 +23,14 @@
 
 **Showcase** (2026-11-24): `showcase/` holds a 40 s portfolio film (`video/out/invoiceai-showcase.mp4`) and 9 screenshots, captured from the app in mock mode with synthetic data; see `showcase/README.md`.
 
+**Real extraction verified** (2026-11-25): Azure DI F0 + `gemini-3.6-flash` with real keys. Eval on the 30 synthetic documents: 85.9% field accuracy, 87.7% line-item F1, 60% need no review, ~14 s and $0.01 per document (README Results, `eval/results.md`, cache committed).
+
 **Next**
-1. Get keys (Azure DI F0, Gemini) → `uv run python -m eval.fetch_receipts` → `uv run python -m eval.run` → commit `eval/cache/`, `eval/results.*` and fill the README Results table + case-study line.
-2. Deploy demo (Render + Vercel + Neon), then add the neon MCP server.
+1. Fetch the 20 CORD receipts (`uv run python -m eval.fetch_receipts`, needs the owner's OK to download from Hugging Face) and re-run `eval.run` to publish the 50-document numbers.
+2. Optional: let the LLM fallback also cover optional fields Azure often misses (vendor tax ID, payment terms).
+3. Deploy demo (Render + Vercel + Neon), then add the neon MCP server.
 
 ## Blockers / open questions
-- No Azure Document Intelligence or Gemini key in this environment, so the evaluation numbers are not produced yet.
 - Downloading the 20 CORD receipts (Hugging Face) is a step for the repo owner to run.
 
 ## How to verify
@@ -49,3 +51,4 @@ Expected: samples reach "Needs review" within seconds (mock mode) or ~5–15 s (
 - 2026-11-22 – Claude Code (desktop) – Merged PR #1 (`feat/mvp` → `main`) with all CI jobs green. Merged the safe Dependabot PRs: #3 (setup-uv 10.4, trivy-action 0.36), #14 (argon2-cffi 25.1), #11 (psycopg 3.3). Left open for a deliberate upgrade: #2 (Python 3.15 / uv 0.13 images, e2e fails), #8 (FastAPI 0.165, SQLAlchemy 2.1, Ruff 0.17; backend fails), #10 (uvicorn 0.34 → 0.54), and the major bumps #4–#7, #9, #12, #13, #15–#17.
 - 2026-11-23 – Claude Code (desktop) – First full `docker compose up --build` (on alternate ports): stack healthy; sign-in, samples, approve, CSV export, restart persistence and the no-key error all verified; no bugs found.
 - 2026-11-24 – Claude Code (desktop) – Portfolio showcase: 40 s Remotion film + 9 screenshots of the real app (mock mode, synthetic data), reviewed by an independent subagent and fixed. Found and fixed: review viewer never fit the page on phones (zoom floor 60 % > needed ~50 %), Fit width button had no accessible name on phones. Verified webhook export end to end against a local receiver (3 × HTTP 200).
+- 2026-11-25 – Claude Code (desktop) – Moved the repo to C:\Workspace\invoice-ai-extractor. First run with real keys: Azure works; Gemini 2.5 Flash is retired for new keys (404) and 3.7/3.8 Flash returned 503 under load, so LLM_MODEL now defaults to gemini-3.6-flash. Fixed: a failed fallback no longer fails the document (Azure result kept), and a Gemini 404 is a permanent error. Ran the eval on the 30 synthetic documents and filled the README Results.
