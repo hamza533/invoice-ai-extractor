@@ -125,27 +125,29 @@
       "h": 1106,
       "text": "page-canvas"
     },
-    "bboxes": [],
     "vendorField": {
       "x": 1128,
       "y": 289,
       "w": 368,
       "h": 62,
       "text": "field-vendor_name"
+    }
+  },
+  "reviewHelios": {
+    "pageH": 1080,
+    "canvas": {
+      "x": 281,
+      "y": 188,
+      "w": 782,
+      "h": 1085,
+      "text": "page-canvas"
     },
-    "invoiceField": {
-      "x": 1128,
-      "y": 437,
+    "customerField": {
+      "x": 1512,
+      "y": 363,
       "w": 368,
       "h": 62,
-      "text": "field-invoice_number"
-    },
-    "approve": {
-      "x": 1712,
-      "y": 1029,
-      "w": 184,
-      "h": 40,
-      "text": "approve-button"
+      "text": "field-customer_name"
     }
   },
   "reviewAcme": {

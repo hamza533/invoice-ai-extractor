@@ -20,9 +20,11 @@ const FLY_EASE = Easing.bezier(0.3, 0, 0.25, 1);
 
 const CAM: CamKey[] = [
   // view stays on the page: 960/zoom + 256 <= cx <= 1920 - 960/zoom
-  { frame: 0, cx: 1088, cy: 470, zoom: 1.16 }, // view x 260–1916: sidebar fully out
-  { frame: 110, cx: 960, cy: 820, zoom: 1.0 },
-  { frame: 160, cx: 960, cy: 820, zoom: 1.0 },
+  // Stays at zoom >= 1.16 so the sidebar never enters (view x 260–1916), and starts below
+  // the stat cards (cost / timing figures are not for this audience).
+  { frame: 0, cx: 1088, cy: 790, zoom: 1.16 },
+  { frame: 110, cx: 1088, cy: 900, zoom: 1.16 },
+  { frame: 400, cx: 1088, cy: 900, zoom: 1.16 },
 ];
 
 export const SceneDocuments: React.FC = () => {
@@ -30,7 +32,7 @@ export const SceneDocuments: React.FC = () => {
   const srcUrl = staticFile(SRC);
 
   return (
-    <PageCam src={SRC} pageH={PAGE_H} keys={CAM} ease={(x) => x}>
+    <PageCam src={SRC} pageH={PAGE_H} keys={CAM} ease={Easing.bezier(0.33, 0, 0.3, 1)}>
       {/* The app's sidebar is viewport-fixed, so the full-page capture stops it at
           y=1080. Continue its column (white + right border) for the lower page. */}
       <div
@@ -95,7 +97,7 @@ export const SceneDocuments: React.FC = () => {
                 background: C.primary,
                 boxShadow: '0 0 6px rgba(37,99,235,0.4)',
                 opacity: seamOpacity,
-                zIndex: 4,
+                zIndex: 2, // under the next flying row (zIndex 3)
               }}
             />
           );

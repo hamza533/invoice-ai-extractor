@@ -7,13 +7,14 @@
 // the extracted-data panel); light page, so corners are brand blue / flag amber and
 // labels use the product's own bbox tooltip style (slate pill, mono, tone dot).
 import React from 'react';
-import { AbsoluteFill, Easing, useCurrentFrame } from 'remotion';
+import { AbsoluteFill, Easing, Img, staticFile, useCurrentFrame } from 'remotion';
+import { HideModelLabel } from '../lib/HideModelLabel';
 import { PageCam, type CamKey } from '../lib/PageCam';
 import { E, ip, lerp, seg } from '../lib/motion';
 import layout from '../layout.json';
 import { C, MONO } from '../theme';
 
-export const SCAN_DURATION = 180;
+export const SCAN_DURATION = 160;
 const SCAN_T = 137; // the demo's 138-frame map for the scan itself
 
 const PAGE_H = layout.reviewNorthwind.pageH;
@@ -36,11 +37,11 @@ type Target = {
 
 const TARGETS: Target[] = (() => {
   const ts: Target[] = [
-    { x: 348, y: 255, w: 648, h: 113, label: 'Vendor · 66%', tone: 'low', at: 'inside', ft: 0 },
-    { x: 346, y: 404, w: 190, h: 52, label: 'Customer · 73%', tone: 'low', at: 'below', ft: 0 },
-    { x: 846, y: 392, w: 156, h: 116, label: 'Invoice # · dates · 91%', tone: 'ok', at: 'left', ft: 0 },
-    { x: 348, y: 531, w: 650, h: 86, label: 'Line items · 2 rows · 93%', tone: 'ok', at: 'below', ft: 0 },
-    { x: 720, y: 632, w: 280, h: 108, label: 'Total · 581.02 USD · 95%', tone: 'ok', at: 'below', ft: 0 },
+    { x: 348, y: 255, w: 648, h: 113, label: 'Supplier', tone: 'ok', at: 'inside', ft: 0 },
+    { x: 346, y: 404, w: 190, h: 52, label: 'Customer', tone: 'ok', at: 'below', ft: 0 },
+    { x: 846, y: 392, w: 156, h: 116, label: 'Invoice no. & dates', tone: 'ok', at: 'left', ft: 0 },
+    { x: 348, y: 531, w: 650, h: 86, label: 'Line items', tone: 'ok', at: 'below', ft: 0 },
+    { x: 720, y: 632, w: 280, h: 108, label: 'Total', tone: 'ok', at: 'below', ft: 0 },
   ];
   const rawT = (tg: Target) => 0.06 + ((tg.y + tg.h - Y0) / (Y1 - Y0)) * 0.6;
   let prev = -1;
@@ -79,16 +80,20 @@ export const SceneScan: React.FC = () => {
 
   const lineY = lerp(seg(t, 0.06, 0.66), Y0, Y1);
   const lineOpacity = seg(t, 0.04, 0.09) * (1 - seg(t, 0.66, 0.71));
-  const fired = TARGETS.reduce((n, tg) => n + (seg(t, tg.ft, tg.ft + 0.11, E.outCubic) > 0 ? 1 : 0), 0);
-  const done = seg(t, 0.66, 0.7); // result beat right after the last lock (f90–96)
   // labels are read at zoom 2; they fade before the pull-back shrinks them below 32 px
   const labelsOut = ip(frame, [100, 110], [1, 0]);
-  // status sits where the caption will be; it holds the result, then hands over at f114–120
-  const statusIn = seg(t, 0.03, 0.08) * ip(frame, [114, 120], [1, 0]);
+  // after the scan the app's own result appears: the real page with its green field boxes
+  const resultIn = ip(frame, [96, 112], [0, 1]);
+  const viewfindersOut = ip(frame, [104, 118], [1, 0]);
 
   return (
     <AbsoluteFill>
-      <PageCam src="textures/review-northwind.png" pageH={PAGE_H} keys={CAM} ease={(x) => x}>
+      <PageCam src="textures/review-northwind-raw.png" pageH={PAGE_H} keys={CAM} ease={(x) => x}>
+        <Img
+          src={staticFile('textures/review-northwind.png')}
+          style={{ position: 'absolute', left: 0, top: 0, width: 1920, height: PAGE_H, opacity: resultIn }}
+        />
+        <HideModelLabel page="northwind" />
         {TARGETS.map((tg, i) => {
           const a = seg(t, tg.ft, tg.ft + 0.11, E.outCubic);
           const s = lerp(E.outBack(seg(t, tg.ft, tg.ft + 0.13)), 1.75, 1);
@@ -111,7 +116,7 @@ export const SceneScan: React.FC = () => {
                   top: tg.y - 6,
                   width: tg.w + 12,
                   height: tg.h + 12,
-                  opacity: Math.min(1, a * 1.6),
+                  opacity: Math.min(1, a * 1.6) * viewfindersOut,
                   transform: `scale(${a > 0 ? s : 1.75})`,
                   zIndex: 5,
                 }}
@@ -188,33 +193,6 @@ export const SceneScan: React.FC = () => {
           />
         </div>
       </PageCam>
-
-      {/* status line: live count -> result */}
-      <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'flex-end', pointerEvents: 'none' }}>
-        <div
-          style={{
-            marginBottom: 76,
-            padding: '12px 28px',
-            borderRadius: 999,
-            background: 'rgba(255,255,255,0.94)',
-            border: `1px solid ${C.outline}`,
-            boxShadow: '0 10px 30px rgba(19,27,46,0.12)',
-            font: `600 32px ${MONO}`,
-            letterSpacing: '0.08em',
-            color: done >= 1 ? C.primary : C.muted,
-            opacity: statusIn,
-            whiteSpace: 'nowrap',
-          }}
-        >
-          {done >= 1 ? (
-            <>
-              14 FIELDS · <span style={{ color: '#b45309' }}>2 NEED REVIEW</span>
-            </>
-          ) : (
-            `EXTRACTING · 0${fired}/0${TARGETS.length}`
-          )}
-        </div>
-      </AbsoluteFill>
     </AbsoluteFill>
   );
 };

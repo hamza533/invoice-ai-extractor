@@ -21,7 +21,7 @@
 - Data and sessions survive `docker compose restart`; the worker stops cleanly on SIGTERM.
 - Without keys (default `EXTRACTION_MODE=azure`) an upload fails with "Azure Document Intelligence is not configured." in the UI.
 
-**Showcase** (2026-11-24): `showcase/` holds a 40 s portfolio film (`video/out/invoiceai-showcase.mp4`) and 9 screenshots, captured from the app in mock mode with synthetic data; see `showcase/README.md`.
+**Showcase** (2026-11-27): `showcase/` holds a narrated 63 s portfolio film (`video/out/invoiceai-showcase.mp4`), 9 screenshots and a ready-to-upload zip, captured from the app with real Azure + Gemini extraction on synthetic data; see `showcase/README.md`.
 
 **Real extraction verified** (2026-11-25): Azure DI F0 + `gemini-3.6-flash` with real keys. Eval on the 30 synthetic documents: 85.9% field accuracy, 87.7% line-item F1, 60% need no review, ~14 s and $0.01 per document (README Results, `eval/results.md`, cache committed).
 
@@ -52,3 +52,4 @@ Expected: samples reach "Needs review" within seconds (mock mode) or ~5–15 s (
 - 2026-11-23 – Claude Code (desktop) – First full `docker compose up --build` (on alternate ports): stack healthy; sign-in, samples, approve, CSV export, restart persistence and the no-key error all verified; no bugs found.
 - 2026-11-24 – Claude Code (desktop) – Portfolio showcase: 40 s Remotion film + 9 screenshots of the real app (mock mode, synthetic data), reviewed by an independent subagent and fixed. Found and fixed: review viewer never fit the page on phones (zoom floor 60 % > needed ~50 %), Fit width button had no accessible name on phones. Verified webhook export end to end against a local receiver (3 × HTTP 200).
 - 2026-11-25 – Claude Code (desktop) – Moved the repo to C:\Workspace\invoice-ai-extractor. First run with real keys: Azure works; Gemini 2.5 Flash is retired for new keys (404) and 3.7/3.8 Flash returned 503 under load, so LLM_MODEL now defaults to gemini-3.6-flash. Fixed: a failed fallback no longer fails the document (Azure result kept), and a Gemini 404 is a permanent error. Ran the eval on the 30 synthetic documents and filled the README Results.
+- 2026-11-27 – Claude Code (desktop) – Showcase v2: narrated 63 s film for a non-technical audience (problem → product → outcome), Gemini TTS voice-over with subtitles, recaptured with real Azure + Gemini extraction (the flagged Helios customer is a real 36 % read, corrected through the app). An independent review found overclaims in two lines, leftover technical labels and timing issues; all fixed and the two lines re-recorded. Packaged `showcase/InvoiceAI-portfolio.zip` (film, thumbnail, 9 screenshots, README).

@@ -7,6 +7,7 @@
 // closes), pen in the app's error rose, page-space so it lives with the camera.
 import React from 'react';
 import { AbsoluteFill, Easing, useCurrentFrame } from 'remotion';
+import { HideModelLabel } from '../lib/HideModelLabel';
 import { PageCam, type CamKey } from '../lib/PageCam';
 import { ip } from '../lib/motion';
 import layout from '../layout.json';
@@ -30,9 +31,10 @@ const PEN = 0.045;
 const ROSE_DEEP = '#9f1239';
 
 const CAM: CamKey[] = [
-  { frame: 0, cx: 1180, cy: 500, zoom: 1.3 },
-  { frame: 64, cx: 1206, cy: 470, zoom: 1.36 }, // red Subtotal field stays above the caption
-  { frame: 150, cx: 1206, cy: 470, zoom: 1.36 },
+  // pushes in on the warning so its title reads at ~40 px (Q11); right edge stays on the page
+  { frame: 0, cx: 1355, cy: 330, zoom: 1.7 },
+  { frame: 64, cx: 1415, cy: 300, zoom: 1.9 },
+  { frame: 400, cx: 1415, cy: 300, zoom: 1.9 },
 ];
 
 export const SceneRules: React.FC = () => {
@@ -48,6 +50,7 @@ export const SceneRules: React.FC = () => {
   return (
     <AbsoluteFill>
       <PageCam src="textures/review-acme.png" pageH={PAGE_H} keys={CAM} ease={Easing.bezier(0.33, 0, 0.2, 1)}>
+        <HideModelLabel page="acme" />
         {/* the card is "not drawn yet": page background over it until the outline closes */}
         <div
           style={{
