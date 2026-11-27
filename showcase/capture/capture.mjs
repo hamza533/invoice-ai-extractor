@@ -112,23 +112,31 @@ await page.getByTestId('dropzone').waitFor();
 await settle(page);
 await page.screenshot({ path: path.join(SHOTS, '03-upload.png') });
 
-// Review: Northwind (flagged vendor name)
+// Review: Northwind (read cleanly — used for the "reads every field" shot)
 const northwind = await docId(page, 'northwind-office-supplies.pdf');
 await openReview(page, northwind);
-await page.screenshot({ path: path.join(SHOTS, '04-review-flagged-field.png') });
 await page.screenshot({ path: path.join(TEX, 'review-northwind.png'), fullPage: true });
 layout.reviewNorthwind = {
   pageH: await pageHeight(page),
   canvas: await boxOf(page, '[data-testid="page-canvas"]'),
-  bboxes: await boxesOf(page, '[data-bbox]'),
   vendorField: await boxOf(page, '[data-testid="field-vendor_name"]'),
-  invoiceField: await boxOf(page, '[data-testid="field-invoice_number"]'),
-  approve: await boxOf(page, '[data-testid="approve-button"]'),
+  bboxes: await boxesOf(page, '[data-bbox]'),
 };
-// Same page with the extraction boxes hidden: the "before the scan" state.
+// Same page with the extraction boxes hidden: the "before it's read" state.
 await page.addStyleTag({ content: '[data-bbox]{visibility:hidden !important}' });
 await settle(page, 300);
 await page.screenshot({ path: path.join(TEX, 'review-northwind-raw.png'), fullPage: true });
+
+// Review: Helios (customer name read as "Dental Group" at low confidence — flagged)
+const helios = await docId(page, 'helios-cloud-hosting.png');
+await openReview(page, helios);
+await page.screenshot({ path: path.join(SHOTS, '04-review-flagged-field.png') });
+await page.screenshot({ path: path.join(TEX, 'review-helios.png'), fullPage: true });
+layout.reviewHelios = {
+  pageH: await pageHeight(page),
+  canvas: await boxOf(page, '[data-testid="page-canvas"]'),
+  customerField: await boxOf(page, '[data-testid="field-customer_name"]'),
+};
 
 // Review: Acme (line items != subtotal error)
 const acme = await docId(page, 'acme-logistics-freight.pdf');
@@ -164,19 +172,7 @@ await settle(page);
 await page.screenshot({ path: path.join(SHOTS, '07-settings.png') });
 await ctx.close();
 
-// ---------- hi-res element crops (4x) for push-in shots ----------
-{
-  const hctx = await browser.newContext({ viewport: { width: 1920, height: 1080 }, deviceScaleFactor: 4 });
-  const hp = await hctx.newPage();
-  await login(hp);
-  await openReview(hp, northwind);
-  await hp.getByTestId('field-vendor_name').screenshot({ path: path.join(TEX, 'vendor-field-4x.png') });
-  await openReview(hp, acme);
-  await hp.getByTestId('issue-card').first().screenshot({ path: path.join(TEX, 'issue-card-4x.png') });
-  await hctx.close();
-}
-
-// ---------- phone ----------
+// ---------- phone (before the Helios correction below) ----------
 {
   const mctx = await browser.newContext({
     viewport: { width: 390, height: 844 },
@@ -188,12 +184,33 @@ await ctx.close();
   await login(mp);
   await settle(mp, 1000);
   await mp.screenshot({ path: path.join(SHOTS, '08-phone-documents.png') });
-  await mp.goto(`${BASE}/documents/${northwind}`);
+  await mp.goto(`${BASE}/documents/${helios}`);
   await mp.getByTestId('page-canvas').waitFor();
   await mp.getByRole('button', { name: /fit width/i }).click().catch(() => {});
   await settle(mp, 1200);
   await mp.screenshot({ path: path.join(SHOTS, '09-phone-review.png') });
   await mctx.close();
+}
+
+// ---------- hi-res element crops (4x) for push-in shots ----------
+{
+  const hctx = await browser.newContext({ viewport: { width: 1920, height: 1080 }, deviceScaleFactor: 4 });
+  const hp = await hctx.newPage();
+  await login(hp);
+  await openReview(hp, acme);
+  await hp.getByTestId('issue-card').first().screenshot({ path: path.join(TEX, 'issue-card-4x.png') });
+  await openReview(hp, helios);
+  await hp.getByTestId('field-customer_name').screenshot({ path: path.join(TEX, 'customer-field-4x.png') });
+  // A reviewer fixes the field: a real correction through the API, then the "after" crop.
+  const csrf = (await hctx.cookies()).find((c) => c.name === 'csrf_token')?.value ?? '';
+  const res = await hp.request.patch(`${BASE}/api/documents/${helios}`, {
+    headers: { 'X-CSRF-Token': csrf },
+    data: { fields: { customer_name: 'Brightside Dental Group' } },
+  });
+  if (!res.ok()) throw new Error(`correction failed: ${res.status()}`);
+  await openReview(hp, helios);
+  await hp.getByTestId('field-customer_name').screenshot({ path: path.join(TEX, 'customer-field-fixed-4x.png') });
+  await hctx.close();
 }
 
 fs.writeFileSync(path.join(OUT, 'layout.json'), JSON.stringify(layout, null, 2));

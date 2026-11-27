@@ -2,7 +2,7 @@
 # Extract review frames from the render and report audio levels.
 set -e
 mkdir -p out/review
-for f in 10 60 130 150 185 240 295 320 360 400 440 470 490 520 560 600 620 660 700 735 760 790 860 900 940 990 1025 1045 1075 1110 1188; do
+for f in 15 120 245 300 385 480 520 600 700 820 905 960 1040 1080 1150 1200 1240 1300 1360 1420 1500 1560 1600 1700 1760 1800 1860 1905; do
   npx remotion ffmpeg -hide_banner -loglevel error -y -ss $(awk "BEGIN{printf \"%.4f\", ($f+0.5)/30}") -i out/invoiceai-showcase.mp4 -frames:v 1 out/review/f$(printf %04d $f).png
 done
 ls out/review | wc -l

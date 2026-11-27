@@ -5,10 +5,17 @@ import { ip } from './motion';
 import { C, INTER } from '../theme';
 
 /** Narration caption: 56 px Inter on a white pill (Q11: >= 56 px for read text). */
-export const Caption: React.FC<{ text: string; duration: number }> = ({ text, duration }) => {
+export const Caption: React.FC<{ parts: { text: string; at: number }[]; duration: number }> = ({
+  parts,
+  duration,
+}) => {
   const frame = useCurrentFrame();
   const inT = ip(frame, [0, 10], [0, 1], (t) => 1 - Math.pow(1 - t, 3));
   const outT = ip(frame, [duration - 8, duration], [1, 0]);
+  const current = parts.filter((p) => frame >= p.at).pop() ?? parts[0];
+  // quick in-place swap: the new words rise 6 px over 5 frames, the pill itself stays
+  const swap = current.at > 0 ? ip(frame, [current.at, current.at + 5], [0, 1]) : 1;
+  const text = current.text;
   return (
     <AbsoluteFill style={{ justifyContent: 'flex-end', alignItems: 'center', pointerEvents: 'none' }}>
       <div
@@ -34,7 +41,9 @@ export const Caption: React.FC<{ text: string; duration: number }> = ({ text, du
         }}
       >
         <span style={{ width: 16, height: 16, borderRadius: 4, background: C.primary, flexShrink: 0 }} />
-        {text}
+        <span style={{ display: 'inline-block', opacity: swap, transform: `translateY(${(1 - swap) * 6}px)` }}>
+          {text}
+        </span>
       </div>
     </AbsoluteFill>
   );

@@ -1,0 +1,18 @@
+{
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview",
+  "style": "Read this as the narrator of a polished product film. Warm, friendly and confident, like a trusted colleague; natural pace, not slow; gentle smile in the voice; no dramatic pauses.",
+  "lines": [
+    { "id": "01-problem", "text": "Every month, someone on your team sits down with a pile of invoices, and types them in, one line at a time." },
+    { "id": "02-risk", "text": "It's slow. It's repetitive. And one wrong digit can mean paying the wrong amount." },
+    { "id": "03-meet", "text": "Meet InvoiceAI." },
+    { "id": "04-drop", "text": "Just drop in your invoices: PDFs, scans, even photos from your phone." },
+    { "id": "05-reads", "text": "It picks out the details that matter, in seconds." },
+    { "id": "06-unsure", "text": "And when it isn't sure about something, it doesn't guess. It flags it, so you only check what matters." },
+    { "id": "07-fix", "text": "A quick fix, and you're done." },
+    { "id": "08-catch", "text": "It even catches mistakes before they cost you, like totals that don't add up." },
+    { "id": "09-send", "text": "Approve it, then send it straight to your spreadsheet, or any tool you connect." },
+    { "id": "10-outcome", "text": "Less typing. Fewer mistakes. More time for the work that matters." },
+    { "id": "11-brand", "text": "InvoiceAI. Invoices in. Checked data out." }
+  ]
+}
