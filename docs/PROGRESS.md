@@ -23,12 +23,14 @@
 
 **Showcase** (2026-11-27): `showcase/` holds a narrated 63 s portfolio film (`video/out/invoiceai-showcase.mp4`), 9 screenshots and a ready-to-upload zip, captured from the app with real Azure + Gemini extraction on synthetic data; see `showcase/README.md`.
 
+**Live demo** (2026-11-29): UI https://invoice-ai-extractor-ten.vercel.app (Vercel Hobby), API https://invoice-ai-extractor-api.onrender.com (Render free, Blueprint `render.yaml`), Postgres on Neon free (`invoice-ai-extractor`, AWS us-west-2, direct connection). Seeded with the 5 samples + demo reviewer; all 5 extracted with real Azure + Gemini on Render in ~45 s.
+
 **Real extraction verified** (2026-11-25): Azure DI F0 + `gemini-3.6-flash` with real keys. Eval on the 30 synthetic documents: 85.9% field accuracy, 87.7% line-item F1, 60% need no review, ~14 s and $0.01 per document (README Results, `eval/results.md`, cache committed).
 
 **Next**
 1. Fetch the 20 CORD receipts (`uv run python -m eval.fetch_receipts`, needs the owner's OK to download from Hugging Face) and re-run `eval.run` to publish the 50-document numbers.
 2. Optional: let the LLM fallback also cover optional fields Azure often misses (vendor tax ID, payment terms).
-3. Deploy demo (Render + Vercel + Neon), then add the neon MCP server.
+3. Optional: add the neon MCP server for managing the demo database.
 
 ## Blockers / open questions
 - Downloading the 20 CORD receipts (Hugging Face) is a step for the repo owner to run.
@@ -53,3 +55,4 @@ Expected: samples reach "Needs review" within seconds (mock mode) or ~5–15 s (
 - 2026-11-24 – Claude Code (desktop) – Portfolio showcase: 40 s Remotion film + 9 screenshots of the real app (mock mode, synthetic data), reviewed by an independent subagent and fixed. Found and fixed: review viewer never fit the page on phones (zoom floor 60 % > needed ~50 %), Fit width button had no accessible name on phones. Verified webhook export end to end against a local receiver (3 × HTTP 200).
 - 2026-11-25 – Claude Code (desktop) – Moved the repo to C:\Workspace\invoice-ai-extractor. First run with real keys: Azure works; Gemini 2.5 Flash is retired for new keys (404) and 3.7/3.8 Flash returned 503 under load, so LLM_MODEL now defaults to gemini-3.6-flash. Fixed: a failed fallback no longer fails the document (Azure result kept), and a Gemini 404 is a permanent error. Ran the eval on the 30 synthetic documents and filled the README Results.
 - 2026-11-27 – Claude Code (desktop) – Showcase v2: narrated 63 s film for a non-technical audience (problem → product → outcome), Gemini TTS voice-over with subtitles, recaptured with real Azure + Gemini extraction (the flagged Helios customer is a real 36 % read, corrected through the app). An independent review found overclaims in two lines, leftover technical labels and timing issues; all fixed and the two lines re-recorded. Packaged `showcase/InvoiceAI-portfolio.zip` (film, thumbnail, 9 screenshots, README).
+- 2026-11-29 – Claude Code (desktop) – Deployed the live demo: Neon project (Oregon), Render Blueprint for the API, Vercel for the UI (root `ui`, `API_URL` = Render URL). Seeded from this machine (Render free has no shell). Smoke-tested through the Vercel proxy: login, documents, 5 real extractions, rule warnings. Found and fixed: page previews took ~50 s on Render's CPU share (PNG `optimize=True` + greyscale→RGB); now ~40x faster.

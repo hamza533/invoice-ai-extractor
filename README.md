@@ -4,7 +4,7 @@
 
 **For bookkeepers and small businesses who type invoices into spreadsheets: upload invoices and receipts, get checked, structured data, and review only the fields the AI is unsure about.**
 
-[Live demo](#deploy-your-own) (not deployed yet) · 2-min video (to be recorded) · [Architecture](docs/architecture.md) · [API](docs/api.md)
+[Live demo](https://invoice-ai-extractor-ten.vercel.app) (sign in with the demo account shown on the login page; the free API may take ~40 s to wake up) · 2-min video (to be recorded) · [Architecture](docs/architecture.md) · [API](docs/api.md)
 
 ## What it does
 1. **Upload** PDFs, JPGs and PNGs (up to 20 files, 10 MB each) in the UI or with `POST /documents`.
@@ -112,9 +112,9 @@ Estimated monthly cost (public list prices, East US, to be confirmed with the Az
 Scaling: the API is stateless (files in Blob, sessions and jobs in Postgres) and scales out on HTTP load; workers scale independently and share the queue safely. Security: managed identity (no secrets in app settings), Key Vault, private storage, HTTPS only, non-root pinned images, CSP and security headers, Dependabot, CodeQL and a container scan in CI. For client data the LLM must be the paid Gemini API or Vertex AI (free-tier data may be used by Google).
 
 ## Deploy your own
-- **Render (API):** New → Blueprint → this repo (`render.yaml`). Set `DATABASE_URL` (Neon), `AZURE_DI_*`, `GEMINI_API_KEY`, `ALLOWED_ORIGINS` (your Vercel URL). Health check `/health`. Migrations run on start. Then run `python -m app.seed` from the Render shell to load the samples and the demo reviewer.
+- **Render (API):** New → Blueprint → this repo (`render.yaml`). Set `DATABASE_URL` (Neon), `AZURE_DI_*`, `GEMINI_API_KEY`, `ALLOWED_ORIGINS` (your Vercel URL). Health check `/health`. Migrations run on start. Render's free plan has no shell, so seed from your machine against the same database: `DATABASE_URL=<neon url> DEMO_MODE=true STORAGE_BACKEND=postgres uv run python -m app.seed` loads the samples and the demo reviewer, and the deployed worker extracts them.
 - **Vercel (UI):** import the repo, root directory `ui`, env `API_URL` / `NEXT_PUBLIC_API_URL` = the Render URL.
-- **Neon:** one project; copy its connection string into `DATABASE_URL`.
+- **Neon:** one project; copy its **direct** connection string (connection pooling off: the API keeps its own pool) into `DATABASE_URL`.
 - Vercel Hobby is for personal, non-commercial use: client deployments go on the client's own plan.
 - The free Render service sleeps when idle; the UI shows "Waking up the demo server (~40 s)…" until `/health` answers.
 
