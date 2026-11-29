@@ -70,6 +70,11 @@ def render_page(data: bytes, content_type: str, page: int, scale: float = 1.6) -
             raise IndexError(page)
         image = Image.open(io.BytesIO(data))
         image.load()
+    # Greyscale scans stay greyscale (RGB triples the data), and a fast zlib level replaces
+    # `optimize=True`, which took ~50 s for one scanned page on the demo host's small CPU
+    # share; level 3 is ~40x faster and still smaller than the old output.
+    if image.mode not in ("L", "RGB"):
+        image = image.convert("RGB")
     buffer = io.BytesIO()
-    image.convert("RGB").save(buffer, format="PNG", optimize=True)
+    image.save(buffer, format="PNG", compress_level=3)
     return buffer.getvalue()

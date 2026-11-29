@@ -9,7 +9,7 @@ import pytest
 from app import azure_di, llm, pipeline
 from app.config import Settings
 from app.extraction import ExtractionError, PermanentExtractionError, request_with_retry
-from app.files import UploadRejected, inspect, sniff
+from app.files import UploadRejected, inspect, render_page, sniff
 from app.normalize import comparable, normalize_field, parse_amount, parse_date
 from app.validation import DuplicateMatch, Rules, validate
 
@@ -299,3 +299,21 @@ def test_upload_is_checked_by_magic_bytes_not_name() -> None:
         inspect(b"%PDF-1.4 truncated garbage")  # right magic, unreadable body
     with pytest.raises(UploadRejected):
         inspect(b"%PDF-" + b"0" * (10 * 1024 * 1024))
+
+
+def test_page_preview_keeps_greyscale_and_converts_other_modes_to_rgb() -> None:
+    import io
+
+    from PIL import Image
+
+    def png_of(mode: str) -> bytes:
+        buffer = io.BytesIO()
+        Image.new(mode, (40, 30), 128 if mode == "L" else (10, 20, 30, 255)).save(buffer, "PNG")
+        return buffer.getvalue()
+
+    grey = Image.open(io.BytesIO(render_page(png_of("L"), "image/png", 1)))
+    assert (grey.format, grey.mode, grey.size) == ("PNG", "L", (40, 30))
+    rgba = Image.open(io.BytesIO(render_page(png_of("RGBA"), "image/png", 1)))
+    assert (rgba.format, rgba.mode) == ("PNG", "RGB")
+    with pytest.raises(IndexError):
+        render_page(png_of("L"), "image/png", 2)
