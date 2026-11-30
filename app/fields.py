@@ -20,7 +20,7 @@ FIELDS: tuple[FieldDef, ...] = (
     FieldDef("vendor_address", "Vendor address", "text", "VendorAddress", False),
     FieldDef("vendor_tax_id", "Vendor tax ID", "text", "VendorTaxId", False),
     FieldDef("customer_name", "Customer name", "text", "CustomerName", False),
-    FieldDef("invoice_number", "Invoice #", "text", "InvoiceId", True),
+    FieldDef("invoice_number", "Invoice number", "text", "InvoiceId", True),
     FieldDef("invoice_date", "Invoice date", "date", "InvoiceDate", True),
     FieldDef("due_date", "Due date", "date", "DueDate", False),
     FieldDef("purchase_order", "PO number", "text", "PurchaseOrder", False),

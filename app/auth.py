@@ -83,7 +83,8 @@ def check_login_rate(session: Session, ip: str, email: str) -> None:
     )
     if failures >= MAX_FAILED_LOGINS:
         raise HTTPException(
-            status.HTTP_429_TOO_MANY_REQUESTS, "Too many failed sign-in attempts. Wait 15 minutes."
+            status.HTTP_429_TOO_MANY_REQUESTS,
+            "Too many attempts. For your security, please wait 15 minutes and try again.",
         )
 
 
@@ -145,14 +146,19 @@ def end_session(session: Session, request: Request, response: Response) -> None:
 def current_session(request: Request, db: Session = Depends(get_db)) -> AuthSession:
     token = request.cookies.get(SESSION_COOKIE)
     if not token:
-        raise HTTPException(status.HTTP_401_UNAUTHORIZED, "Not signed in.")
+        raise HTTPException(status.HTTP_401_UNAUTHORIZED, "Please sign in to continue.")
     auth = db.scalar(select(AuthSession).where(AuthSession.token_hash == _token_hash(token)))
     if auth is None or auth.expires_at < datetime.now(UTC) or not auth.user.is_active:
-        raise HTTPException(status.HTTP_401_UNAUTHORIZED, "Session expired. Sign in again.")
+        raise HTTPException(
+            status.HTTP_401_UNAUTHORIZED, "Your session has ended. Please sign in again."
+        )
     if request.method not in SAFE_METHODS:
         sent = request.headers.get(CSRF_HEADER, "")
         if not sent or not hmac.compare_digest(sent, auth.csrf_token):
-            raise HTTPException(status.HTTP_403_FORBIDDEN, "Missing or invalid CSRF token.")
+            raise HTTPException(
+                status.HTTP_403_FORBIDDEN,
+                "This page has been open a long time. Please reload it and try again.",
+            )
     return auth
 
 
@@ -162,5 +168,5 @@ def current_user(auth: AuthSession = Depends(current_session)) -> User:
 
 def require_admin(user: User = Depends(current_user)) -> User:
     if user.role != "admin":
-        raise HTTPException(status.HTTP_403_FORBIDDEN, "Only admins can do this.")
+        raise HTTPException(status.HTTP_403_FORBIDDEN, "Only administrators can do this.")
     return user

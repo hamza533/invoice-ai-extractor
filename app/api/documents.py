@@ -69,10 +69,28 @@ def create_document(
     return doc
 
 
+_STATE = {
+    "uploaded": "This invoice is still waiting to be read",
+    "processing": "This invoice is still being read",
+    "needs_review": "This invoice is waiting for review",
+    "approved": "This invoice is already approved",
+    "rejected": "This invoice was rejected",
+    "exported": "This invoice has already been exported",
+    "failed": "This invoice couldn't be read",
+}
+
+
+def _state(doc_status: str) -> str:
+    """The start of a sentence describing a document's status in plain words."""
+    return _STATE.get(doc_status, "This invoice can't be changed right now")
+
+
 def _get(db: Session, document_id: uuid.UUID) -> Document:
     doc = db.get(Document, document_id)
     if doc is None:
-        raise HTTPException(status.HTTP_404_NOT_FOUND, "Document not found.")
+        raise HTTPException(
+            status.HTTP_404_NOT_FOUND, "We couldn't find that invoice. It may have been deleted."
+        )
     return doc
 
 
@@ -90,7 +108,7 @@ def upload(
     db: Session = Depends(get_db),
 ) -> UploadOut:
     if not files:
-        raise HTTPException(status.HTTP_400_BAD_REQUEST, "Attach at least one file.")
+        raise HTTPException(status.HTTP_400_BAD_REQUEST, "Choose at least one file to upload.")
     if len(files) > MAX_FILES_PER_BATCH:
         raise HTTPException(
             status.HTTP_400_BAD_REQUEST, f"Upload at most {MAX_FILES_PER_BATCH} files at a time."
@@ -122,7 +140,9 @@ def upload_samples(
 ) -> UploadOut:
     paths = sorted(p for p in SAMPLE_DIR.iterdir() if p.suffix.lower() in {".pdf", ".png", ".jpg"})
     if not paths:
-        raise HTTPException(status.HTTP_404_NOT_FOUND, "No sample files are bundled.")
+        raise HTTPException(
+            status.HTTP_404_NOT_FOUND, "The sample invoices aren't available right now."
+        )
     ip = client_ip(request)
     demo.check_upload_allowed(db, ip, len(paths))
     docs = [create_document(db, p.read_bytes(), p.name, user, ip) for p in paths]
@@ -260,7 +280,7 @@ def get_page(
     try:
         png = render_page(data, doc.content_type, page)
     except IndexError as exc:
-        raise HTTPException(status.HTTP_404_NOT_FOUND, "No such page.") from exc
+        raise HTTPException(status.HTTP_404_NOT_FOUND, "That page doesn't exist.") from exc
     return Response(png, media_type="image/png", headers={"Cache-Control": "private, max-age=3600"})
 
 
@@ -279,7 +299,9 @@ def correct(
 ) -> DocumentDetail:
     doc = _get(db, document_id)
     if doc.status not in EDITABLE_STATUSES:
-        raise HTTPException(status.HTTP_409_CONFLICT, f"A {doc.status} document can't be edited.")
+        raise HTTPException(
+            status.HTTP_409_CONFLICT, f"{_state(doc.status)}, so it can't be edited."
+        )
     if unknown := body.unknown_fields():
         raise HTTPException(status.HTTP_422_UNPROCESSABLE_ENTITY, f"Unknown fields: {unknown}")
 
@@ -362,7 +384,9 @@ def approve(
 ) -> DocumentDetail:
     doc = _get(db, document_id)
     if doc.status not in ("needs_review", "approved"):
-        raise HTTPException(status.HTTP_409_CONFLICT, f"A {doc.status} document can't be approved.")
+        raise HTTPException(
+            status.HTTP_409_CONFLICT, f"{_state(doc.status)}, so it can't be approved."
+        )
     doc.status = "approved"
     doc.reviewed_by = user.id
     db.commit()
@@ -378,7 +402,9 @@ def reject(
 ) -> DocumentDetail:
     doc = _get(db, document_id)
     if doc.status == "exported":
-        raise HTTPException(status.HTTP_409_CONFLICT, "An exported document can't be rejected.")
+        raise HTTPException(
+            status.HTTP_409_CONFLICT, f"{_state(doc.status)}, so it can't be rejected."
+        )
     doc.status = "rejected"
     doc.reject_reason = body.reason
     doc.reviewed_by = user.id
@@ -392,7 +418,9 @@ def reprocess(
 ) -> DocumentDetail:
     doc = _get(db, document_id)
     if doc.status in ("processing", "exported"):
-        raise HTTPException(status.HTTP_409_CONFLICT, f"A {doc.status} document can't be re-run.")
+        raise HTTPException(
+            status.HTTP_409_CONFLICT, f"{_state(doc.status)}, so it can't be read again."
+        )
     doc.status = "uploaded"
     doc.error = None
     jobs.enqueue(

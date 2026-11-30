@@ -45,7 +45,11 @@ def extract(data: bytes) -> ExtractionResult:
     if truth is None:
         raise PermanentExtractionError(
             "EXTRACTION_MODE=mock only knows the bundled sample files. "
-            "Set AZURE_DI_ENDPOINT/AZURE_DI_KEY and EXTRACTION_MODE=azure for real documents."
+            "Set AZURE_DI_ENDPOINT/AZURE_DI_KEY and EXTRACTION_MODE=azure for real documents.",
+            user_message=(
+                "This test setup can only read the sample invoices. Use “Try with sample "
+                "invoices” on the Upload page."
+            ),
         )
     seed = int(digest[:8], 16)
     present = [n for n in FIELD_NAMES if truth["fields"].get(n) is not None]

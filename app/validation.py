@@ -64,7 +64,14 @@ def validate(
     for name in sorted(REQUIRED_FIELDS):
         if not values.get(name):
             label = FIELDS_BY_NAME[name].label
-            issues.append(Issue("required_missing", name, f"{label} is missing.", "error"))
+            issues.append(
+                Issue(
+                    "required_missing",
+                    name,
+                    f"We couldn't find the {label.lower()}. Please type it in from the invoice.",
+                    "error",
+                )
+            )
 
     subtotal = parse_amount(values.get("subtotal"))
     tax = parse_amount(values.get("tax_amount"))
@@ -80,14 +87,20 @@ def validate(
                     Issue(
                         "line_items_sum",
                         "subtotal",
-                        f"Line items total {money(items_total)} ≠ subtotal {money(subtotal)} "
-                        f"(difference {money(diff)}).",
+                        f"The line items add up to {money(items_total)}, but the subtotal says "
+                        f"{money(subtotal)} ({money(abs(diff))} apart). Check the line amounts "
+                        "and the subtotal.",
                         "error",
                     )
                 )
         else:
             issues.append(
-                Issue("line_items_sum", None, "A line item amount is not a number.", "error")
+                Issue(
+                    "line_items_sum",
+                    None,
+                    "One of the line amounts isn't a number. Please correct it.",
+                    "error",
+                )
             )
 
     if rules.totals and subtotal is not None and total is not None:
@@ -98,8 +111,8 @@ def validate(
                 Issue(
                     "totals",
                     "total_amount",
-                    f"Subtotal {money(subtotal)} + tax {tax_text} = {money(expected)}, "
-                    f"but total is {money(total)}.",
+                    f"The subtotal {money(subtotal)} plus tax {tax_text} makes "
+                    f"{money(expected)}, but the total says {money(total)}. Check these amounts.",
                     "error",
                 )
             )
@@ -108,7 +121,8 @@ def validate(
         raw = values.get(name)
         if raw and parse_amount(raw) is None:
             label = FIELDS_BY_NAME[name].label
-            issues.append(Issue("totals", name, f"{label} '{raw}' is not a number.", "error"))
+            message = f"The {label.lower()} “{raw}” isn't a number. Enter it like 1250.00."
+            issues.append(Issue("totals", name, message, "error"))
 
     if rules.dates:
         invoice_date = _check_date(values, "invoice_date", issues)
@@ -118,8 +132,8 @@ def validate(
                 Issue(
                     "due_date",
                     "due_date",
-                    f"Due date {due_date.isoformat()} is before invoice date "
-                    f"{invoice_date.isoformat()}.",
+                    f"The due date ({_human(due_date)}) is before the invoice date "
+                    f"({_human(invoice_date)}). Check both dates.",
                     "error",
                 )
             )
@@ -131,7 +145,8 @@ def validate(
                 Issue(
                     "currency",
                     "currency",
-                    f"'{currency}' is not a valid ISO 4217 currency code.",
+                    f"“{currency}” isn't a currency we recognise. Use a three-letter code "
+                    "such as USD, EUR or GBP.",
                     "error",
                 )
             )
@@ -141,9 +156,9 @@ def validate(
             Issue(
                 "duplicate",
                 "invoice_number",
-                f"Possible duplicate of invoice {duplicate_of.invoice_number} "
-                f"({duplicate_of.filename}, uploaded {duplicate_of.created_at}): same vendor, "
-                "invoice number and total.",
+                f"This looks like a copy of invoice {duplicate_of.invoice_number} "
+                f"({duplicate_of.filename}, added {duplicate_of.created_at}): same vendor, "
+                "invoice number and total. Reject it if it's a duplicate.",
                 "error",
             )
         )
@@ -158,5 +173,11 @@ def _check_date(values: Mapping[str, str | None], name: str, issues: list[Issue]
     parsed = parse_date(raw)
     if parsed is None:
         label = FIELDS_BY_NAME[name].label
-        issues.append(Issue("date_parse", name, f"{label} '{raw}' is not a valid date.", "error"))
+        message = f"We couldn't read the {label.lower()} “{raw}”. Please pick the date again."
+        issues.append(Issue("date_parse", name, message, "error"))
     return parsed
+
+
+def _human(d: date) -> str:
+    """12 Sep 2024: unambiguous in every locale, unlike 09/12/2024."""
+    return f"{d.day} {d:%b %Y}"

@@ -20,7 +20,10 @@ def queue(
 ) -> ExportsQueued:
     docs = db.scalars(select(Document).where(Document.id.in_(body.document_ids))).unique().all()
     if len(docs) != len(set(body.document_ids)):
-        raise HTTPException(status.HTTP_404_NOT_FOUND, "Some documents were not found.")
+        raise HTTPException(
+            status.HTTP_404_NOT_FOUND,
+            "Some of those invoices no longer exist. Refresh the page and try again.",
+        )
     try:
         queued = [exports.queue_export(db, doc, body.destination, user.email) for doc in docs]
     except exports.ExportError as exc:
@@ -94,7 +97,7 @@ def retry(
 ) -> ExportOut:
     export = db.get(Export, export_id)
     if export is None:
-        raise HTTPException(status.HTTP_404_NOT_FOUND, "Export not found.")
+        raise HTTPException(status.HTTP_404_NOT_FOUND, "We couldn't find that export.")
     try:
         exports.retry_export(db, export)
     except exports.ExportError as exc:

@@ -16,7 +16,12 @@ import httpx
 from pydantic import BaseModel, Field, ValidationError, create_model
 
 from app.config import Settings
-from app.extraction import ExtractionError, PermanentExtractionError, request_with_retry
+from app.extraction import (
+    SETUP_PROBLEM,
+    ExtractionError,
+    PermanentExtractionError,
+    request_with_retry,
+)
 from app.fields import FIELDS_BY_NAME
 from app.normalize import parse_amount
 
@@ -86,7 +91,7 @@ def extract_fields(
     client: httpx.Client | None = None,
 ) -> LLMResult:
     if not settings.gemini_api_key:
-        raise PermanentExtractionError("GEMINI_API_KEY is not set.")
+        raise PermanentExtractionError("GEMINI_API_KEY is not set.", user_message=SETUP_PROBLEM)
     body = {
         "contents": [
             {
@@ -123,11 +128,14 @@ def extract_fields(
             http.close()
     latency_ms = int((time.monotonic() - started) * 1000)
     if response.status_code in (400, 401, 403):
-        raise PermanentExtractionError(f"Gemini rejected the request ({response.status_code}).")
+        raise PermanentExtractionError(
+            f"Gemini rejected the request ({response.status_code}).", user_message=SETUP_PROBLEM
+        )
     if response.status_code == 404:
         # Retired or misspelled model: retrying cannot help.
         raise PermanentExtractionError(
-            f"Gemini model {settings.llm_model!r} was not found (check LLM_MODEL)."
+            f"Gemini model {settings.llm_model!r} was not found (check LLM_MODEL).",
+            user_message=SETUP_PROBLEM,
         )
     if response.status_code != 200:
         raise ExtractionError(f"Gemini returned {response.status_code}")

@@ -47,19 +47,20 @@ def check_upload_allowed(session: Session, ip: str, n_files: int) -> None:
     if recent + n_files > settings.demo_uploads_per_hour:
         raise HTTPException(
             status.HTTP_429_TOO_MANY_REQUESTS,
-            f"Demo limit: {settings.demo_uploads_per_hour} documents per hour per visitor. "
-            "Try again later.",
+            f"The demo allows {settings.demo_uploads_per_hour} invoices per hour. "
+            "Please try again a little later.",
         )
     if cost_today(session) >= settings.daily_cost_cap_usd:
         raise HTTPException(
             status.HTTP_429_TOO_MANY_REQUESTS,
-            "The demo's daily processing budget is used up. It resets at 00:00 UTC.",
+            "The demo has reached today's limit. It resets at midnight (UTC), "
+            "so please come back then.",
         )
 
 
 def forbid_in_demo(action: str) -> None:
     if get_settings().demo_mode:
-        raise HTTPException(status.HTTP_403_FORBIDDEN, f"{action} is disabled in the public demo.")
+        raise HTTPException(status.HTTP_403_FORBIDDEN, f"{action} isn't available in the demo.")
 
 
 def purge_expired(session: Session) -> int:

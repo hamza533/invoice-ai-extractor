@@ -79,7 +79,7 @@ def test_line_items_must_sum_to_subtotal_within_a_cent() -> None:
         {**GOOD, "subtotal": "1250.00", "total_amount": "1250.00"}, ["840", "400"], Rules()
     )
     assert rules_of(issues) == {"line_items_sum"}
-    assert "difference -10.00" in issues[0].message
+    assert "(10.00 apart)" in issues[0].message
 
 
 def test_subtotal_plus_tax_must_equal_total() -> None:

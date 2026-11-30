@@ -8,13 +8,33 @@ from typing import Any
 
 import httpx
 
+# What people see when a document can't be read. The technical reason stays in the
+# exception message, which goes to the jobs table and logs, never to the UI.
+SETUP_PROBLEM = (
+    "Invoice reading isn't set up correctly yet. Please let whoever manages InvoiceAI "
+    "for your team know."
+)
+
 
 class ExtractionError(Exception):
     """Extraction failed in a way that retrying may fix (network, 429, 5xx)."""
 
+    default_user_message = (
+        "Reading this invoice was interrupted. Please click “Try again” in a few minutes."
+    )
+
+    def __init__(self, message: str, user_message: str | None = None) -> None:
+        super().__init__(message)
+        self.user_message = user_message or self.default_user_message
+
 
 class PermanentExtractionError(ExtractionError):
     """Extraction failed in a way that retrying will not fix (bad key, unreadable file)."""
+
+    default_user_message = (
+        "We couldn't read this file. Make sure it's a clear, complete invoice, "
+        "then upload it again."
+    )
 
 
 @dataclass
