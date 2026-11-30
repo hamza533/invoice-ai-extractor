@@ -87,16 +87,28 @@ async function parseError(res: Response): Promise<string> {
       if (typeof detail === "string") return detail;
       if (Array.isArray(detail)) {
         // FastAPI validation errors: [{loc, msg, type}]
-        return detail
-          .map((d) => (d && typeof d === "object" && "msg" in d ? String(d.msg) : String(d)))
-          .join("; ");
+        // Form validation errors: their wording is technical, so give one plain message.
+        return "Some of the details aren’t valid. Please check them and try again.";
       }
-      return JSON.stringify(detail);
     }
   } catch {
     /* not JSON */
   }
-  return res.statusText || `Request failed (${res.status})`;
+  return friendlyStatus(res.status);
+}
+
+/** Plain-language fallback when the server gives no readable reason. */
+function friendlyStatus(status: number): string {
+  if (status === 401) return "Your session has ended. Please sign in again.";
+  if (status === 403) return "You don’t have permission to do that.";
+  if (status === 404) return "We couldn’t find that. It may have been deleted.";
+  if (status === 413) return "That file is too large. Files can be up to 10 MB.";
+  if (status === 429)
+    return "That’s a lot of requests at once. Please wait a moment and try again.";
+  if (status >= 502 && status <= 504)
+    return "The server is waking up or busy. Please try again in a moment.";
+  if (status >= 500) return "Something went wrong on our side. Please try again in a moment.";
+  return "Something went wrong. Please try again.";
 }
 
 export async function request<T>(path: string, opts: RequestOptions = {}): Promise<T> {
@@ -239,6 +251,5 @@ export const usage = {
 
 export function errorMessage(e: unknown): string {
   if (e instanceof ApiError) return e.detail;
-  if (e instanceof Error) return e.message;
-  return "Something went wrong";
+  return "Something went wrong. Please try again.";
 }

@@ -7,6 +7,7 @@ import { toast } from "sonner";
 
 import { Icon } from "@/components/icon";
 import {
+  confidenceHint,
   confidenceText,
   fieldTone,
   TONE_CHIP,
@@ -99,7 +100,9 @@ export default function ReviewPage() {
       } catch (e) {
         if (e instanceof DOMException && e.name === "AbortError") return;
         setLoadError(
-          e instanceof ApiError && e.status === 404 ? "Document not found." : errorMessage(e),
+          e instanceof ApiError && e.status === 404
+            ? "We couldn't find this invoice. It may have been deleted."
+            : errorMessage(e),
         );
       }
     },
@@ -230,7 +233,7 @@ export default function ReviewPage() {
       await save();
       toast.success("Changes saved");
     } catch (e) {
-      toast.error("Could not save", { description: errorMessage(e) });
+      toast.error("Couldn't save your changes", { description: errorMessage(e) });
     } finally {
       setBusy(null);
     }
@@ -247,7 +250,7 @@ export default function ReviewPage() {
       const nextDoc = next?.items.find((d) => d.id !== doc.id);
       router.push(nextDoc ? `/documents/${nextDoc.id}` : "/");
     } catch (e) {
-      toast.error("Could not approve", { description: errorMessage(e) });
+      toast.error("Couldn't approve", { description: errorMessage(e) });
       setBusy(null);
     }
   }
@@ -259,9 +262,9 @@ export default function ReviewPage() {
       applyDoc(await documents.reject(doc.id, rejectReason.trim() || undefined));
       setRejectOpen(false);
       setRejectReason("");
-      toast.success("Document rejected");
+      toast.success("Invoice rejected");
     } catch (e) {
-      toast.error("Could not reject", { description: errorMessage(e) });
+      toast.error("Couldn't reject", { description: errorMessage(e) });
     } finally {
       setBusy(null);
     }
@@ -272,9 +275,11 @@ export default function ReviewPage() {
     setBusy("reprocess");
     try {
       applyDoc(await documents.reprocess(doc.id));
-      toast.success("Extraction re-queued");
+      toast.success("Reading the invoice again", {
+        description: "This page updates by itself when it's done.",
+      });
     } catch (e) {
-      toast.error("Could not re-parse", { description: errorMessage(e) });
+      toast.error("Couldn't try again", { description: errorMessage(e) });
     } finally {
       setBusy(null);
     }
@@ -356,9 +361,14 @@ export default function ReviewPage() {
           )}
         </div>
         <div className="flex items-center gap-space-sm">
-          <Button variant="secondary" size="sm" onClick={openHistory} title="Edit history">
+          <Button
+            variant="secondary"
+            size="sm"
+            onClick={openHistory}
+            title="See who changed what, and when"
+          >
             <Icon name="history_edu" className="text-base text-tertiary" />
-            <span className="hidden sm:inline">Audit log</span>
+            <span className="hidden sm:inline">History</span>
           </Button>
           <Button asChild variant="secondary" size="sm">
             <a
@@ -377,14 +387,16 @@ export default function ReviewPage() {
       {processing && (
         <div className="flex items-center gap-space-sm bg-primary-fixed px-space-lg py-space-sm text-body-sm text-on-primary-fixed lg:px-space-xl">
           <Icon name="progress_activity" className="animate-spin text-base" />
-          Extraction is still running. This page updates automatically.
+          We&apos;re still reading this invoice. This page updates by itself, usually within a
+          minute.
         </div>
       )}
       {doc.status === "failed" && (
         <div className="flex flex-wrap items-center justify-between gap-space-sm bg-error-container px-space-lg py-space-sm text-body-sm text-on-error-container lg:px-space-xl">
           <span className="flex items-center gap-space-xs">
             <Icon name="error" className="text-base" />
-            Extraction failed{doc.error ? `: ${doc.error}` : "."}
+            We couldn&apos;t read this invoice.{" "}
+            {doc.error ?? "Try again, or check that the file is a clear, complete invoice."}
           </span>
           <Button
             size="sm"
@@ -392,7 +404,7 @@ export default function ReviewPage() {
             onClick={() => void onReprocess()}
             disabled={busy !== null}
           >
-            Re-parse
+            Try again
           </Button>
         </div>
       )}
@@ -422,19 +434,16 @@ export default function ReviewPage() {
         />
 
         <section
-          aria-label="Extracted fields"
+          aria-label="Invoice details"
           className="flex flex-col bg-surface-container-lowest shadow-sm lg:h-full lg:w-1/2 lg:overflow-hidden"
         >
           <div className="flex h-11 shrink-0 items-center justify-between gap-space-sm px-space-lg shadow-xs lg:px-space-xl">
             <div className="flex items-center gap-space-sm">
               <Icon name="schema" className="text-lg text-primary" />
-              <h2 className="text-body-base font-semibold text-on-surface">Extracted data</h2>
+              <h2 className="text-body-base font-semibold text-on-surface">What we found</h2>
             </div>
-            <span
-              className="truncate font-mono text-data-mono-sm font-medium text-on-surface-variant"
-              title={`${doc.models.ocr} + ${doc.models.llm}`}
-            >
-              Model: {doc.models.ocr} + {doc.models.llm} fallback
+            <span className="hidden truncate text-body-sm text-on-surface-variant sm:inline">
+              Click a field to see it on the invoice
             </span>
           </div>
 
@@ -443,7 +452,7 @@ export default function ReviewPage() {
             <div className="space-y-space-sm" data-testid="diagnostics">
               <div className="flex items-center justify-between">
                 <span className="text-label-caps uppercase tracking-wider text-on-surface-variant">
-                  Validation diagnostics
+                  Checks
                 </span>
                 <span
                   className={cn(
@@ -462,7 +471,7 @@ export default function ReviewPage() {
                     ? "Not checked yet"
                     : doc.issues.length === 0
                       ? "All checks passed"
-                      : `${doc.issues.length} flag${doc.issues.length === 1 ? "" : "s"} raised`}
+                      : `${doc.issues.length} thing${doc.issues.length === 1 ? "" : "s"} to look at`}
                 </span>
               </div>
               {doc.issues.map((issue) => {
@@ -494,7 +503,7 @@ export default function ReviewPage() {
                         </p>
                         <p
                           className={cn(
-                            "mt-0.5 font-mono text-data-mono-sm",
+                            "mt-0.5 text-body-sm",
                             isError ? "text-error/90" : "text-amber-800",
                           )}
                         >
@@ -513,7 +522,7 @@ export default function ReviewPage() {
                         )}
                         onClick={() => selectField(issue.field as string)}
                       >
-                        Go to field
+                        Show me
                       </button>
                     )}
                   </div>
@@ -524,9 +533,10 @@ export default function ReviewPage() {
             {/* Invoice metadata */}
             <div className="space-y-space-md rounded-xl bg-surface-container-lowest p-space-lg shadow-xs">
               <div className="flex items-center justify-between border-b border-surface-container pb-2">
-                <h3 className="text-body-base font-semibold text-on-surface">Invoice metadata</h3>
-                <span className="font-mono text-data-mono-sm text-on-surface-variant">
-                  {doc.fields.length} fields · threshold {Math.round(doc.threshold * 100)}%
+                <h3 className="text-body-base font-semibold text-on-surface">Invoice details</h3>
+                <span className="flex items-center gap-1.5 text-body-sm text-on-surface-variant">
+                  <span className={cn("h-2 w-2 rounded-full", TONE_DOT.low)} />
+                  Highlighted = please check
                 </span>
               </div>
               <div className="grid grid-cols-1 gap-x-space-lg gap-y-space-md md:grid-cols-2">
@@ -554,9 +564,7 @@ export default function ReviewPage() {
             <div className="space-y-space-md rounded-xl bg-surface-container-lowest p-space-lg shadow-xs">
               <div className="flex items-center justify-between border-b border-surface-container pb-2">
                 <div>
-                  <h3 className="text-body-base font-semibold text-on-surface">
-                    Extracted line items
-                  </h3>
+                  <h3 className="text-body-base font-semibold text-on-surface">Line items</h3>
                   <p className="font-mono text-data-mono-sm text-on-surface-variant">
                     {lines.length} line{lines.length === 1 ? "" : "s"}
                     {linesDirty ? " · unsaved changes" : ""}
@@ -587,15 +595,18 @@ export default function ReviewPage() {
                     name="chevron_right"
                     className="text-lg text-tertiary transition-transform group-open:rotate-90"
                   />
-                  Edit history
+                  Change history
                 </span>
                 <span className="font-mono text-data-mono-sm text-on-surface-variant">
-                  {doc.corrections.length} correction{doc.corrections.length === 1 ? "" : "s"}
+                  {doc.corrections.length} change{doc.corrections.length === 1 ? "" : "s"}
                 </span>
               </summary>
               <div className="space-y-space-xs border-t border-surface-container/60 px-space-md pb-space-md pt-1 font-mono text-data-mono-sm text-on-surface-variant">
                 {doc.corrections.length === 0 ? (
-                  <p className="py-1 font-sans text-body-sm">No manual corrections yet.</p>
+                  <p className="py-1 font-sans text-body-sm">
+                    No changes yet. Anything you edit is recorded here, with who changed it and
+                    when.
+                  </p>
                 ) : (
                   [...doc.corrections]
                     .sort((a, b) => b.created_at.localeCompare(a.created_at))
@@ -682,9 +693,10 @@ export default function ReviewPage() {
       <Dialog open={rejectOpen} onOpenChange={setRejectOpen}>
         <DialogContent>
           <DialogHeader>
-            <DialogTitle>Reject this document?</DialogTitle>
+            <DialogTitle>Reject this invoice?</DialogTitle>
             <DialogDescription>
-              Rejected documents are not exported and can no longer be edited.
+              Rejected invoices won&apos;t be exported and can&apos;t be edited afterwards. Use this
+              for files that aren&apos;t invoices, or duplicates.
             </DialogDescription>
           </DialogHeader>
           <div className="space-y-space-xs">
@@ -712,7 +724,7 @@ export default function ReviewPage() {
               disabled={busy !== null}
               data-testid="reject-confirm"
             >
-              {busy === "reject" ? "Rejecting…" : "Reject document"}
+              {busy === "reject" ? "Rejecting…" : "Reject invoice"}
             </Button>
           </DialogFooter>
         </DialogContent>
@@ -755,7 +767,12 @@ function FieldInput({
   // A date input cannot show an unparseable value, so fall back to text in that case.
   const type = field.kind === "date" && (value === "" || DATE_RE.test(value)) ? "date" : "text";
   const id = `field-${field.name}`;
-  const chipText = dirty ? "Edited" : confidenceText(field);
+  // An optional field the invoice simply doesn't have is fine: show it neutral, not green.
+  const blankOptional = tone === "ok" && !field.value && field.source !== "manual";
+  const chipText = dirty ? "Edited" : confidenceText(field, tone);
+  const chipHint = dirty
+    ? "You changed this value. Save or approve to keep it."
+    : confidenceHint(field, tone);
 
   return (
     <div
@@ -787,12 +804,17 @@ function FieldInput({
         </label>
         <span
           className={cn(
-            "inline-flex items-center gap-1 rounded px-1.5 py-px font-mono text-[11px] font-medium",
-            dirty ? "bg-primary-fixed text-on-primary-fixed" : TONE_CHIP[tone],
+            "inline-flex items-center gap-1 whitespace-nowrap rounded px-1.5 py-px text-[11px] font-medium",
+            dirty
+              ? "bg-primary-fixed text-on-primary-fixed"
+              : blankOptional
+                ? "bg-surface-container text-on-surface-variant"
+                : TONE_CHIP[tone],
           )}
+          title={chipHint}
           data-testid="confidence-chip"
         >
-          {tone === "ok" && !dirty && (
+          {tone === "ok" && !dirty && !blankOptional && (
             <span className={cn("h-1.5 w-1.5 rounded-full", TONE_DOT.ok)} />
           )}
           {chipText}

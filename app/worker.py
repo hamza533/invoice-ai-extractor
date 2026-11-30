@@ -19,7 +19,7 @@ from sqlalchemy.orm import Session
 from app import demo, exports, jobs, pipeline
 from app.config import get_settings
 from app.db import get_sessionmaker
-from app.extraction import PermanentExtractionError
+from app.extraction import ExtractionError, PermanentExtractionError
 from app.logging_setup import configure_logging, request_id_var
 from app.models import Document, Export
 
@@ -40,6 +40,14 @@ HANDLERS: dict[str, Callable[[Session, dict[str, str]], None]] = {
     "extract": _extract,
     "export": _export,
 }
+
+
+def _reason(exc: Exception) -> str:
+    """Extraction failures get a plain message for people; export failures keep the technical
+    reason, which only admins see (as a tooltip) on the Exports page."""
+    if isinstance(exc, ExtractionError):
+        return exc.user_message
+    return str(exc) or type(exc).__name__
 
 
 def _on_dead(session: Session, kind: str, payload: dict[str, str], error: str) -> None:
@@ -85,7 +93,7 @@ class Worker:
                     )
                     session.rollback()
                     if jobs.fail(session, job_id, f"{type(exc).__name__}: {exc}", permanent):
-                        _on_dead(session, kind, payload, str(exc) or type(exc).__name__)
+                        _on_dead(session, kind, payload, _reason(exc))
                     return True
                 jobs.complete(session, job_id)
         except BaseException:

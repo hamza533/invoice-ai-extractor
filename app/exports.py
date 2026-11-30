@@ -128,7 +128,7 @@ def _get_or_create(session: Session, doc: Document, destination: str, user_email
 
 def queue_export(session: Session, doc: Document, destination: str, user_email: str) -> Export:
     if doc.status not in EXPORTABLE:
-        raise ExportError(f"{doc.filename} is not approved yet.")
+        raise ExportError(f"{doc.filename} needs to be approved before it can be exported.")
     export = _get_or_create(session, doc, destination, user_email)
     if export.status in ("sent", "skipped"):
         return export  # already delivered: idempotent no-op
@@ -144,7 +144,7 @@ def queue_export(session: Session, doc: Document, destination: str, user_email: 
 
 def retry_export(session: Session, export: Export) -> Export:
     if export.status != "failed":
-        raise ExportError("Only failed exports can be retried.")
+        raise ExportError("Only exports that didn't go through can be tried again.")
     export.status = "queued"
     jobs.enqueue(
         session,
@@ -191,7 +191,7 @@ def send_webhook(
     client: httpx.Client | None = None,
 ) -> str:
     if not url:
-        raise ExportError("No webhook URL configured.")
+        raise ExportError("No app is connected yet. An administrator can add one in Settings.")
     body = json.dumps(
         {
             "event": event,

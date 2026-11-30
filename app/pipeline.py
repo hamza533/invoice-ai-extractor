@@ -193,7 +193,7 @@ def find_duplicate(session: Session, doc: Document) -> DuplicateMatch | None:
             return DuplicateMatch(
                 invoice_number=other_values.get("invoice_number") or "",
                 filename=other.filename,
-                created_at=other.created_at.strftime("%Y-%m-%d %H:%M UTC"),
+                created_at=f"{other.created_at.day} {other.created_at:%b %Y}",
             )
     return None
 
@@ -221,6 +221,24 @@ def apply_validation(
     doc.flagged_fields = len(flagged)
     doc.auto_cleared = not flagged and not any(i.severity == "error" for i in issues)
     return issues
+
+
+def recheck_all(session: Session) -> int:
+    """Re-run the checks on every document that has been read, with the current rules.
+
+    Stored check messages are written when a document is checked, so this refreshes them after
+    the rules or their wording change (`python -m app.cli recheck`). Statuses are not touched.
+    """
+    settings_now = runtime_settings.load(session)
+    docs = session.scalars(
+        select(Document).where(Document.status.not_in(("uploaded", "processing", "failed")))
+    ).unique()
+    count = 0
+    for doc in docs:
+        apply_validation(session, doc, settings_now.confidence_threshold, settings_now.rule_set)
+        count += 1
+    session.commit()
+    return count
 
 
 def is_clean(doc: Document, threshold: float) -> bool:

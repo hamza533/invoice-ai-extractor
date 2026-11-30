@@ -26,15 +26,15 @@ def sniff(data: bytes) -> tuple[str, str]:
     for signature, content_type, extension in MAGIC:
         if data.startswith(signature):
             return content_type, extension
-    raise UploadRejected("Only PDF, JPG and PNG files are accepted.")
+    raise UploadRejected("This type of file isn't supported. Please use a PDF, JPG or PNG.")
 
 
 def inspect(data: bytes) -> tuple[str, str, int]:
     """Validate an upload. Returns (content_type, extension, page_count)."""
     if not data:
-        raise UploadRejected("The file is empty.")
+        raise UploadRejected("This file is empty.")
     if len(data) > MAX_FILE_BYTES:
-        raise UploadRejected("Files must be 10 MB or smaller.")
+        raise UploadRejected("This file is too large. Files can be up to 10 MB.")
     content_type, extension = sniff(data)
     try:
         if content_type == "application/pdf":
@@ -44,7 +44,7 @@ def inspect(data: bytes) -> tuple[str, str, int]:
             finally:
                 pdf.close()
             if pages == 0:
-                raise UploadRejected("The PDF has no pages.")
+                raise UploadRejected("This PDF has no pages.")
             return content_type, extension, pages
         with Image.open(io.BytesIO(data)) as image:
             image.verify()
@@ -52,7 +52,7 @@ def inspect(data: bytes) -> tuple[str, str, int]:
     except UploadRejected:
         raise
     except Exception as exc:
-        raise UploadRejected("The file is damaged or could not be read.") from exc
+        raise UploadRejected("This file looks damaged, so we couldn't open it.") from exc
 
 
 def render_page(data: bytes, content_type: str, page: int, scale: float = 1.6) -> bytes:

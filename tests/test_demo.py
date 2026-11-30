@@ -35,7 +35,7 @@ def test_daily_cost_cap(
     db.commit()
     files = [("files", (SAMPLE, b"%PDF-1.4", "application/pdf"))]
     response = client.post("/documents", files=files, headers=reviewer)
-    assert response.status_code == 429 and "budget" in response.json()["detail"]
+    assert response.status_code == 429 and "today's limit" in response.json()["detail"]
 
 
 def test_uploads_are_deleted_after_24_hours_in_demo(

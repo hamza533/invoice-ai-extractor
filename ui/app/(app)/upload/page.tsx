@@ -10,7 +10,7 @@ import { useSession } from "@/components/session";
 import { StatusPill } from "@/components/status-pill";
 import { Button } from "@/components/ui/button";
 import { documents, errorMessage, usage } from "@/lib/api";
-import { formatBytes, formatUsd } from "@/lib/format";
+import { formatBytes } from "@/lib/format";
 import { useInterval } from "@/lib/hooks";
 import { TERMINAL_STATUSES, type DocumentSummary, type UsageSummary } from "@/lib/types";
 import { cn } from "@/lib/utils";
@@ -37,11 +37,13 @@ function validate(files: File[]): { ok: File[]; errors: string[] } {
   for (const f of files) {
     const typeOk = ACCEPTED_TYPES.includes(f.type) || (!f.type && ACCEPTED_EXT.test(f.name));
     if (!typeOk) {
-      errors.push(`${f.name}: only PDF, JPG and PNG files are supported.`);
+      errors.push(`${f.name}: this type of file isn’t supported. Please use a PDF, JPG or PNG.`);
     } else if (f.size > MAX_BYTES) {
-      errors.push(`${f.name}: ${formatBytes(f.size)} is over the 10 MB limit.`);
+      errors.push(
+        `${f.name}: this file is too large (${formatBytes(f.size)}). Files can be up to 10 MB.`,
+      );
     } else if (f.size === 0) {
-      errors.push(`${f.name}: the file is empty.`);
+      errors.push(`${f.name}: this file is empty.`);
     } else {
       ok.push(f);
     }
@@ -80,12 +82,13 @@ export default function UploadPage() {
       try {
         const res = await documents.upload(ok);
         addToQueue(res.documents);
-        toast.success(
-          `Uploaded ${res.documents.length} file${res.documents.length === 1 ? "" : "s"}`,
-        );
+        const n = res.documents.length;
+        toast.success(`Uploaded ${n} file${n === 1 ? "" : "s"}`, {
+          description: "We’re reading them now. You can follow each one below.",
+        });
       } catch (e) {
         setErrors((prev) => [...prev, errorMessage(e)]);
-        toast.error("Upload failed", { description: errorMessage(e) });
+        toast.error("Couldn’t upload", { description: errorMessage(e) });
       } finally {
         setUploading(false);
         if (inputRef.current) inputRef.current.value = "";
@@ -100,9 +103,11 @@ export default function UploadPage() {
     try {
       const res = await documents.uploadSamples();
       addToQueue(res.documents);
-      toast.success(`Added ${res.documents.length} sample invoices`);
+      toast.success(`Added ${res.documents.length} sample invoices`, {
+        description: "We’re reading them now. This takes about a minute.",
+      });
     } catch (e) {
-      toast.error("Could not load the samples", { description: errorMessage(e) });
+      toast.error("Couldn’t add the sample invoices", { description: errorMessage(e) });
     } finally {
       setUploading(false);
     }
@@ -155,7 +160,7 @@ export default function UploadPage() {
     <PageContainer>
       <PageHeader
         title="Upload invoices"
-        description="PDF, JPG or PNG. Up to 20 files per batch, 10 MB each."
+        description="Add PDFs, scans or phone photos of your invoices. We’ll read them for you and highlight anything worth a second look."
       />
       <div className="grid grid-cols-1 gap-space-xl xl:grid-cols-3">
         <div className="flex flex-col gap-space-xl xl:col-span-2">
@@ -184,7 +189,7 @@ export default function UploadPage() {
                 {uploading ? "Uploading…" : "Drag and drop invoices here"}
               </p>
               <p className="mt-space-xs text-body-sm text-on-surface-variant">
-                or browse your computer. You can also paste a file or screenshot (Ctrl/⌘+V).
+                or choose them from your computer. You can also paste a screenshot (Ctrl/⌘+V).
               </p>
             </div>
             <div className="flex flex-wrap items-center justify-center gap-space-sm">
@@ -194,7 +199,7 @@ export default function UploadPage() {
                 data-testid="browse"
               >
                 <Icon name="folder_open" className="text-base" />
-                Browse files
+                Choose files
               </Button>
               <Button
                 variant="outline"
@@ -216,7 +221,7 @@ export default function UploadPage() {
               data-testid="file-input"
             />
             <p className="font-mono text-data-mono-sm text-on-surface-variant">
-              PDF · JPG · PNG &nbsp;·&nbsp; ≤ 10 MB each &nbsp;·&nbsp; ≤ 20 per batch
+              PDF, JPG or PNG &nbsp;·&nbsp; up to 10 MB each &nbsp;·&nbsp; up to 20 at a time
             </p>
           </div>
 
@@ -240,14 +245,17 @@ export default function UploadPage() {
 
           <div className="rounded-xl bg-surface-container-lowest shadow-xs">
             <div className="flex items-center justify-between border-b border-surface-container px-space-lg py-space-md">
-              <h2 className="text-body-base font-semibold">Processing queue</h2>
+              <h2 className="text-body-base font-semibold">Your uploads</h2>
               <span className="font-mono text-data-mono-sm text-on-surface-variant">
-                {pending.length > 0 ? `${pending.length} in progress` : `${queue.length} files`}
+                {pending.length > 0
+                  ? `${pending.length} being read`
+                  : `${queue.length} file${queue.length === 1 ? "" : "s"}`}
               </span>
             </div>
             {queue.length === 0 ? (
               <p className="px-space-lg py-space-xl text-center text-body-sm text-on-surface-variant">
-                Files you upload in this session appear here with their live status.
+                Files you upload appear here, so you can watch them being read. Not sure where to
+                start? Try the sample invoices.
               </p>
             ) : (
               <ul className="divide-y divide-surface-container" data-testid="upload-queue">
@@ -310,18 +318,18 @@ export default function UploadPage() {
               {[
                 {
                   icon: "document_scanner",
-                  title: "Extract",
-                  text: "Azure Document Intelligence reads 14 header fields and the line items, each with a confidence score. Gemini Flash fills only required fields that Azure missed or scored low.",
+                  title: "We read it",
+                  text: "In seconds, we pick out the supplier, invoice number, dates, totals and every line on the invoice.",
                 },
                 {
                   icon: "fact_check",
-                  title: "Review",
-                  text: "Business rules check the totals, dates, currency and duplicates. You only review the fields that are flagged; every correction is recorded.",
+                  title: "You check",
+                  text: "We double-check that the totals add up, the dates make sense and the invoice isn’t a duplicate. You only look at what we highlight, and every change is saved in the history.",
                 },
                 {
                   icon: "ios_share",
-                  title: "Export",
-                  text: "Approved invoices go to Google Sheets, a CSV download or your webhook.",
+                  title: "Send it on",
+                  text: "Approve the invoice, then download it as a spreadsheet or send it to Google Sheets or another app you use.",
                 },
               ].map((step, i) => (
                 <li key={step.title} className="flex gap-space-md">
@@ -346,19 +354,20 @@ export default function UploadPage() {
             >
               <h2 className="mb-space-sm flex items-center gap-space-xs text-body-base font-semibold text-on-secondary-fixed">
                 <Icon name="shield" className="text-lg" />
-                Demo sandbox
+                This is a demo
               </h2>
               <p className="text-body-sm text-on-secondary-fixed-variant">
                 Uploaded files are deleted automatically after{" "}
-                <strong>{usageSummary.retention_hours} hours</strong>. Only upload synthetic or
-                public sample invoices.
+                <strong>{usageSummary.retention_hours} hours</strong>. Please use sample invoices
+                only, not real ones with personal or business details.
               </p>
               <div className="mt-space-md">
                 <div className="mb-space-xs flex items-center justify-between text-body-sm">
-                  <span className="text-on-secondary-fixed-variant">Today&apos;s AI cost</span>
+                  <span className="text-on-secondary-fixed-variant">
+                    Today&apos;s demo allowance
+                  </span>
                   <span className="font-mono text-data-mono-sm font-semibold text-on-secondary-fixed">
-                    {formatUsd(usageSummary.today_cost_usd)} /{" "}
-                    {formatUsd(usageSummary.daily_cap_usd)}
+                    {Math.round(capUsed)}% used
                   </span>
                 </div>
                 <div className="h-1.5 w-full overflow-hidden rounded-full bg-surface-container-highest">
@@ -370,8 +379,9 @@ export default function UploadPage() {
                     style={{ width: `${capUsed}%` }}
                   />
                 </div>
-                <p className="mt-space-xs font-mono text-data-mono-sm text-on-secondary-fixed-variant">
-                  {usageSummary.docs_today} documents processed today
+                <p className="mt-space-xs text-body-sm text-on-secondary-fixed-variant">
+                  {usageSummary.docs_today} invoice{usageSummary.docs_today === 1 ? "" : "s"} read
+                  today. The allowance resets at midnight (UTC).
                 </p>
               </div>
             </div>

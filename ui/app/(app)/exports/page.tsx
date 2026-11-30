@@ -30,9 +30,22 @@ const PAGE_SIZE = 20;
 type DestTab = "all" | ExportDestination;
 const DEST_LABEL: Record<ExportDestination, string> = {
   sheets: "Google Sheets",
-  webhook: "Webhook",
-  csv: "CSV",
+  webhook: "Connected app",
+  csv: "Spreadsheet download",
 };
+
+/** Plain-language outcome for an export row (raw delivery details stay out of the UI). */
+function exportNote(rec: ExportRecord): string {
+  if (rec.status === "queued") return "On its way…";
+  if (rec.status === "skipped") return "Already sent earlier, so it wasn’t sent twice.";
+  if (rec.status === "failed")
+    return rec.destination === "sheets"
+      ? "Couldn’t add it to the sheet. Check the Google Sheets connection, then try again."
+      : "Your app didn’t accept it. Check the app’s address in Settings, then try again.";
+  if (rec.destination === "csv") return "Downloaded";
+  if (rec.destination === "sheets") return "Added to your Google Sheet";
+  return "Delivered to your app";
+}
 const DEST_ICON: Record<ExportDestination, string> = {
   sheets: "table_view",
   webhook: "webhook",
@@ -104,7 +117,9 @@ export default function ExportsPage() {
     settingsApi
       .get()
       .then(setSettings)
-      .catch((e) => toast.error("Could not load settings", { description: errorMessage(e) }));
+      .catch((e) =>
+        toast.error("Couldn’t load your export options", { description: errorMessage(e) }),
+      );
   }, []);
 
   const load = useCallback(async () => {
@@ -117,7 +132,7 @@ export default function ExportsPage() {
         }),
       );
     } catch (e) {
-      toast.error("Could not load export history", { description: errorMessage(e) });
+      toast.error("Couldn’t load the export history", { description: errorMessage(e) });
     } finally {
       setLoading(false);
     }
@@ -137,24 +152,28 @@ export default function ExportsPage() {
     try {
       const list = await documents.list({ status: "approved", page_size: 100 });
       if (list.items.length === 0) {
-        toast.info("There are no approved documents waiting to be exported.");
+        toast.info("Nothing to send yet", {
+          description: "Approve some invoices first. Only approved invoices can be exported.",
+        });
         return;
       }
       const res = await exportsApi.create(
         list.items.map((d) => d.id),
         destination,
       );
-      toast.success(
-        `Queued ${res.exports.length} export${res.exports.length === 1 ? "" : "s"} to ${DEST_LABEL[destination]}`,
-      );
+      const n = res.exports.length;
+      const where = destination === "sheets" ? "Google Sheets" : "your connected app";
+      toast.success(`Sending ${n} invoice${n === 1 ? "" : "s"} to ${where}`, {
+        description: "The history below shows when each one arrives.",
+      });
       if (list.total > list.items.length) {
         toast.info(
-          `Exported the first ${list.items.length} of ${list.total}. Run it again for the rest.`,
+          `Sent the first ${list.items.length} of ${list.total}. Click the button again to send the rest.`,
         );
       }
       await load();
     } catch (e) {
-      toast.error("Export failed", { description: errorMessage(e) });
+      toast.error("Couldn’t send", { description: errorMessage(e) });
     } finally {
       setBusy(null);
     }
@@ -164,13 +183,14 @@ export default function ExportsPage() {
     setBusy("test");
     try {
       const res = await exportsApi.testWebhook();
-      if (res.ok) toast.success(`Webhook answered ${res.status_code ?? "OK"}`);
+      if (res.ok) toast.success("Test sent", { description: "Your connected app received it." });
       else
-        toast.error("Webhook test failed", {
-          description: res.detail ?? `Status ${res.status_code ?? "unknown"}`,
+        toast.error("The test didn’t go through", {
+          description:
+            "Your app didn’t accept it. Check the app’s address in Settings and try again.",
         });
     } catch (e) {
-      toast.error("Webhook test failed", { description: errorMessage(e) });
+      toast.error("The test didn’t go through", { description: errorMessage(e) });
     } finally {
       setBusy(null);
     }
@@ -180,10 +200,10 @@ export default function ExportsPage() {
     async (rec: ExportRecord) => {
       try {
         await exportsApi.retry(rec.id);
-        toast.success("Retry queued");
+        toast.success("Trying again", { description: "The history updates when it arrives." });
         await load();
       } catch (e) {
-        toast.error("Retry failed", { description: errorMessage(e) });
+        toast.error("Couldn’t try again", { description: errorMessage(e) });
       }
     },
     [load],
@@ -193,7 +213,7 @@ export default function ExportsPage() {
     () => [
       {
         id: "document",
-        header: "Document",
+        header: "Invoice",
         cell: ({ row }) => (
           <Link
             href={`/documents/${row.original.document_id}`}
@@ -210,7 +230,7 @@ export default function ExportsPage() {
       },
       {
         id: "destination",
-        header: "Destination",
+        header: "Sent to",
         cell: ({ row }) => (
           <span className="inline-flex items-center gap-space-xs whitespace-nowrap">
             <Icon
@@ -228,20 +248,20 @@ export default function ExportsPage() {
       },
       {
         id: "attempts",
-        header: "Attempts",
+        header: "Tries",
         cell: ({ row }) => (
           <span className="font-mono text-data-mono-sm">{row.original.attempts}</span>
         ),
       },
       {
         id: "detail",
-        header: "Detail",
+        header: "Notes",
         cell: ({ row }) => (
           <span
             className="line-clamp-2 max-w-xs text-body-sm text-on-surface-variant"
-            title={row.original.detail ?? ""}
+            title={isAdmin && row.original.detail ? row.original.detail : undefined}
           >
-            {row.original.detail ?? "–"}
+            {exportNote(row.original)}
           </span>
         ),
       },
@@ -256,7 +276,7 @@ export default function ExportsPage() {
       },
       {
         id: "time",
-        header: "Updated",
+        header: "When",
         cell: ({ row }) => (
           <span className="whitespace-nowrap font-mono text-data-mono-sm text-on-surface-variant">
             {formatDateTime(row.original.updated_at)}
@@ -275,12 +295,12 @@ export default function ExportsPage() {
               data-testid="export-retry"
             >
               <Icon name="refresh" className="text-base" />
-              Retry
+              Try again
             </Button>
           ) : null,
       },
     ],
-    [retry],
+    [retry, isAdmin],
   );
 
   const table = useReactTable({
@@ -299,30 +319,25 @@ export default function ExportsPage() {
     <PageContainer>
       <PageHeader
         title="Exports"
-        description="Send approved invoices to Google Sheets, a webhook, or download them as CSV."
+        description="Once invoices are approved, send them to Google Sheets or another app you use, or download them as a spreadsheet."
       />
 
       <div className="grid grid-cols-1 gap-space-lg lg:grid-cols-3">
         <DestinationCard
           icon="table_view"
           title="Google Sheets"
-          status={{ ok: sheetsOk, label: sheetsOk ? "Configured" : "Not configured" }}
+          status={{ ok: sheetsOk, label: sheetsOk ? "Connected" : "Not set up" }}
         >
           <p className="text-body-sm text-on-surface-variant">
             {sheetsOk ? (
               <>
-                Appends one row per invoice and one row per line item (second tab) to sheet{" "}
-                <span className="font-mono text-data-mono-sm text-on-surface">
-                  {settings?.google_sheet_id ? `${settings.google_sheet_id.slice(0, 10)}…` : ""}
-                </span>
-                . Already-sent invoices are skipped.
+                Adds each approved invoice to your Google Sheet: one row per invoice, plus its line
+                items on a second tab. Invoices already in the sheet aren’t added twice.
               </>
             ) : (
               <>
-                Not configured. Set{" "}
-                <code className="font-mono text-data-mono-sm">GOOGLE_SHEET_ID</code> and{" "}
-                <code className="font-mono text-data-mono-sm">GOOGLE_SERVICE_ACCOUNT_JSON</code> on
-                the API to enable it.
+                Not set up yet. Ask whoever manages InvoiceAI for your team to connect a Google
+                Sheet. Until then, use the spreadsheet download.
               </>
             )}
           </p>
@@ -333,19 +348,24 @@ export default function ExportsPage() {
             data-testid="export-sheets"
           >
             <Icon name="upload" className="text-base" />
-            {busy === "sheets" ? "Exporting…" : "Export all approved"}
+            {busy === "sheets" ? "Sending…" : "Send all approved"}
           </Button>
         </DestinationCard>
 
-        <DestinationCard icon="csv" title="CSV download" status={{ ok: true, label: "Available" }}>
+        <DestinationCard
+          icon="csv"
+          title="Spreadsheet download"
+          status={{ ok: true, label: "Ready" }}
+        >
           <p className="text-body-sm text-on-surface-variant">
-            Downloads every approved and exported invoice. Choose header rows or line items.
+            Download all approved invoices as a CSV file that opens in Excel, Google Sheets or
+            Numbers. Choose one row per invoice, or one row per line item.
           </p>
           <div className="mt-auto flex flex-wrap gap-space-sm">
             <Button asChild>
               <a href={exportsApi.csvUrl({ kind: "invoices" })} download data-testid="csv-invoices">
                 <Icon name="download" className="text-base" />
-                Invoices CSV
+                Invoices
               </a>
             </Button>
             <Button asChild variant="outline">
@@ -355,7 +375,7 @@ export default function ExportsPage() {
                 data-testid="csv-line-items"
               >
                 <Icon name="download" className="text-base" />
-                Line items CSV
+                Line items
               </a>
             </Button>
           </div>
@@ -363,22 +383,24 @@ export default function ExportsPage() {
 
         <DestinationCard
           icon="webhook"
-          title="Webhook"
-          status={{ ok: webhookOk, label: webhookOk ? "Configured" : "Not configured" }}
+          title="Connected app"
+          status={{ ok: webhookOk, label: webhookOk ? "Connected" : "Not set up" }}
         >
           <p className="text-body-sm text-on-surface-variant">
             {webhookOk && settings?.webhook_url ? (
               <>
-                POSTs each approved invoice as JSON to{" "}
+                Sends each approved invoice to your app at{" "}
                 <span className="break-all font-mono text-data-mono-sm text-on-surface">
                   {maskUrl(settings.webhook_url)}
                 </span>
-                , retrying with backoff on failure.
+                . If the app is busy, we keep trying for you.
               </>
             ) : (
               <>
-                Not configured. Set <code className="font-mono text-data-mono-sm">WEBHOOK_URL</code>{" "}
-                or a webhook URL in Settings.
+                Not set up yet.{" "}
+                {isAdmin
+                  ? "Add your app’s address in Settings to send invoices to it automatically."
+                  : "Ask an administrator to connect your app in Settings."}
               </>
             )}
           </p>
@@ -398,7 +420,7 @@ export default function ExportsPage() {
                 onClick={() => void testWebhook()}
                 data-testid="test-webhook"
               >
-                {busy === "test" ? "Sending…" : "Send test payload"}
+                {busy === "test" ? "Sending…" : "Send a test"}
               </Button>
             )}
           </div>
@@ -406,16 +428,16 @@ export default function ExportsPage() {
       </div>
 
       <div className="grid grid-cols-1 gap-space-lg sm:grid-cols-2 xl:grid-cols-4">
-        <StatCard label="Total exports" icon="ios_share" value={data?.stats.total} />
+        <StatCard label="Total sent" icon="ios_share" value={data?.stats.total} />
         <StatCard
-          label="Sent"
+          label="Delivered"
           icon="task_alt"
           iconFilled
           iconClass="bg-emerald-50 text-emerald-700"
           value={data?.stats.sent}
         />
         <StatCard
-          label="Failed"
+          label="Didn’t go through"
           icon="error"
           iconClass="bg-error-container text-error"
           value={data?.stats.failed}
@@ -444,8 +466,8 @@ export default function ExportsPage() {
             <TabsList aria-label="Filter by destination">
               <TabsTrigger value="all">All</TabsTrigger>
               <TabsTrigger value="sheets">Google Sheets</TabsTrigger>
-              <TabsTrigger value="csv">CSV</TabsTrigger>
-              <TabsTrigger value="webhook">Webhook</TabsTrigger>
+              <TabsTrigger value="csv">Downloads</TabsTrigger>
+              <TabsTrigger value="webhook">Connected app</TabsTrigger>
             </TabsList>
           </Tabs>
         </div>
@@ -476,7 +498,8 @@ export default function ExportsPage() {
                   colSpan={columns.length}
                   className="py-12 text-center text-on-surface-variant"
                 >
-                  No exports yet.
+                  Nothing sent yet. Approve invoices, then send or download them using the options
+                  above.
                 </TableCell>
               </TableRow>
             ) : (

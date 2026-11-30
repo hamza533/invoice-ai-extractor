@@ -70,23 +70,32 @@ export function LineItemsTable({
       },
       {
         id: "conf",
-        header: () => <span className="block text-center">Conf.</span>,
+        header: () => <span className="block text-center">Status</span>,
         cell: ({ row }) => {
           const c = row.original.minConfidence;
           if (c === null)
             return (
-              <span className="inline-flex rounded bg-surface-container px-1.5 py-0.5 text-[11px] font-semibold text-on-surface-variant">
-                Manual
+              <span
+                className="inline-flex whitespace-nowrap rounded bg-surface-container px-1.5 py-0.5 font-sans text-[11px] font-semibold text-on-surface-variant"
+                title="You added or changed this line."
+              >
+                Edited
               </span>
             );
+          const ok = c >= threshold;
           return (
             <span
               className={cn(
-                "inline-flex rounded px-1.5 py-0.5 text-[11px] font-semibold",
-                c >= threshold ? "bg-emerald-50 text-emerald-700" : "bg-amber-50 text-amber-700",
+                "inline-flex whitespace-nowrap rounded px-1.5 py-0.5 font-sans text-[11px] font-semibold",
+                ok ? "bg-emerald-50 text-emerald-700" : "bg-amber-50 text-amber-700",
               )}
+              title={
+                ok
+                  ? "We're confident we read this line correctly."
+                  : "We weren't completely sure about this line. Compare it with the invoice."
+              }
             >
-              {Math.round(c * 100)}%
+              {ok ? "Looks good" : "Please check"}
             </span>
           );
         },
@@ -145,7 +154,8 @@ export function LineItemsTable({
                   colSpan={columns.length}
                   className="px-3 py-6 text-center font-sans text-on-surface-variant"
                 >
-                  No line items were extracted.
+                  We didn&apos;t find any line items on this invoice.
+                  {editable ? " Use “Add line item” below if you need them." : ""}
                 </td>
               </tr>
             ) : (

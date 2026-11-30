@@ -82,7 +82,9 @@ def create_user(
         user = auth.create_user(db, body.email, body.password, body.role)
     except IntegrityError as exc:
         db.rollback()
-        raise HTTPException(status.HTTP_409_CONFLICT, "A user with that email exists.") from exc
+        raise HTTPException(
+            status.HTTP_409_CONFLICT, "Someone with that email already has an account."
+        ) from exc
     return UserAdminOut.model_validate(user)
 
 

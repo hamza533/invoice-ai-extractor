@@ -11,6 +11,7 @@ import httpx
 
 from app.config import Settings
 from app.extraction import (
+    SETUP_PROBLEM,
     ExtractedLineItem,
     ExtractedValue,
     ExtractionError,
@@ -34,7 +35,9 @@ def analyze(
 ) -> dict[str, Any]:
     """Submit the document and poll until the analysis finishes. Returns `analyzeResult`."""
     if not settings.azure_di_endpoint or not settings.azure_di_key:
-        raise PermanentExtractionError("Azure Document Intelligence is not configured.")
+        raise PermanentExtractionError(
+            "Azure Document Intelligence is not configured.", user_message=SETUP_PROBLEM
+        )
     endpoint = settings.azure_di_endpoint.rstrip("/")
     url = (
         f"{endpoint}/documentintelligence/documentModels/{MODEL_ID}:analyze"
@@ -48,7 +51,9 @@ def analyze(
             lambda: http.post(url, content=data, headers={**headers, "Content-Type": content_type})
         )
         if submit.status_code in (401, 403):
-            raise PermanentExtractionError("Azure rejected the key (check AZURE_DI_KEY).")
+            raise PermanentExtractionError(
+                "Azure rejected the key (check AZURE_DI_KEY).", user_message=SETUP_PROBLEM
+            )
         if submit.status_code == 400:
             raise PermanentExtractionError(f"Azure could not read the file: {_error(submit)}")
         if submit.status_code != 202:

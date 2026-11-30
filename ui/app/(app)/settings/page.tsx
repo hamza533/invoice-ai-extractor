@@ -28,7 +28,7 @@ import { Skeleton } from "@/components/ui/skeleton";
 import { Slider } from "@/components/ui/slider";
 import { Switch } from "@/components/ui/switch";
 import { errorMessage, settingsApi, usage, usersApi } from "@/lib/api";
-import { formatDateTime, formatUsd } from "@/lib/format";
+import { formatDateTime } from "@/lib/format";
 import type {
   ManagedUser,
   Role,
@@ -42,28 +42,29 @@ import { cn } from "@/lib/utils";
 const RULES: { key: RuleKey; label: string; description: string }[] = [
   {
     key: "line_items_sum",
-    label: "Line items sum to subtotal",
-    description: "Flags the subtotal when the line amounts differ by more than 0.01.",
+    label: "Line items add up",
+    description: "Warns you when the lines on the invoice don’t add up to its subtotal.",
   },
   {
     key: "totals",
-    label: "Subtotal + tax = total",
-    description: "Flags the total when subtotal plus tax differs by more than 0.01.",
+    label: "Totals add up",
+    description: "Warns you when the subtotal plus tax doesn’t equal the total.",
   },
   {
     key: "dates",
-    label: "Dates parse, due date ≥ invoice date",
-    description: "Flags unreadable dates and due dates before the invoice date.",
+    label: "Dates make sense",
+    description: "Warns you about dates we can’t read, and due dates before the invoice date.",
   },
   {
     key: "duplicate",
-    label: "Duplicate detection",
-    description: "Flags an invoice whose vendor, number and total already exist.",
+    label: "Spot duplicates",
+    description:
+      "Warns you when an invoice with the same supplier, number and total was already added.",
   },
   {
     key: "currency",
-    label: "Valid ISO 4217 currency",
-    description: "Flags currency codes that are not valid ISO 4217 codes.",
+    label: "Currency is recognised",
+    description: "Warns you when the currency isn’t a standard one, such as USD, EUR or GBP.",
   },
 ];
 
@@ -137,10 +138,15 @@ function StatusDot({ ok, label }: { ok: boolean; label: string }) {
         )}
       >
         <span className={cn("h-1.5 w-1.5 rounded-full", ok ? "bg-emerald-500" : "bg-outline")} />
-        {ok ? "Connected" : "Not configured"}
+        {ok ? "Connected" : "Not set up"}
       </span>
     </div>
   );
+}
+
+function allowanceUsed(u: UsageSummary): number {
+  const cap = Number(u.daily_cap_usd);
+  return cap > 0 ? Math.min(100, Math.round((Number(u.today_cost_usd) / cap) * 100)) : 0;
 }
 
 function EnvRow({ label, value }: { label: string; value: React.ReactNode }) {
@@ -166,7 +172,7 @@ export default function SettingsPage() {
         setSaved(s);
         setDraft(s);
       })
-      .catch((e) => toast.error("Could not load settings", { description: errorMessage(e) }));
+      .catch((e) => toast.error("Couldn’t load settings", { description: errorMessage(e) }));
     usage
       .summary()
       .then(setUsageSummary)
@@ -200,7 +206,7 @@ export default function SettingsPage() {
       setDraft(s);
       toast.success("Settings saved");
     } catch (e) {
-      toast.error("Could not save settings", { description: errorMessage(e) });
+      toast.error("Couldn’t save settings", { description: errorMessage(e) });
     } finally {
       setSaving(false);
     }
@@ -222,8 +228,8 @@ export default function SettingsPage() {
   return (
     <PageContainer>
       <PageHeader
-        title="Settings & rules"
-        description="How extraction, validation and exports behave."
+        title="Settings"
+        description="Choose how carefully invoices are checked, and where approved invoices go."
         actions={
           <>
             {dirty && canEdit && (
@@ -251,8 +257,8 @@ export default function SettingsPage() {
           <Icon name="lock" className="text-lg" />
           <p>
             {!isAdmin
-              ? "Only admins can change settings. You can see the current configuration below."
-              : "Settings are read-only in demo mode."}
+              ? "Only administrators can change settings. You can still see how things are set up below."
+              : "Settings can’t be changed in the demo, but you can see how everything is set up."}
           </p>
         </div>
       )}
@@ -260,13 +266,13 @@ export default function SettingsPage() {
       <div className="grid grid-cols-1 gap-space-xl xl:grid-cols-3">
         <div className="flex flex-col gap-space-xl xl:col-span-2">
           <Section
-            title="Extraction"
+            title="Reading invoices"
             icon="document_scanner"
-            description="Fields below the threshold are sent to review."
+            description="Decide when we should ask you to double-check a detail."
           >
             <div>
               <div className="mb-space-sm flex items-center justify-between">
-                <Label htmlFor="threshold">Confidence threshold</Label>
+                <Label htmlFor="threshold">How sure we need to be</Label>
                 <span
                   className="font-mono text-data-mono-lg text-primary"
                   data-testid="threshold-value"
@@ -282,25 +288,29 @@ export default function SettingsPage() {
                 value={[Math.round(draft.confidence_threshold * 100)]}
                 onValueChange={([v]) => set("confidence_threshold", v / 100)}
                 disabled={!canEdit}
-                aria-label="Confidence threshold"
+                aria-label="How sure we need to be"
               />
-              <div className="mt-space-xs flex justify-between font-mono text-data-mono-sm text-on-surface-variant">
-                <span>50%</span>
-                <span>99%</span>
+              <div className="mt-space-xs flex justify-between text-body-sm text-on-surface-variant">
+                <span>Fewer highlights</span>
+                <span>More highlights</span>
               </div>
+              <p className="mt-space-sm text-body-sm text-on-surface-variant">
+                If we&apos;re less sure than this about a detail, we highlight it for you to check.
+                A higher setting means more to check, and less chance of a mistake slipping through.
+              </p>
             </div>
             <ToggleRow
               id="llm-fallback"
-              label="LLM fallback"
-              description="Ask Gemini Flash to fill required fields that Azure missed or scored below the threshold."
+              label="Take a second look at unclear details"
+              description="If an important detail is missing or hard to read, we take a closer second look to fill it in. You still check it."
               checked={draft.llm_fallback}
               onChange={(v) => set("llm_fallback", v)}
               disabled={!canEdit}
             />
             <ToggleRow
               id="auto-approve"
-              label="Auto-approve clean documents"
-              description="Approve documents with no low-confidence fields and no rule errors without review."
+              label="Approve clear invoices automatically"
+              description="Invoices where every detail looks right and every check passes are approved without waiting for you."
               checked={draft.auto_approve}
               onChange={(v) => set("auto_approve", v)}
               disabled={!canEdit}
@@ -308,9 +318,9 @@ export default function SettingsPage() {
           </Section>
 
           <Section
-            title="Validation rules"
+            title="Checks"
             icon="rule"
-            description="Checks that run after every extraction and edit."
+            description="We run these on every invoice, and again whenever you edit one."
           >
             {RULES.map((r) => (
               <ToggleRow
@@ -325,10 +335,14 @@ export default function SettingsPage() {
             ))}
           </Section>
 
-          <Section title="Integrations" icon="hub" description="Where approved data is sent.">
+          <Section
+            title="Where approved invoices go"
+            icon="hub"
+            description="Connect a Google Sheet or another app. You can always download a spreadsheet from Exports."
+          >
             <div className="grid grid-cols-1 gap-space-lg md:grid-cols-2">
               <div className="space-y-space-xs">
-                <Label htmlFor="sheet-id">Google Sheet ID</Label>
+                <Label htmlFor="sheet-id">Google Sheet</Label>
                 <Input
                   id="sheet-id"
                   value={draft.google_sheet_id ?? ""}
@@ -336,10 +350,15 @@ export default function SettingsPage() {
                   disabled={!canEdit}
                   placeholder="1AbC…"
                   className="font-mono text-data-mono-base"
+                  aria-describedby="sheet-id-help"
                 />
+                <p id="sheet-id-help" className="text-body-sm text-on-surface-variant">
+                  The long code in your sheet&apos;s web address, between <code>/d/</code> and{" "}
+                  <code>/edit</code>.
+                </p>
               </div>
               <div className="space-y-space-xs">
-                <Label htmlFor="webhook-url">Webhook URL</Label>
+                <Label htmlFor="webhook-url">Your app&apos;s web address</Label>
                 <Input
                   id="webhook-url"
                   type="url"
@@ -348,14 +367,19 @@ export default function SettingsPage() {
                   disabled={!canEdit}
                   placeholder="https://example.com/hooks/invoices"
                   className="font-mono text-data-mono-base"
+                  aria-describedby="webhook-url-help"
                 />
+                <p id="webhook-url-help" className="text-body-sm text-on-surface-variant">
+                  We send each approved invoice to this address. Your app&apos;s provider can give
+                  it to you.
+                </p>
               </div>
             </div>
             <div className="grid grid-cols-1 gap-space-sm sm:grid-cols-2">
-              <StatusDot ok={draft.integrations.azure} label="Azure Document Intelligence" />
-              <StatusDot ok={draft.integrations.llm} label="Gemini (LLM fallback)" />
+              <StatusDot ok={draft.integrations.azure} label="Invoice reading" />
+              <StatusDot ok={draft.integrations.llm} label="Second look" />
               <StatusDot ok={draft.integrations.sheets} label="Google Sheets" />
-              <StatusDot ok={draft.integrations.webhook} label="Webhook" />
+              <StatusDot ok={draft.integrations.webhook} label="Connected app" />
             </div>
           </Section>
 
@@ -363,27 +387,26 @@ export default function SettingsPage() {
         </div>
 
         <aside className="flex flex-col gap-space-xl">
-          <Section title="Environment" icon="dns">
+          <Section title="About this workspace" icon="info">
             <div>
-              <EnvRow label="Demo mode" value={saved.demo_mode ? "On" : "Off"} />
-              <EnvRow label="Storage backend" value={saved.storage_backend} />
-              <EnvRow label="Worker mode" value={saved.worker_mode} />
+              <EnvRow label="Demo" value={saved.demo_mode ? "Yes" : "No"} />
               <EnvRow
-                label="Retention"
+                label="Files are kept for"
                 value={
                   saved.demo_mode && usageSummary
                     ? `${usageSummary.retention_hours} hours`
-                    : `${saved.retention_days} days`
+                    : saved.retention_days % 365 === 0
+                      ? `${saved.retention_days / 365} years`
+                      : `${saved.retention_days} days`
                 }
               />
-              <EnvRow label="LLM model" value={saved.llm_model} />
               {saved.demo_mode && usageSummary && (
                 <>
                   <EnvRow
-                    label="Today's cost / cap"
-                    value={`${formatUsd(usageSummary.today_cost_usd)} / ${formatUsd(usageSummary.daily_cap_usd)}`}
+                    label="Today’s demo allowance"
+                    value={`${allowanceUsed(usageSummary)}% used`}
                   />
-                  <EnvRow label="Documents today" value={usageSummary.docs_today} />
+                  <EnvRow label="Invoices read today" value={usageSummary.docs_today} />
                 </>
               )}
             </div>
@@ -407,7 +430,7 @@ function UsersSection({ demoMode }: { demoMode: boolean }) {
     usersApi
       .list()
       .then(setUsers)
-      .catch((e) => toast.error("Could not load users", { description: errorMessage(e) }));
+      .catch((e) => toast.error("Couldn’t load the team", { description: errorMessage(e) }));
   }, []);
 
   async function create(e: React.FormEvent) {
@@ -437,7 +460,7 @@ function UsersSection({ demoMode }: { demoMode: boolean }) {
     <Section
       title="Users"
       icon="group"
-      description="People who can sign in. Admins change settings; reviewers review and export."
+      description="People who can sign in. Administrators can change settings; reviewers check, approve and export invoices."
     >
       <div className="flex justify-end">
         <Button
@@ -469,7 +492,7 @@ function UsersSection({ demoMode }: { demoMode: boolean }) {
                   <td className="py-space-sm pr-space-md text-on-surface">{u.email}</td>
                   <td className="py-space-sm pr-space-md">
                     <span className="rounded bg-surface-container px-1.5 py-0.5 text-label-caps uppercase text-on-surface-variant">
-                      {u.role}
+                      {u.role === "admin" ? "Admin" : "Reviewer"}
                     </span>
                   </td>
                   <td className="py-space-sm pr-space-md text-on-surface-variant">
@@ -491,7 +514,8 @@ function UsersSection({ demoMode }: { demoMode: boolean }) {
             <DialogHeader>
               <DialogTitle>Add a user</DialogTitle>
               <DialogDescription>
-                Share the password with them through a secure channel.
+                They sign in with this email and password. Share the password privately, not by
+                email.
               </DialogDescription>
             </DialogHeader>
             <div className="space-y-space-xs">

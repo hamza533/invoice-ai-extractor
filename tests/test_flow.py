@@ -182,3 +182,23 @@ def test_upload_rejects_wrong_type_and_too_many_files(
     assert client.post("/documents", files=fake, headers=reviewer).status_code == 415
     many = [("files", (f"{i}.pdf", b"%PDF-1.4", "application/pdf")) for i in range(21)]
     assert client.post("/documents", files=many, headers=reviewer).status_code == 400
+
+
+def test_recheck_refreshes_stored_check_messages(
+    client: TestClient, reviewer: dict[str, str], db: Session
+) -> None:
+    from app.cli import main
+    from app.models import ValidationIssue
+
+    doc_id = upload(client, reviewer, "acme-logistics-freight.pdf")[0]["id"]
+    run_jobs()
+    issue = db.query(ValidationIssue).filter_by(rule="line_items_sum").one()
+    issue.message = "old wording"
+    db.commit()
+
+    assert main(["recheck"]) == 0
+
+    detail = client.get(f"/documents/{doc_id}").json()
+    message = next(i["message"] for i in detail["issues"] if i["rule"] == "line_items_sum")
+    assert message.startswith("The line items add up to")
+    assert detail["status"] == "needs_review"
