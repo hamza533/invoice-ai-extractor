@@ -56,7 +56,9 @@ export function SessionProvider({
               : pathname;
           router.replace(`/login?next=${encodeURIComponent(next)}`);
         } else {
-          setError(e instanceof Error ? e.message : "Could not load your session");
+          setError(
+            e instanceof Error ? e.message : "We couldn’t sign you in. Please refresh the page.",
+          );
         }
       }
     })();

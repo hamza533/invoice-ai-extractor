@@ -113,19 +113,19 @@ export function WakeUpGate({ children }: { children: React.ReactNode }) {
             <>
               <div className="mb-6 text-center">
                 <h2 className="mb-2 text-xl font-bold tracking-tight sm:text-2xl">
-                  Waking up the demo server (~40 s)…
+                  Getting the demo ready…
                 </h2>
                 <p className="mx-auto max-w-sm text-sm leading-relaxed text-slate-300">
-                  The free demo server goes to sleep when nobody is using it. The first request
-                  starts it again, which usually takes about 40 seconds. This page continues by
-                  itself once the server answers.
+                  The demo takes a short nap when nobody is using it. It&apos;s waking up now, which
+                  usually takes under a minute. You&apos;ll be taken in automatically, so
+                  there&apos;s no need to refresh.
                 </p>
               </div>
               <div className="rounded-xl border border-slate-700/80 bg-slate-800/80 p-4">
                 <div className="mb-2 flex items-center justify-between text-xs">
                   <span className="flex items-center gap-1.5 font-medium text-slate-200">
                     <span className="h-2 w-2 animate-pulse rounded-full bg-blue-400" />
-                    Waiting for the server to respond
+                    Waking up
                   </span>
                   <span
                     className="font-mono font-semibold text-blue-300"
@@ -153,19 +153,19 @@ export function WakeUpGate({ children }: { children: React.ReactNode }) {
                 </div>
                 <p className="mt-2.5 border-t border-slate-700/40 pt-2 text-[11px] text-slate-400">
                   {overdue
-                    ? "Taking a little longer than usual. Still trying every 2 seconds…"
-                    : "Checking every 2 seconds."}
+                    ? "Taking a little longer than usual. Still trying…"
+                    : "Almost there. Hang tight."}
                 </p>
               </div>
             </>
           ) : (
             <div className="text-center">
               <h2 className="mb-2 text-xl font-bold tracking-tight sm:text-2xl">
-                The server is not responding
+                The demo isn&apos;t answering
               </h2>
               <p className="mx-auto mb-6 max-w-sm text-sm leading-relaxed text-slate-300">
-                We waited 90 seconds without an answer. The demo server may be restarting or down.
-                Try again in a minute.
+                We waited 90 seconds without a reply. It may be restarting. Please try again in a
+                minute.
               </p>
               <Button onClick={start} data-testid="wake-retry">
                 <Icon name="refresh" className="text-base" />

@@ -35,13 +35,17 @@ export function StatusPill({ status, className }: { status: DocumentStatus; clas
 }
 
 const EXPORT_STYLES: Record<ExportStatus, { pill: string; dot: string; label: string }> = {
-  queued: { pill: "bg-primary-fixed text-on-primary-fixed", dot: "bg-primary", label: "Queued" },
-  sent: { pill: "bg-emerald-50 text-emerald-800", dot: "bg-emerald-500", label: "Sent" },
-  failed: { pill: "bg-error-container text-on-error-container", dot: "bg-error", label: "Failed" },
+  queued: { pill: "bg-primary-fixed text-on-primary-fixed", dot: "bg-primary", label: "Sending" },
+  sent: { pill: "bg-emerald-50 text-emerald-800", dot: "bg-emerald-500", label: "Delivered" },
+  failed: {
+    pill: "bg-error-container text-on-error-container",
+    dot: "bg-error",
+    label: "Not delivered",
+  },
   skipped: {
     pill: "bg-surface-container text-on-surface-variant",
     dot: "bg-outline",
-    label: "Skipped",
+    label: "Already sent",
   },
 };
 

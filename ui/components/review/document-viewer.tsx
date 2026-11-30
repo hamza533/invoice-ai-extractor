@@ -161,8 +161,8 @@ export function DocumentViewer({
             <Icon name="hide_image" className="text-4xl" />
             <p className="text-body-sm">
               {status === "uploaded" || status === "processing"
-                ? "The page preview is available once processing finishes."
-                : "The page preview could not be loaded."}
+                ? "The preview appears as soon as we've finished reading this invoice."
+                : "We couldn't show a preview of this page. Use “Original file” at the top to open it."}
             </p>
           </div>
         ) : (
@@ -175,7 +175,7 @@ export function DocumentViewer({
             <img
               key={`${documentId}-${page}`}
               src={documents.pageUrl(documentId, page)}
-              alt={`Page ${page} of the original document`}
+              alt={`Page ${page} of the original invoice`}
               className="block h-auto w-full select-none"
               draggable={false}
               onLoad={() => setLoaded(true)}
@@ -192,7 +192,7 @@ export function DocumentViewer({
                     type="button"
                     data-bbox={f.name}
                     data-testid={`bbox-${f.name}`}
-                    aria-label={`${f.label}: ${f.value ?? "missing"}`}
+                    aria-label={`${f.label}: ${f.value ?? "not found"}`}
                     onClick={() => onSelect(f.name)}
                     className={cn(
                       "absolute rounded-sm transition-shadow focus-visible:outline-none",
@@ -209,7 +209,7 @@ export function DocumentViewer({
                     {isSel && (
                       <span className="pointer-events-none absolute -top-7 left-0 z-20 flex items-center gap-1.5 whitespace-nowrap rounded bg-slate-900 px-2 py-0.5 font-mono text-[10px] font-medium tracking-tight text-white shadow-md">
                         <span className={cn("h-1.5 w-1.5 rounded-full", TIP_DOT[tone])} />
-                        {f.label} — {confidenceText(f)}
+                        {f.label} — {confidenceText(f, tone)}
                       </span>
                     )}
                   </button>

@@ -68,23 +68,23 @@ export function formatBytes(n: number): string {
 }
 
 export const STATUS_LABELS: Record<DocumentStatus, string> = {
-  uploaded: "Uploaded",
-  processing: "Processing",
+  uploaded: "Queued",
+  processing: "Reading",
   needs_review: "Needs review",
   approved: "Approved",
   rejected: "Rejected",
   exported: "Exported",
-  failed: "Failed",
+  failed: "Couldn’t read",
 };
 
 export const RULE_LABELS: Record<string, string> = {
-  required_missing: "Missing field",
-  line_items_sum: "Line items ≠ subtotal",
-  totals: "Totals mismatch",
-  date_parse: "Invalid date",
-  due_date: "Due before invoice",
-  duplicate: "Duplicate",
-  currency: "Invalid currency",
+  required_missing: "Missing detail",
+  line_items_sum: "Line items don’t add up",
+  totals: "Totals don’t add up",
+  date_parse: "Date not recognised",
+  due_date: "Due before invoice date",
+  duplicate: "Possible duplicate",
+  currency: "Currency not recognised",
 };
 
 export function ruleLabel(rule: string): string {
@@ -110,11 +110,4 @@ export function docTypeLabel(
   if (ext === "png") return "PNG";
   if (ext === "jpg" || ext === "jpeg") return "JPG";
   return "FILE";
-}
-
-export function sourceLabel(source: string | null): string {
-  if (source === "azure") return "Azure";
-  if (source === "llm") return "AI fallback";
-  if (source === "manual") return "Manual";
-  return "";
 }

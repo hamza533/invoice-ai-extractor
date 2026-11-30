@@ -5,7 +5,7 @@ import { Suspense, useEffect, useState } from "react";
 
 import { Icon } from "@/components/icon";
 import { Button } from "@/components/ui/button";
-import { ApiError, auth, setCsrfToken } from "@/lib/api";
+import { ApiError, auth, errorMessage, setCsrfToken } from "@/lib/api";
 import type { AuthConfig } from "@/lib/types";
 
 /** Only allow same-origin relative paths as the post-login destination. */
@@ -51,9 +51,9 @@ function LoginForm() {
       if (err instanceof ApiError && err.status === 401) {
         setError("Incorrect email or password.");
       } else if (err instanceof ApiError && err.status === 429) {
-        setError("Too many failed attempts. Wait 15 minutes and try again.");
+        setError("Too many attempts. For your security, please wait 15 minutes and try again.");
       } else {
-        setError(err instanceof Error ? err.message : "Sign-in failed");
+        setError(errorMessage(err));
       }
       setSubmitting(false);
     }
@@ -79,7 +79,7 @@ function LoginForm() {
             )}
           </div>
           <p className="mx-auto mt-1 max-w-xs text-sm text-slate-500">
-            Sign in to review extracted invoices and send approved data to your tools.
+            Sign in to check your invoices and send them where they need to go.
           </p>
         </div>
 
@@ -197,7 +197,10 @@ function LoginForm() {
                   >
                     Autofill demo credentials
                   </button>
-                  <span className="text-[10px] text-blue-600">Shared demo account</span>
+                  <span className="text-[10px] text-blue-600">
+                    Shared demo account: anyone can see what you upload, so please use sample
+                    invoices only.
+                  </span>
                 </div>
               </div>
             </div>

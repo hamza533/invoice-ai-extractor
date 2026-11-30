@@ -1,4 +1,3 @@
-import { sourceLabel } from "@/lib/format";
 import type { Field } from "@/lib/types";
 
 export type FieldTone = "ok" | "low" | "error";
@@ -11,14 +10,26 @@ export function fieldTone(field: Field, threshold: number, errorFields: Set<stri
   return "ok";
 }
 
-export function confidenceText(field: Pick<Field, "confidence" | "source" | "value">): string {
-  if (field.source === "manual") return "Manual";
-  if (field.confidence === null || field.confidence === undefined) {
-    return field.value ? sourceLabel(field.source) || "–" : "Missing";
-  }
-  const pct = Math.round(field.confidence * 100);
-  const src = sourceLabel(field.source);
-  return src ? `${pct}% ${src}` : `${pct}%`;
+type ChipField = Pick<Field, "source" | "value">;
+
+/** A short, plain-language status for a field (no scores or engine names). */
+export function confidenceText(field: ChipField, tone: FieldTone): string {
+  if (field.source === "manual") return "Edited";
+  if (tone === "error") return "Doesn't add up";
+  if (!field.value) return "Not found";
+  if (tone === "low") return "Please check";
+  return "Looks good";
+}
+
+/** Tooltip explaining the status above in a sentence. */
+export function confidenceHint(field: ChipField, tone: FieldTone): string {
+  if (field.source === "manual") return "You entered or changed this value.";
+  if (tone === "error")
+    return "This doesn't match other details on the invoice. See the checks at the top.";
+  if (!field.value) return "We couldn't find this on the invoice. Type it in if it's there.";
+  if (tone === "low")
+    return "We weren't completely sure we read this correctly. Compare it with the invoice.";
+  return "We're confident we read this correctly.";
 }
 
 export const TONE_CHIP: Record<FieldTone, string> = {

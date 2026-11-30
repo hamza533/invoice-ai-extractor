@@ -10,7 +10,7 @@ const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono", displ
 export const metadata: Metadata = {
   title: { default: "InvoiceAI", template: "%s · InvoiceAI" },
   description:
-    "Turns invoices into checked, structured data. A person only reviews the fields the AI is unsure about.",
+    "Turn invoices into checked data you can use. You only review the details we’re unsure about.",
   robots: { index: false, follow: false },
 };
 
