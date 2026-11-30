@@ -23,7 +23,7 @@ type and spacing tokens; `ui/tailwind.config.ts` reproduces them.
 ## Where the build deliberately differs from the mock-ups
 The mock-ups contain placeholder content that would be untrue for this product. The UI keeps the layout and styling but shows only real data and real features:
 - No QuickBooks/Xero presets, "SOC-2" badges, alternative OCR engines, GL coding, storage quota or notification bell: none of these exist in this product (see `docs/SPEC.md` scope).
-- Model label reads "Azure Document Intelligence prebuilt-invoice + Gemini Flash fallback", not the mock-up's model names.
+- **Plain language everywhere** (2026-12): the UI never names the AI services, models or settings keys, and shows no confidence percentages or HTTP codes. The mock-up's model label is replaced by "Click a field to see it on the invoice". Fields show "Looks good", "Please check", "Not found", "Doesn't add up" or "Edited", with a one-sentence tooltip. "Webhook" is shown as "Connected app" and "CSV" as "Spreadsheet download". Messages say what happened and what to do next. The API's own user-facing errors and check messages follow the same rule; technical reasons stay in logs, the jobs table and an admin-only tooltip on failed exports.
 - Every number on the list, upload, exports and settings screens comes from the API (`docs/api.md`); nothing is hard-coded.
 - Settings are editable only by admins; reviewers see them read-only.
 - The login screen has no "forgot password" link (single-tenant app; an admin resets users).
