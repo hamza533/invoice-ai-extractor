@@ -1,10 +1,8 @@
 # Invoice & Document AI Extractor
 
-> Demo GIF: _to be recorded at the end of the project (CONVENTIONS section 8)._
-
 **For bookkeepers and small businesses who type invoices into spreadsheets: upload invoices and receipts, get checked, structured data, and review only the fields the AI is unsure about.**
 
-[Live demo](https://invoice-ai-extractor-ten.vercel.app) (sign in with the demo account shown on the login page; the free API may take ~40 s to wake up) · 2-min video (to be recorded) · [Architecture](docs/architecture.md) · [API](docs/api.md)
+[Live demo](https://invoice-ai-extractor-ten.vercel.app) (sign in with the demo account shown on the login page; the free API may take ~40 s to wake up) · [Architecture](docs/architecture.md) · [API](docs/api.md)
 
 ## What it does
 1. **Upload** PDFs, JPGs and PNGs (up to 20 files, 10 MB each) in the UI or with `POST /documents`.
