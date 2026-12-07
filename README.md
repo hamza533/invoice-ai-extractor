@@ -4,7 +4,7 @@
 
 ![Review screen: the invoice with highlighted fields next to the extracted data; only the low-confidence Customer name is flagged](showcase/screenshots/04-review-flagged-field.png)
 
-[Live demo](https://invoice-ai-extractor-ten.vercel.app) (sign in with the demo account shown on the login page; the free API may take ~40 s to wake up) · [Architecture](docs/architecture.md) · [API](docs/api.md)
+[Live demo](https://invoice-ai-extractor-ten.vercel.app) (sign in with the demo account shown on the login page; the free API may take ~40 s to wake up) · [Architecture](docs/architecture.md) · [API](docs/api.md) · [Case study](docs/case-study.md)
 
 ## What it does
 1. **Upload** PDFs, JPGs and PNGs (up to 20 files, 10 MB each) in the UI or with `POST /documents`.
