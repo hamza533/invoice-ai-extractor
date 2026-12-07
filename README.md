@@ -2,6 +2,8 @@
 
 **For bookkeepers and small businesses who type invoices into spreadsheets: upload invoices and receipts, get checked, structured data, and review only the fields the AI is unsure about.**
 
+![Review screen: the invoice with highlighted fields next to the extracted data; only the low-confidence Customer name is flagged](showcase/screenshots/04-review-flagged-field.png)
+
 [Live demo](https://invoice-ai-extractor-ten.vercel.app) (sign in with the demo account shown on the login page; the free API may take ~40 s to wake up) · [Architecture](docs/architecture.md) · [API](docs/api.md)
 
 ## What it does
@@ -11,6 +13,13 @@
 4. **Check** business rules: line items sum to the subtotal, subtotal + tax = total (±0.01), dates parse and the due date is not before the invoice date, ISO 4217 currency, duplicates (same vendor + invoice number + total).
 5. **Review** in a split view: the page with highlighted boxes next to editable fields. Low-confidence fields are amber, rule failures red. Every correction is stored with old value, new value, user and time.
 6. **Export** approved documents to **Google Sheets** (Invoices + LineItems tabs), **CSV**, or a signed **webhook** with retries. Re-sending never duplicates rows.
+
+## Screens
+
+| | |
+|---|---|
+| ![Documents list with review status and automatic checks](showcase/screenshots/02-documents.png) | ![A business rule catches a total that doesn't add up](showcase/screenshots/05-review-rule-error.png) |
+| ![Export approved data to Google Sheets, CSV or a webhook](showcase/screenshots/06-exports.png) | ![Review on a phone](showcase/screenshots/09-phone-review.png) |
 
 ## Results
 **Extracts 14 invoice fields at 85.9% accuracy on 30 test documents; 60% need no review; ~14 s and $0.01 per document.**
