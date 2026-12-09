@@ -5,7 +5,8 @@ Portfolio material for InvoiceAI: a narrated product film of about 63 seconds an
 | Path | What it is |
 |---|---|
 | `video/out/invoiceai-showcase.mp4` | The film: 1920×1080, 30 fps, H.264 + AAC, about 63 s. It has an English voice-over with matching subtitles, so it also works muted. No music. |
-| `InvoiceAI-portfolio.zip` | Ready-to-upload package: the film, a thumbnail, the nine screenshots and a README with a suggested project description. It stays local and is not committed, because it only repackages the files above. |
+| [`portfolio/`](portfolio/README.md) | **The final portfolio package, unzipped:** the film, a thumbnail, the nine screenshots and a README with a suggested project description. Browse or download it straight from GitHub. |
+| `InvoiceAI-portfolio.zip` | The same package as one zip (root folder `InvoiceAI-portfolio/`). It stays local and is not committed; rebuild it from `portfolio/` whenever the screenshots change. |
 | `screenshots/01–07-*.png` | Desktop screens at 3840×2160 (2× retina): sign-in, documents, upload, review (flagged field), review (rule error), exports, settings |
 | `screenshots/08–09-phone-*.png` | Phone screens at 1170×2532 (390×844 @3×): documents and review |
 | `video/SPEC.md` | Brief, decisions, shot list and the deliberate deviations |
