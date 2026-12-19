@@ -43,7 +43,6 @@ What the numbers say:
   
   Both of the first two fields stay editable in review.
 - **The Gemini fallback only fills *required* fields that Azure missed or scored low** (by design, to keep cost down). Here Azure already had those, so the fallback ran on 2 of 30 documents. It turned one more document into "no review needed" and didn't change accuracy.
-- **Not yet included:** the 20 CORD receipts (a public dataset) aren't in this run yet (see Evaluation).
 
 ## Architecture
 ```mermaid
@@ -124,14 +123,6 @@ Scaling: the API is stateless (files in Blob, sessions and jobs in Postgres) and
 - **Neon:** one project; copy its **direct** connection string (connection pooling off: the API keeps its own pool) into `DATABASE_URL`.
 - Vercel Hobby is for personal, non-commercial use: client deployments go on the client's own plan.
 - The free Render service sleeps when idle; the UI shows "Waking up the demo server (~40 s)…" until `/health` answers.
-
-## Limitations & next steps
-- The published evaluation covers the 30 synthetic documents; the 20 CORD receipts still need `eval.fetch_receipts` and a re-run.
-- Vendor tax ID and payment terms are often missed by Azure on these layouts, and the LLM fallback doesn't cover optional fields; extending the fallback to them is a cheap next step.
-- Azure's free tier reads only 2 pages per document; multi-page invoices need the paid tier.
-- Email inbox ingestion (forward invoices to an address) is the next feature.
-- No direct QuickBooks/Xero connectors: use the webhook.
-- Single tenant (one company) with admin and reviewer roles.
 
 ## License
 [MIT](LICENSE)

@@ -58,3 +58,24 @@ Expected: samples reach "Needs review" within seconds (mock mode) or ~5–15 s (
 - 2026-11-29 – Claude Code (desktop) – Deployed the live demo: Neon project (Oregon), Render Blueprint for the API, Vercel for the UI (root `ui`, `API_URL` = Render URL). Seeded from this machine (Render free has no shell). Smoke-tested through the Vercel proxy: login, documents, 5 real extractions, rule warnings. Found and fixed: page previews took ~50 s on Render's CPU share (PNG `optimize=True` + greyscale→RGB); now ~40x faster.
 - 2026-12-01 – Claude Code (desktop) – Plain-language pass over the whole UI and every API message a person can see: no service or model names, scores, codes or settings keys; field status words with tooltips; guidance in empty states, toasts and errors; friendlier check messages and failure reasons (technical reason kept in logs/jobs). Invoice # label → Invoice number.
 - 2026-12-09 – Claude Code (desktop) – Recaptured the 9 portfolio screenshots with the plain-language UI (real AI data; Helios re-read to its flagged 36 % state, then corrected again by the capture script). Added `showcase/portfolio/`, the unzipped portfolio package (film, thumbnail, screenshots, README), and rebuilt the local zip from it. The film is unchanged.
+
+## Open items and known limits
+
+Moved out of the public README and case study on 2026-12-19, so those stay focused on what the project does and has proven. Keep this list current; it is for development, not for readers of the README.
+
+### From README: Limitations & next steps
+
+- The published evaluation covers the 30 synthetic documents; the 20 CORD receipts still need `eval.fetch_receipts` and a re-run.
+- Vendor tax ID and payment terms are often missed by Azure on these layouts, and the LLM fallback doesn't cover optional fields; extending the fallback to them is a cheap next step.
+- Azure's free tier reads only 2 pages per document; multi-page invoices need the paid tier.
+- Email inbox ingestion (forward invoices to an address) is the next feature.
+- No direct QuickBooks/Xero connectors: use the webhook.
+- Single tenant (one company) with admin and reviewer roles.
+
+### From README evaluation notes
+
+**Not yet included:** the 20 CORD receipts (a public dataset) aren't in this run yet (see Evaluation).
+
+### From docs/case-study.md: Limits and next steps
+
+Multi-page invoices need Azure's paid tier; vendor tax ID and payment terms are often missed on these layouts; email-inbox ingestion is the next feature; one company per deployment.
